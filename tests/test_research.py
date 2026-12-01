@@ -195,6 +195,33 @@ class Execution(unittest.TestCase):
         with self.assertRaisesRegex(DataError, "Missing valuation"):
             simulate(scores, fixture_protocol(max_stock_weight=1), "adaptive_ml")
 
+    def test_declared_delisting_exits_at_last_close_or_zero(self):
+        dates = pd.bdate_range("2023-01-02", periods=5)
+        scores = pd.DataFrame({"date": dates, "symbol": "A", "total_return_close": [100., 100., 110., np.nan, np.nan],
+                               "eligible": True, "is_tradable": True, "market_cap": 100,
+                               "score": 80, **{f: .01 for f in FEATURES}})
+        cfg = fixture_protocol(commission_bps=0, slippage_bps=0, max_stock_weight=1,
+                               exposure_policy="fully_invested", rebalance_sessions=10)
+        rule = lambda treatment, last: pd.DataFrame({"symbol": ["A"], "last_trade_date": [pd.Timestamp(last)],
+                                                     "treatment": [treatment], "reason": ["merger"],
+                                                     "source_url": ["https://example.org/notice"]})
+        kept = simulate(scores, cfg, "adaptive_ml", rule("last_close_to_cash", dates[2]))
+        self.assertAlmostEqual(kept.daily.nav.iloc[-1], 1.1 * cfg.initial_capital)
+        self.assertEqual(kept.daily.exposure.iloc[-1], 0.0)
+        self.assertIn("exit_last_close_to_cash", set(kept.trades.side))
+        lost = simulate(scores, cfg, "adaptive_ml", rule("zero", dates[2]))
+        self.assertAlmostEqual(lost.daily.nav.iloc[-1], 0.0)
+        # A gap on or before the declared last trade is still a data error, never a silent exit.
+        with self.assertRaisesRegex(DataError, "Missing valuation"):
+            simulate(scores, cfg, "adaptive_ml", rule("last_close_to_cash", dates[3]))
+
+    def test_delisting_treatment_is_validated(self):
+        from ieai.data import validate_frame
+        frame = pd.DataFrame({"symbol": ["A"], "last_trade_date": ["2022-01-12"], "treatment": ["guess"],
+                              "reason": ["merger"], "source_url": ["https://example.org/notice"]})
+        with self.assertRaisesRegex(DataError, "treatment"):
+            validate_frame("delistings.csv", frame)
+
     def test_holdout_drawdown_includes_starting_wealth(self):
         dates = pd.bdate_range("2023-01-02", periods=3)
         frame = pd.DataFrame({"date": dates, "net_return": [-.2,0.,.1], "cost_try": 0.,

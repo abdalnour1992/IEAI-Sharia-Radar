@@ -1,9 +1,16 @@
 """Build the study price panel from official BIST bulletins + İş Yatırım factors.
 
-Usage: python build_panel.py THB.csv.gz UNIVERSE.csv ISYDIR OUTDIR [LAST_DATE]
+Usage: python build_panel.py THB.csv.gz UNIVERSE.csv ISYDIR OUTDIR LAST_DATE CA_FLAGS.csv
+
+Total return basis (researcher decision 01.12.2026): cash dividends NET of Turkish withholding
+tax (10%; 15% from 22.12.2024), the basis of the official BIST total-return indices. A dividend
+day is a day the bulletin flags as code 06 alone (CA_FLAGS.csv from extract_ca_flag.py); the İş
+factor f there is gross, so f_net = 1 - (1 - f) * (1 - w). prices_gross.csv keeps the gross
+basis for the robustness analysis.
 
 Outputs (OUTDIR):
-  prices.csv        date, symbol, close, total_return_close, volume, value_traded_try, is_tradable
+  prices.csv        date, symbol, close, total_return_close, volume, value_traded_try, is_tradable  (net dividends)
+  prices_gross.csv  same, total_return_close with gross dividends (robustness)
                     (symbol = security id = ticker at study start; close = official traded close)
   shares.csv        symbol, available_at, effective_from, shares_outstanding, source_url
   free_float.csv    date, symbol, mcap_try, free_float_mcap_try, free_float_ratio   (İş Yatırım)
@@ -15,7 +22,10 @@ import json, sys, pathlib
 import numpy as np, pandas as pd
 
 THB, UNI, ISY, OUT = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3]), pathlib.Path(sys.argv[4])
-LAST = pd.Timestamp(sys.argv[5] if len(sys.argv) > 5 else "2026-11-30")
+LAST = pd.Timestamp(sys.argv[5])
+FLAGS = pd.read_csv(sys.argv[6], parse_dates=["date"], dtype={"corporate_action_flag": str})
+DIV_DAYS = set(zip(FLAGS.loc[FLAGS.corporate_action_flag == "06", "date"], FLAGS.loc[FLAGS.corporate_action_flag == "06", "code"]))
+WHT_CHANGE, WHT_OLD, WHT_NEW = pd.Timestamp("2024-12-22"), 0.10, 0.15
 OUT.mkdir(parents=True, exist_ok=True)
 LIMIT = 0.1005  # BIST daily price limit ±10%, with rounding tolerance
 
@@ -73,7 +83,7 @@ def load_isy(code):
     d["f"] = (g / g.shift(1)).fillna(1.0)
     return d
 
-prices, shares, ff, checks, notrade, daily = [], [], [], [], [], []
+prices, gross, shares, ff, checks, notrade, daily = [], [], [], [], [], [], []
 for _, r in u.iterrows():
     sec = r.id
     a, z = pd.Timestamp(r.pfrom), min(pd.Timestamp(r.pto), LAST)
@@ -136,15 +146,25 @@ for _, r in u.iterrows():
     o["event_range_violation"] = o.event & ~o.adj_range_ok
     o["isy_mismatch"] = o.isy_raw.notna() & ((o.isy_raw / o.close - 1).abs() > 1e-6)
     tr = np.cumprod(np.where(prev_close.isna(), 1.0, 1 + o.adj_ret.fillna(0)))
-    o["total_return_close"] = o.close.iloc[0] * tr
+    o["total_return_close_gross"] = o.close.iloc[0] * tr
+    div = pd.Series([(t, c) in DIV_DAYS for t, c in zip(o.date, o.code)], index=o.index) & (o.f < 1) & ~o.manual_factor
+    wht = np.where(o.date >= WHT_CHANGE, WHT_NEW, WHT_OLD)
+    o["f_net"] = np.where(div, 1 - (1 - o.f) * (1 - wht), o.f)
+    o["dividend_net_applied"] = div
+    tr_net = np.cumprod(np.where(prev_close.isna(), 1.0, o.close / (prev_close * o.f_net)))
+    o["total_return_close"] = o.close.iloc[0] * tr_net
 
+    gross.append(pd.DataFrame({"date": o.date.dt.date, "symbol": sec, "close": o.close,
+                               "total_return_close": o.total_return_close_gross.round(8),
+                               "volume": o.volume_shares, "value_traded_try": o.value_try, "is_tradable": True}))
     prices.append(pd.DataFrame({"date": o.date.dt.date, "symbol": sec, "close": o.close,
                                 "total_return_close": o.total_return_close.round(8),
                                 "volume": o.volume_shares, "value_traded_try": o.value_try, "is_tradable": True}))
     daily.append(o.assign(symbol=sec)[["symbol", "date", "code", "market", "close", "raw_ret", "f", "adj_ret",
                                          "breach", "event", "adj_range_ok", "unexplained_breach",
                                          "event_range_violation", "isy_mismatch",
-                                         "isy_factor_rejected", "isy_f_original", "manual_factor"]])
+                                         "isy_factor_rejected", "isy_f_original", "manual_factor",
+                                         "f_net", "dividend_net_applied"]])
     if i is not None:
         cap = o[["date", "capital"]].dropna()
         cap = cap[cap.capital != cap.capital.shift(1)]
@@ -164,6 +184,7 @@ for _, r in u.iterrows():
     checks.append(rec)
 
 pd.concat(prices).to_csv(OUT / "prices.csv", index=False)
+pd.concat(gross).to_csv(OUT / "prices_gross.csv", index=False)
 pd.DataFrame(shares).to_csv(OUT / "shares.csv", index=False)
 pd.concat(ff).to_csv(OUT / "free_float.csv", index=False)
 pd.DataFrame(checks).to_csv(OUT / "security_checks.csv", index=False)

@@ -48,7 +48,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     start = scores.loc[scores.score.notna(), "date"].min()
     scores = scores[scores.date >= start].copy()
     stage("next_session_execution_and_costs")
-    tests = {name: simulate(scores, protocol, name) for name in STRATEGIES}
+    delistings = dataset.get("delistings.csv")
+    tests = {name: simulate(scores, protocol, name, delistings) for name in STRATEGIES}
     factors = dataset.get("factors.csv")
     ff3_factors = dataset.get("factors_ff3.csv")
     market_factors = dataset.get("market_factors.csv")

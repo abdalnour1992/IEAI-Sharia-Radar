@@ -1,8 +1,10 @@
 {
- "daily_checks.csv.gz": "57a08aa8c266735a3238e7cd2cf72e078907224f9f77848a4e806073607a6a92",
+ "daily_checks.csv.gz": "8a92e9fbaee5aefea6b9aa5951e1e9eaddbc3d7624dc2bc6b32da4d1a12949ff",
+ "delistings.csv": "3f8cd4c8f8cb7e452e3101915d266cadfa6a22e458ec83c565585935b2c3fb5e",
  "free_float.csv": "d3e5e0b0a48e9ef9012c4c0b69921f09e8a7f468f50ebf984aba0357243973ad",
  "no_trade_days.csv": "1ce55e3c8eed67b96752cec243b4e87b6796d2516dad155fed4424a48c25f4db",
- "prices.csv": "cfd138ff535a72ca3a5cc41bc72dbe90e81f6357843a31dd5e293282051c9d5b",
+ "prices.csv": "427d18956052f5924ec54aa814e5e079b8828e803a7732db7bf87addde8c7cf0",
+ "prices_gross.csv": "cfd138ff535a72ca3a5cc41bc72dbe90e81f6357843a31dd5e293282051c9d5b",
  "security_checks.csv": "b4873126b87289e912d8a6ce6a087a6be6b4c8a73b5df60d32cf2d69fbbaae03",
  "shares.csv": "0bdc735fa030bc8fe0acfa91e7925ebcf81cc306f51f9714b0722c6294f0de0a"
 }
