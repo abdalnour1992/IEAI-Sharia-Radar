@@ -2,7 +2,7 @@
 from dataclasses import dataclass
 import numpy as np
 import pandas as pd
-from .data import DataError
+from .data import DataError, DELISTING_TREATMENTS
 from .portfolio import target_weights
 
 STRATEGIES = ["adaptive_ml", "static_eligible", "rules_risk", "exposure_control"]
@@ -38,7 +38,7 @@ def execute_rebalance(nav, holdings, target, cost_rate):
     return after, new[new.abs() > 1e-9], cost, delta
 
 
-def simulate(scores, protocol, strategy):
+def simulate(scores, protocol, strategy, delistings=None):
     quotes = scores.pivot(index="date", columns="symbol", values="total_return_close").sort_index()
     tradability = scores.pivot(index="date", columns="symbol", values="is_tradable").reindex(quotes.index)
     sessions = quotes.index
@@ -48,13 +48,24 @@ def simulate(scores, protocol, strategy):
     nav_previous = protocol.initial_capital
     cost_rate = (protocol.commission_bps + protocol.slippage_bps) / 10000
     last_rebalance = -protocol.rebalance_sessions
+    exits = {} if delistings is None or len(delistings) == 0 else delistings.set_index("symbol").to_dict("index")
     for i, date in enumerate(sessions):
         if i > 0:
-            returns = quotes.loc[date] / quotes.iloc[i - 1] - 1
-            if not holdings.empty and not np.isfinite(returns.reindex(holdings.index)).all():
-                raise DataError(f"Missing valuation for held asset on {date.date()}; resolve suspension/delisting explicitly")
-            holdings = holdings * (1 + returns.reindex(holdings.index))
             cash *= 1 + protocol.cash_return_daily
+            returns = quotes.loc[date] / quotes.iloc[i - 1] - 1
+            missing = [s for s in holdings.index if not np.isfinite(returns.get(s, np.nan))]
+            for symbol in missing:
+                exit_rule = exits.get(symbol)
+                # Only a declared exit after the last official trade releases the position.
+                if exit_rule is None or date <= exit_rule["last_trade_date"]:
+                    raise DataError(f"Missing valuation for held asset on {date.date()}; resolve suspension/delisting explicitly")
+                proceeds = float(holdings[symbol]) * DELISTING_TREATMENTS[exit_rule["treatment"]]
+                trades.append({"date": date, "signal_date": None, "strategy": strategy, "symbol": symbol,
+                               "side": f"exit_{exit_rule['treatment']}", "notional_try": float(holdings[symbol]),
+                               "cost_try": 0.0})
+                cash += proceeds
+                holdings = holdings.drop(symbol)
+            holdings = holdings * (1 + returns.reindex(holdings.index))
         nav = float(holdings.sum() + cash)
         cost, gross_notional, requested_exposure = 0.0, 0.0, None
         signal_date = None
@@ -90,11 +101,13 @@ def simulate(scores, protocol, strategy):
                 last_rebalance = i
         for symbol, value in holdings.items():
             positions.append({"date": date, "strategy": strategy, "symbol": symbol,
-                              "notional_try": float(value), "weight": float(value / nav)})
-        net_return = nav / nav_previous - 1
+                              "notional_try": float(value), "weight": float(value / nav) if nav > 0 else 0.0})
+        # A fully written-off portfolio has no capital left: later returns are zero, not undefined.
+        net_return = nav / nav_previous - 1 if nav_previous > 0 else 0.0
         daily.append({"date": date, "strategy": strategy, "nav": nav,
                       "index_level": 100 * nav / protocol.initial_capital,
-                      "net_return": net_return, "cash": cash, "exposure": float(holdings.sum() / nav),
+                      "net_return": net_return, "cash": cash,
+                      "exposure": float(holdings.sum() / nav) if nav > 0 else 0.0,
                       "cost_try": cost, "traded_notional_try": gross_notional,
                       "requested_exposure": requested_exposure, "signal_date": signal_date,
                       "holdout": date >= pd.Timestamp(protocol.holdout_start),

@@ -27,11 +27,17 @@ SCHEMAS = {
     "market_factors.csv": ["date", "market_excess", "rf"],
     "factors_ff3.csv": ["date", "market_excess", "smb", "hml", "rf"],
     "cpi.csv": ["date", "cpi"],
+    # Securities that stopped trading (merger, delisting, bankruptcy). Declared explicitly so a
+    # missing quote is never silently filled; anything not listed here still stops the simulation.
+    "delistings.csv": ["symbol", "last_trade_date", "treatment", "reason", "source_url"],
 }
+# last_close_to_cash: valued at the last official close and held as cash until the next rebalance
+# (what the index does on removal); zero: written off (bankruptcy, delisting without consideration).
+DELISTING_TREATMENTS = {"last_close_to_cash": 1.0, "zero": 0.0}
 REQUIRED = {"prices.csv", "eligibility.csv", "shares.csv", "manifest.json"}
-DATE_FIELDS = {"date", "available_at", "effective_from", "effective_to", "period_end"}
+DATE_FIELDS = {"date", "available_at", "effective_from", "effective_to", "period_end", "last_trade_date"}
 BOOL_FIELDS = {"eligible", "is_tradable", "activity_pass", "other_criteria_pass"}
-STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency"}
+STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason"}
 
 
 def _bool(series, field):
@@ -70,6 +76,7 @@ def validate_frame(name, frame):
         "prices.csv": ["date", "symbol"], "eligibility.csv": ["symbol", "available_at", "effective_from"],
         "shares.csv": ["symbol", "available_at", "effective_from"], "financials.csv": ["symbol", "available_at"],
         "benchmarks.csv": ["date", "benchmark"], "factors.csv": ["date"], "factors_ff3.csv": ["date"], "market_factors.csv": ["date"], "cpi.csv": ["date"],
+        "delistings.csv": ["symbol"],
     }[name]
     if frame.duplicated(keys).any():
         raise DataError(f"{name}: ambiguous duplicate {keys}")
@@ -97,6 +104,8 @@ def validate_frame(name, frame):
             raise DataError("Benchmarks must use the same TRY currency as the portfolio")
         if frame.groupby("benchmark").kind.nunique().max() != 1:
             raise DataError("Benchmark kind changes within a series")
+    if name == "delistings.csv" and not frame.treatment.isin(list(DELISTING_TREATMENTS)).all():
+        raise DataError(f"delistings.csv: treatment must be one of {sorted(DELISTING_TREATMENTS)}")
     if name == "cpi.csv" and (frame.cpi <= 0).any():
         raise DataError("CPI must be positive")
     if name in {"factors.csv", "factors_ff3.csv", "market_factors.csv"} and (frame.rf <= -1).any():
