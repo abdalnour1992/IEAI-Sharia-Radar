@@ -1,0 +1,5 @@
+,D1_gharar,D2_speculation,D3_stability,IEACS
+D1_gharar,1.0,0.492,0.202,0.897
+D2_speculation,0.492,1.0,-0.019,0.63
+D3_stability,0.202,-0.019,1.0,0.47
+IEACS,0.897,0.63,0.47,1.0
