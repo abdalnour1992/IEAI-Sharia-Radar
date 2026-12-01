@@ -63,6 +63,8 @@ for idx, code, start in [("XU100", "XU100_CFNNTLTL", "2021-10-04"), ("XK100", "X
                      "max_weight": float((w / w.sum()).max())})
     d = pd.DataFrame(rows).set_index("date")
     d["official"] = off.reindex(d.index)
+    # sessions missing from the official series (e.g. 24.04.2023) are kept for patching, not compared
+    d[d.official.isna()].to_csv(OUT / f"{idx}_sessions_missing_official.csv")
     d = d.dropna(subset=["official"])
     d.to_csv(OUT / f"{idx}_replication_daily.csv")
     res = {}

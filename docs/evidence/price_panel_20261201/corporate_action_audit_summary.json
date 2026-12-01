@@ -1,13 +1,13 @@
 {
- "isy_events": 764,
- "official_flags_on_panel_rows": 831,
+ "isy_events": 896,
+ "official_flags_on_panel_rows": 985,
  "status_counts": {
-  "matched": 764,
-  "small_dividend_applied_below_threshold": 56,
-  "value_neutral_capital_reduction_or_merger": 7,
+  "matched": 896,
+  "small_dividend_applied_below_threshold": 76,
+  "value_neutral_capital_reduction_or_merger": 9,
   "flag_repeated_day_after_event": 3,
-  "isy_factor_rejected_no_flag": 1,
-  "first_row_in_window": 1
+  "flag_without_isy_factor": 1,
+  "isy_factor_rejected_no_flag": 1
  },
  "flag_codes_inferred": {
   "01": "rights issue (bedelli)",

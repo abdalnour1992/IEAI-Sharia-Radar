@@ -43,7 +43,14 @@ PRE_RENAMES = {"GRTHO": [("GRTRK", "2024-10-01")], "PEHOL": [("PEGYO", "2024-06-
 # capital 3,774,776,000 -> 758,500,000 (old/new shares 4.976633) and 3.97663305 MARMR per new POLHO share
 # (Gedik Yatırım notice of the KAP disclosure). Holder value = POLHO close + 3.97663305 * MARMR close
 # (18.66 and 1.65 TRY, official bulletin 16.09.2025), so f = 4.976633 * 18.66 / (18.66 + 3.97663305 * 1.65).
+# AKFGY rights issue (bedelli, flag 01) ex-date 03.08.2021: capital 344,646,332 -> 900,000,000
+# (+555,353,668 TL, SPK bulletin 2021/37, 29.07.2021). İş Yatırım did not adjust. Subscription at the
+# 1 TL nominal value gives TERP = (P + k) / (1 + k) with P = 4.00 (official close 02.08.2021) and
+# k = 555,353,668 / 344,646,332; the exchange's ±10% band that day (2.02-2.30) is centred on that TERP.
+_K_AKFGY = 555_353_668 / 344_646_332
 MANUAL_FACTORS = {
+    ("AKFGY", "2021-08-03"): ((4.00 + _K_AKFGY * 1.0) / ((1 + _K_AKFGY) * 4.00),
+                              "https://spk.gov.tr/data/61e0b50a1b41c613a0d633e4/2021-37.pdf"),
     ("POLHO", "2025-09-16"): (4.976633 * 18.66 / (18.66 + 3.97663305 * 1.65),
                               "https://gedik.com/duyurular-ve-kampanyalar/duyurular/polho-sermaye-azaltimi-ve-bolunme-islemi"),
 }
