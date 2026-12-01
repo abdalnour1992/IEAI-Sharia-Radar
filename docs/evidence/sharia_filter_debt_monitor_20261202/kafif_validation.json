@@ -1,0 +1,52 @@
+{
+ "member_days_from_2023_09_25": 129397,
+ "kafif_known_share": 0.9178,
+ "agreement": 0.8737,
+ "recall_of_official_compliant": 0.9061,
+ "precision_kafif_compliant": 0.9029,
+ "official_in_kafif_out_top": {
+  "KATMR": 354,
+  "YEOTK": 309,
+  "VESTL": 255,
+  "PEKGY": 233,
+  "TEZOL": 216,
+  "KCAER": 202,
+  "YYLGD": 191,
+  "DARDL": 191,
+  "AKCNS": 154,
+  "ADESE": 149
+ },
+ "official_out_kafif_in_top": {
+  "BRYAT": 720,
+  "BTCIM": 665,
+  "ULKER": 655,
+  "OTKAR": 580,
+  "SASA": 501,
+  "DOAS": 397,
+  "BRSAN": 357,
+  "IZENR": 333,
+  "HEKTS": 324,
+  "BERA": 293
+ },
+ "monitor_breach_share_on_official_compliant_days": 0.072,
+ "monitor_basis_share_on_official_compliant_days": {
+  "kafif": 0.5182,
+  "kafif_share_x_latest_quarter": 0.4615,
+  "none": 0.0194,
+  "statements_upper_bound": 0.0009
+ },
+ "monitor_breach_symbols_top": {
+  "YEOTK": 219,
+  "TEZOL": 216,
+  "KCAER": 202,
+  "YYLGD": 191,
+  "VESTL": 190,
+  "AKCNS": 154,
+  "KATMR": 150,
+  "GOKNR": 142,
+  "THYAO": 137,
+  "HATSN": 130,
+  "YATAS": 129,
+  "KRVGD": 127
+ }
+}

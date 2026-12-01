@@ -35,6 +35,12 @@ SCHEMAS = {
     "market_measures.csv": ["date", "symbol", "gross_settlement", "single_price", "watchlist"],
     "disclosures.csv": ["symbol", "period_end", "available_at", "source_url"],
     "sectors.csv": ["symbol", "analysis_sector", "source_url"],
+    # Debt monitor inputs (ieai/debt_monitor.py); optional — without them no early warning is computed.
+    "kafif.csv": ["symbol", "available_at", "period_end", "total_assets", "noncompliant_debts",
+                  "noncompliant_assets", "noncompliant_income_pct", "source_url"],
+    "statements_q.csv": ["symbol", "available_at", "period_end", "total_assets", "gross_borrowings",
+                         "cash_and_investments", "source_url"],
+    "debt_events.csv": ["symbol", "available_at", "instrument", "source_url"],
 }
 # last_close_to_cash: valued at the last official close and held as cash until the next rebalance
 # (what the index does on removal); zero: written off (bankruptcy, delisting without consideration).
@@ -43,7 +49,7 @@ REQUIRED = {"prices.csv", "eligibility.csv", "shares.csv", "manifest.json"}
 DATE_FIELDS = {"date", "available_at", "effective_from", "effective_to", "period_end", "last_trade_date"}
 BOOL_FIELDS = {"eligible", "is_tradable", "activity_pass", "other_criteria_pass",
                "gross_settlement", "single_price", "watchlist"}
-STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason", "analysis_sector"}
+STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason", "analysis_sector", "instrument"}
 
 
 def _bool(series, field):
@@ -84,6 +90,8 @@ def validate_frame(name, frame):
         "benchmarks.csv": ["date", "benchmark"], "factors.csv": ["date"], "factors_ff3.csv": ["date"], "market_factors.csv": ["date"], "cpi.csv": ["date"],
         "delistings.csv": ["symbol"], "free_float.csv": ["date", "symbol"],
         "market_measures.csv": ["date", "symbol"], "disclosures.csv": ["symbol", "period_end"], "sectors.csv": ["symbol"],
+        "kafif.csv": ["symbol", "period_end", "available_at"], "statements_q.csv": ["symbol", "period_end"],
+        "debt_events.csv": ["symbol", "available_at", "instrument", "source_url"],
     }[name]
     if frame.duplicated(keys).any():
         raise DataError(f"{name}: ambiguous duplicate {keys}")
@@ -115,6 +123,10 @@ def validate_frame(name, frame):
         raise DataError("free_float.csv: free_float_ratio must lie in (0, 1]")
     if name == "disclosures.csv" and (frame.available_at < frame.period_end).any():
         raise DataError("disclosures.csv: a report cannot be available before its period end")
+    if name == "debt_events.csv" and not frame.instrument.isin(["conventional_bond", "sukuk", "other"]).all():
+        raise DataError("debt_events.csv: instrument must be conventional_bond, sukuk or other")
+    if name in {"kafif.csv", "statements_q.csv"} and (frame.available_at < frame.period_end).any():
+        raise DataError(f"{name}: a report cannot be available before its period end")
     if name == "delistings.csv" and not frame.treatment.isin(list(DELISTING_TREATMENTS)).all():
         raise DataError(f"delistings.csv: treatment must be one of {sorted(DELISTING_TREATMENTS)}")
     if name == "cpi.csv" and (frame.cpi <= 0).any():
