@@ -10,6 +10,7 @@ from ieai.config import Protocol
 from ieai.data import Dataset, DataError, SCHEMAS
 from ieai.experiment import run_experiment, result_zip
 from ieai.learning import TrainingUnavailable
+from ieai.sharia_filter import STATUS_LABEL, status_view, styled
 
 st.set_page_config(page_title="IEAI Research Laboratory", layout="wide")
 TEXT = {
@@ -23,7 +24,8 @@ TEXT = {
            "سجل الأحداث الفعلية", "حدث", "المدخلات غير مكتملة أو غير صالحة", "بيانات اختبار مصطنعة لا تصلح دليلًا بحثيًا",
            "لم تُراجع المصادر استقلالًا وفق بيان المدخلات", "الأوزان", "الصفقات", "لا تمثل الدرجة حكمًا شرعيًا أو ضمانًا لحفظ المال",
            "اختيار اللغة", "تعرض يتكيف مع متوسط الدرجة", "تعرض كامل مع حدود التركيز", "سياسة التعرض",
-           "تم حساب التجربة", "تاريخ بداية الدراسة", "قيمة رأس المال بالليرة التركية"],
+           "تم حساب التجربة", "تاريخ بداية الدراسة", "قيمة رأس المال بالليرة التركية",
+           "الفلتر الشرعي", "تاريخ الفحص", "إخفاء غير المتوافق", "غير المتوافق يُخرج من التصنيف والمحافظ. التحذير يُخرج من المحفظة المرصودة فقط"],
     "en": ["English", "Wealth Preservation Research Laboratory", "Daily research engine for the master's proposal",
            "Upload documented dataset ZIP", "Run experiment", "Results", "Eligibility and features", "Training and execution audit", "Report and exports",
            "No results before data and an actual run. Eligibility is never inferred from ticker names.",
@@ -34,7 +36,8 @@ TEXT = {
            "Actual processing events", "Event", "Incomplete or invalid inputs", "Synthetic software-test data is not empirical evidence",
            "Sources have not been independently reviewed according to input metadata", "Positions", "Trades", "The score is not a religious verdict or a capital guarantee",
            "Language", "Exposure follows mean score", "Full exposure with concentration caps", "Exposure policy",
-           "Experiment calculated", "Study start", "Initial capital in TRY"],
+           "Experiment calculated", "Study start", "Initial capital in TRY",
+           "Sharia filter", "Screening date", "Hide non-compliant", "Non-compliant stocks are removed from the ranking and all portfolios; debt warnings only from the monitored portfolio"],
     "tr": ["Türkçe", "Malın Korunması Araştırma Laboratuvarı", "Yüksek lisans önerisi için günlük araştırma motoru",
            "Belgelenmiş veri ZIP dosyasını yükleyin", "Deneyi çalıştır", "Sonuçlar", "Uygunluk ve göstergeler", "Eğitim ve işlem denetimi", "Rapor ve dışa aktarma",
            "Veri ve deney olmadan sonuç gösterilmez. Uygunluk sembol adlarından çıkarılmaz.",
@@ -45,7 +48,8 @@ TEXT = {
            "Gerçek işlem olayları", "Olay", "Eksik veya geçersiz girdiler", "Sentetik test verisi ampirik kanıt değildir",
            "Girdi beyanına göre kaynaklar bağımsız incelenmemiştir", "Pozisyonlar", "İşlemler", "Skor fetva veya sermaye garantisi değildir",
            "Dil", "Ortalama skora bağlı riskli varlık payı", "Yoğunlaşma sınırlarıyla tam yatırım", "Riskli varlık payı politikası",
-           "Deney hesaplandı", "Çalışma başlangıcı", "TRY cinsinden başlangıç sermayesi"],
+           "Deney hesaplandı", "Çalışma başlangıcı", "TRY cinsinden başlangıç sermayesi",
+           "Şer'i filtre", "Tarama tarihi", "Uygun olmayanları gizle", "Uygun olmayan hisseler sıralamadan ve tüm portföylerden çıkarılır; borç uyarıları yalnızca izlenen portföyden"],
 }
 language = st.sidebar.selectbox("Language / اللغة / Dil", ["ar", "en", "tr"], format_func=lambda x: TEXT[x][0], key="language")
 t = TEXT[language]
@@ -117,7 +121,7 @@ if "result" in st.session_state:
         st.warning(t[28])
     st.caption(t[23])
     st.caption(json.dumps(report["protocol"], ensure_ascii=False))
-    tabs = st.tabs([t[5], t[6], t[7], t[8]])
+    tabs = st.tabs([t[5], t[39], t[6], t[7], t[8]])
     with tabs[0]:
         curves = {name: test.daily.set_index("date").index_level for name, test in result["backtests"].items()}
         curves.update({name: frame.set_index("date").index_level for name, frame in result["benchmarks"].items()})
@@ -127,9 +131,23 @@ if "result" in st.session_state:
         for warning in report["warnings"]:
             st.warning(warning)
     with tabs[1]:
+        sharia = result.get("sharia")
+        if sharia is not None and len(sharia):
+            st.caption(t[42])
+            dates = sorted(sharia.date.unique())
+            day = st.select_slider(t[40], options=dates, value=dates[-1], format_func=lambda d: pd.Timestamp(d).date().isoformat())
+            view = status_view(sharia, day, language if language != "tr" else "tr", result["scores"], result.get("debt_monitor"))
+            counts = view.status.value_counts()
+            cols = st.columns(3)
+            for col, key in zip(cols, ["compliant", "warning", "non_compliant"]):
+                col.metric(STATUS_LABEL[language][key], int(counts.get(key, 0)))
+            if st.checkbox(t[41]):
+                view = view[view.status != "non_compliant"].reset_index(drop=True)
+            st.dataframe(styled(view, language), use_container_width=True, hide_index=True)
+    with tabs[2]:
         st.dataframe(result["eligibility"])
         st.dataframe(result["scores"].drop(columns=["target_event", "forward_loss", "label_end"], errors="ignore"))
-    with tabs[2]:
+    with tabs[3]:
         st.write(t[24])
         st.dataframe(pd.DataFrame({t[25]: st.session_state.get("events", [])}))
         st.dataframe(result["model_audit"])
@@ -137,6 +155,6 @@ if "result" in st.session_state:
         st.dataframe(result["backtests"]["adaptive_ml"].trades)
         st.write(t[29])
         st.dataframe(result["backtests"]["adaptive_ml"].positions)
-    with tabs[3]:
+    with tabs[4]:
         st.json(report)
         st.download_button(t[22], result_zip(result), "ieai-experiment.zip", "application/zip")

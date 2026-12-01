@@ -15,6 +15,9 @@
 | factors_ff3.csv | date, market_excess, smb, hml, rf؛ مدخلات FF3 المستقلة |
 | market_factors.csv | date, market_excess, rf؛ ضبط السوق فقط |
 | cpi.csv | date, cpi |
+| kafif.csv | symbol, available_at, period_end, total_assets, noncompliant_debts, noncompliant_assets, noncompliant_income_pct, source_url؛ نماذج KAFİF من KAP لراصد المديونية |
+| statements_q.csv | symbol, available_at, period_end, total_assets, gross_borrowings, cash_and_investments, source_url؛ قوائم فصلية تحدّث مستوى الدين بين نموذجين |
+| debt_events.csv | symbol, available_at, instrument, source_url؛ instrument من conventional_bond / sukuk / other |
 
 ## دلالات مهمة
 

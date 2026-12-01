@@ -1,0 +1,931 @@
+symbol,available_at,instrument,summary,source_url,classification
+ISCTR,2019-10-25,other,-,https://www.kap.org.tr/tr/Bildirim/794851,pdf_text
+SKBNK,2019-10-30,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/795334,title
+YKBNK,2019-10-30,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/795305,title
+VAKBN,2019-11-11,other,İhraççı Bilgi Dokümanı ,https://www.kap.org.tr/tr/Bildirim/797988,pdf_text
+EKGYO,2019-11-16,conventional_bond,İhraç Belgesi Güncellemesi hk,https://www.kap.org.tr/tr/Bildirim/799251,pdf_text
+AKBNK,2019-11-22,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onayı.,https://www.kap.org.tr/tr/Bildirim/800143,title
+ISMEN,2019-11-19,conventional_bond,"1.900.000.000.-TL ihraç tavanı dahilinde, 1.274.500.000 ve 30.000.000-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onayl",https://www.kap.org.tr/tr/Bildirim/799596,title
+DSTKF,2019-11-30,other,İhraç Belgesi ve Eki - Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/801043,pdf_text
+YKBNK,2019-12-09,other,İpotek Teminatlı Menkul Kıymet İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/802458,pdf_text
+SKBNK,2019-12-04,conventional_bond,Özkaynak hesaplamasına dahil edilecek borçlanma aracının (Tier 2) ihracına ilişkin limit başvurumuzun SPK tarafından ona,https://www.kap.org.tr/tr/Bildirim/801712,title
+SKBNK,2019-12-04,conventional_bond,Özkaynak hesaplamasına dahil edilecek borçlanma aracının (Tier 1) ihracına ilişkin limit başvurumuzun SPK tarafından ona,https://www.kap.org.tr/tr/Bildirim/801711,title
+YKBNK,2019-12-19,other,İpotek Teminatlı Menkul Kıymet Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/804404,pdf_text
+ISMEN,2019-12-19,conventional_bond,"1.900.000.000.-TL ihraç tavanı dahilinde, 595.500.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi",https://www.kap.org.tr/tr/Bildirim/804350,title
+YKBNK,2019-12-30,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/805798,title
+HLGYO,2019-12-25,conventional_bond,Borçlanma aracı ihraç tavanı alımına ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/805057,title
+AYGAZ,2020-01-04,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/807567,pdf_text
+VAKBN,2020-01-13,conventional_bond,İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/812163,pdf_text
+TTKOM,2020-01-13,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/811983,title
+GLYHO,2020-01-10,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/811214,pdf_text
+ISCTR,2020-01-17,conventional_bond,"Yurt Dışında Tahvil, Bono veya Benzeri Türden Borçlanma Aracı İhracına İlişkin İhraç Belgesi",https://www.kap.org.tr/tr/Bildirim/813390,title
+YKBNK,2020-01-16,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/813140,title
+AKBNK,2020-01-24,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/814340,title
+MPARK,2020-01-24,conventional_bond,Revize İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/814231,pdf_text
+DZGYO,2020-01-23,conventional_bond,Borçlanma aracı ihracına ilişkin başvurumuzun SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/814156,title
+ISCTR,2020-01-22,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/813804,pdf_text
+ISMEN,2020-02-10,conventional_bond,"1.900.000.000.-TL ihraç tavanı dahilinde, 1.450.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belge",https://www.kap.org.tr/tr/Bildirim/817997,title
+NTHOL,2020-02-08,conventional_bond,Yurtdışı Tahvil İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/817732,title
+NTHOL,2020-02-08,conventional_bond,Yurtiçi Tahvil İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/817729,title
+GARAN,2020-02-14,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/818982,title
+GLYHO,2020-02-21,conventional_bond,Şirketimizin borçlanma aracı ihracına ilişkin İhraç Belgesi?nin tadil edilmesi hk. ,https://www.kap.org.tr/tr/Bildirim/820868,title
+ISCTR,2020-02-20,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/820397,pdf_text
+VAKBN,2020-03-10,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/825789,title
+VAKBN,2020-03-10,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/825788,title
+NUGYO,2020-03-13,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/828852,pdf_text
+AGHOL,2020-03-13,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/827741,title
+AGHOL,2020-03-13,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/827720,title
+VESTL,2020-03-23,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/831367,pdf_text
+YKBNK,2020-03-20,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/831094,pdf_text
+AKCNS,2020-04-06,conventional_bond,İhraç Tavanına İlişkin Sermaye Piyasası Kurulu Onayı ,https://www.kap.org.tr/tr/Bildirim/834884,pdf_text
+VAKBN,2020-04-02,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/833963,title
+AKBNK,2020-04-18,conventional_bond,Yapılandırılmış Borçlanma Aracı Yıllık İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi.,https://www.kap.org.tr/tr/Bildirim/839140,title
+AKBNK,2020-04-18,conventional_bond,Yurt Dışında İTMK İhracı Yıllık İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/839137,pdf_text
+HALKB,2020-05-07,conventional_bond,İpotek Teminatlı Menkul Kıymet İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/843152,pdf_text
+VAKBN,2020-05-16,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/845543,pdf_text
+HALKB,2020-05-16,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/845541,pdf_text
+KARSN,2020-05-15,conventional_bond,Borçlanma Aracı İhraç Belgesi ve Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/845304,title
+ISMEN,2020-05-28,conventional_bond,"1.900.000.000.-TL ihraç tavanı dahilinde, 450.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi",https://www.kap.org.tr/tr/Bildirim/847170,title
+ISCTR,2020-06-08,other,Yurt Dışında İpotek Teminatlı Menkul Kıymet İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/849916,pdf_text
+CIMSA,2020-06-05,conventional_bond,Borçlanma aracına ilişkin İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/849582,title
+ISFIN,2020-06-29,conventional_bond,Sermaye Piyasası Kurulu Onaylı Borçlanma Aracı İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/853277,title
+VAKBN,2020-07-01,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/853731,title
+GLYHO,2020-07-01,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/853629,pdf_text
+VAKBN,2020-07-09,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/858312,title
+VAKBN,2020-07-09,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/858309,title
+AKBNK,2020-07-07,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı.,https://www.kap.org.tr/tr/Bildirim/856171,title
+VAKBN,2020-07-14,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/859830,title
+ISGYO,2020-07-14,conventional_bond,Borçlanma Araçları İhraç Belgesi Onayı,https://www.kap.org.tr/tr/Bildirim/859769,title
+AKBNK,2020-07-25,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onayı.,https://www.kap.org.tr/tr/Bildirim/861701,title
+AKBNK,2020-07-29,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/863488,title
+MGROS,2020-08-24,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/870791,title
+VAKBN,2020-08-25,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/871038,title
+MPARK,2020-08-25,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/871005,pdf_text
+VAKBN,2020-09-07,conventional_bond,"GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.
+",https://www.kap.org.tr/tr/Bildirim/873741,title
+VAKBN,2020-09-02,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/872965,title
+TSKB,2020-09-22,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/876182,pdf_text
+VAKBN,2020-09-22,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/876135,title
+VAKBN,2020-10-09,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/880498,title
+ZOREN,2020-10-19,conventional_bond,19.10.2020 tarihli İhraç Tavanına İlişkin Bildirim hk.,https://www.kap.org.tr/tr/Bildirim/882406,pdf_text
+ULKER,2020-10-19,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/882338,pdf_text
+SKBNK,2020-10-24,other,Sermaye Piyasası Kurulu Tarafından Onaylanan İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/883476,pdf_text
+ULKER,2020-10-24,conventional_bond,Tertip İhraç Belgesi Başvurusu Onayı,https://www.kap.org.tr/tr/Bildirim/883452,pdf_text
+VAKBN,2020-10-23,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/883309,title
+ULKER,2020-10-22,conventional_bond,Tertip İhraç Belgesi Başvurusu,https://www.kap.org.tr/tr/Bildirim/883064,pdf_text
+ISCTR,2020-10-30,conventional_bond,Yurtiçinde Sermaye Benzeri Tahvil İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/884952,title
+ISCTR,2020-11-16,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/888638,title
+MOGAN,2020-11-11,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/887988,pdf_text
+YKBNK,2020-11-19,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/889186,title
+TUPRS,2020-11-17,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK onayı ,https://www.kap.org.tr/tr/Bildirim/888901,title
+DSTKF,2020-12-04,other,"İhraç Belgesi ve Eki - Başvuru Formu
+",https://www.kap.org.tr/tr/Bildirim/891443,pdf_text
+HEKTS,2020-12-18,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/893874,title
+MEGAP,2020-12-18,other,Sermaye Piyasası Kurulu tarafından onaylanan İhraç Belge,https://www.kap.org.tr/tr/Bildirim/893849,pdf_text
+ARCLK,2020-12-29,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/895279,title
+GARAN,2020-12-26,conventional_bond,"Borçlanma Araçları Onayı - SPK Bülten
+",https://www.kap.org.tr/tr/Bildirim/895029,title
+LINK,2020-12-26,other,Bedelsiz sermaye artırımına ilişkin onaylı ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/895015,pdf_text
+VAKBN,2020-12-26,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/895010,title
+KARTN,2020-12-24,other,23.12.2020 Tarihli Bildirimimiz Eki Borsa İhraç Belgesi SPK Tarafından Revize Edilmiştir.,https://www.kap.org.tr/tr/Bildirim/894725,pdf_text
+KARTN,2020-12-23,other,Şirketimiz Sermayesinin 75.000.000 TL ye Çıkarılmasına İlişkin Borsa İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/894406,pdf_text
+VAKBN,2020-12-22,conventional_bond,"GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.
+",https://www.kap.org.tr/tr/Bildirim/894273,title
+ENJSA,2020-12-22,other,İhraç Limitine İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/894245,pdf_text
+VAKBN,2020-12-31,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/895735,title
+VAKBN,2021-01-11,conventional_bond,Yurtdışı Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/900433,title
+ISCTR,2021-01-09,conventional_bond,"Yurtdışında İhraç Edilmek Üzere Tahvil ve Bono İhracı
+",https://www.kap.org.tr/tr/Bildirim/898508,title
+PGSUS,2021-01-07,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesi için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/897582,title
+YKBNK,2021-01-05,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/896977,title
+TSKB,2021-01-15,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/902225,pdf_text
+ODAS,2021-01-13,conventional_bond,SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/901646,pdf_text
+DZGYO,2021-01-26,conventional_bond,Borçlanma aracı ihracına ilişkin başvurumuzun SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/904278,title
+VAKBN,2021-01-25,other,İpotek Teminatlı Menkul Kıymet İhracı İçin SPK ve BDDK Başvurusu hk. ,https://www.kap.org.tr/tr/Bildirim/904207,pdf_text
+YKBNK,2021-01-21,conventional_bond,Yurt dışı sermaye benzeri tahvil tertip ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/903599,title
+HLGYO,2021-01-20,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/903334,title
+VAKBN,2021-03-01,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/913850,title
+AGHOL,2021-02-27,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/913604,title
+ISCTR,2021-02-26,conventional_bond,Tertip İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/913053,pdf_text
+NUGYO,2021-02-25,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/912901,pdf_text
+GARAN,2021-02-25,conventional_bond, Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/912699,title
+ISMEN,2021-03-16,other,SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/918294,pdf_text
+ISMEN,2021-03-16,conventional_bond,SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/918293,pdf_text
+ISMEN,2021-03-16,conventional_bond,SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/918292,pdf_text
+ISFIN,2021-03-27,conventional_bond,Sermaye Piyasası Kurulu Onaylı Borçlanma Aracı İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/921191,title
+YKBNK,2021-03-26,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/921140,title
+PGSUS,2021-04-05,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/923318,title
+TUPRS,2021-04-13,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK onayı ,https://www.kap.org.tr/tr/Bildirim/926945,title
+ZOREN,2021-04-12,conventional_bond,Yurt dışında borçlanma aracı ihracına ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/926812,title
+VAKBN,2021-04-12,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/926723,title
+ULUUN,2021-04-07,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/924166,pdf_text
+YKBNK,2021-04-06,other,İpotek Teminatlı Menkul Kıymet İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/923782,pdf_text
+ISGYO,2021-04-19,conventional_bond,Borçlanma araçları ihracına ilişkin Sermaye Piyasası Kurulu onayı ,https://www.kap.org.tr/tr/Bildirim/929250,title
+PGSUS,2021-04-30,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/933094,title
+AKBNK,2021-04-27,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/931338,title
+AKBNK,2021-04-27,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/931330,title
+ARCLK,2021-05-08,conventional_bond,Yurtdışında yerleşik kişilere satılmak üzere borçlanma aracı ihracına ilişkin gelişmeler,https://www.kap.org.tr/tr/Bildirim/935453,title
+JANTS,2021-05-05,other,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/934660,pdf_text
+VESTL,2021-05-04,conventional_bond,İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/934469,pdf_text
+VESBE,2021-05-04,conventional_bond,İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/934467,pdf_text
+AEFES,2021-05-24,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/937415,title
+AYGAZ,2021-05-22,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/937266,pdf_text
+ZOREN,2021-05-31,conventional_bond,Yurt dışında borçlanma aracı ihracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/939077,title
+ARCLK,2021-05-27,conventional_bond,Yurtdışında yerleşik kişilere satılmak üzere borçlanma aracı ihracına ilişkin gelişmeler,https://www.kap.org.tr/tr/Bildirim/938308,title
+ORGE,2021-06-07,other,Sermaye Artırımına ilişkin İhraç Belgesinin onaylanması,https://www.kap.org.tr/tr/Bildirim/940357,pdf_text
+DOAS,2021-06-07,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/940344,title
+VAKBN,2021-06-08,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/940944,title
+AKBNK,2021-06-19,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/943210,title
+MPARK,2021-06-15,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/942373,title
+LOGO,2021-06-15,other,Bedelsiz sermaye artırımına ilişkin İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/942339,pdf_text
+AEFES,2021-06-29,conventional_bond,Borçlanma Aracı İhracına İlişkin Yüklenim Sözleşmesi ve Tertip İhraç Belgesi Hk,https://www.kap.org.tr/tr/Bildirim/944656,title
+ARENA,2021-06-23,other,Bedelsiz Sermaye Arttırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/943646,pdf_text
+SASA,2021-06-22,conventional_bond,Paya Dönüştürülebilir Tahvil Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/943546,title
+VAKBN,2021-06-30,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk. ,https://www.kap.org.tr/tr/Bildirim/945056,title
+NUGYO,2021-06-29,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/944688,title
+ISCTR,2021-07-12,other,Yurt Dışında İpotek Teminatlı Menkul Kıymet İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/950361,pdf_text
+GARAN,2021-07-06,conventional_bond,"Borçlanma Aracı İhraç Limiti Başvurusu hk.
+",https://www.kap.org.tr/tr/Bildirim/946818,title
+GARAN,2021-07-06,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk,https://www.kap.org.tr/tr/Bildirim/946817,title
+AYDEM,2021-07-16,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/951507,title
+ZOREN,2021-07-27,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/951880,pdf_text
+AYDEM,2021-07-29,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/952462,title
+QUAGR,2021-08-06,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/955138,title
+ISCTR,2021-08-16,conventional_bond,Tertip İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/958328,pdf_text
+AKBNK,2021-08-21,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/959813,title
+AKBNK,2021-08-21,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/959812,title
+ISCTR,2021-08-17,conventional_bond,"Tertip İhraç Belgesi 
+",https://www.kap.org.tr/tr/Bildirim/958671,pdf_text
+GEDZA,2021-08-26,other,Sermaye Piyasası Kurulu'nun Kar payından bedelsiz Sermaye Artırımına ilişkin İhraç Belgesi Onayı hk.,https://www.kap.org.tr/tr/Bildirim/960496,pdf_text
+GLYHO,2021-08-26,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/960457,pdf_text
+KAREL,2021-09-01,other,Bedelsiz Sermaye Arttırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/961174,pdf_text
+VAKBN,2021-09-01,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/961137,title
+ISCTR,2021-09-10,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/963239,pdf_text
+SKBNK,2021-09-21,other,İhraç Tavanına İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/964621,pdf_text
+AKSEN,2021-09-27,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/965306,pdf_text
+OYAKC,2021-10-09,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/969097,title
+GOZDE,2021-10-13,conventional_bond,Sermaye Piyasası Kurulu Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/970128,pdf_text
+VESBE,2021-10-12,other,SPK Onaylı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/969713,pdf_text
+SKBNK,2021-11-18,other,Sermaye Piyasası Kurulu Tarafından Onaylanan İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/978394,pdf_text
+YKBNK,2021-11-24,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/979395,title
+ARCLK,2021-12-07,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/981308,title
+ARZUM,2021-12-02,conventional_bond,SPK Onaylı İhraç Belgesi ve Eki ile Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/980700,pdf_text
+VAKBN,2021-12-10,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/982681,title
+ENJSA,2021-12-20,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı ,https://www.kap.org.tr/tr/Bildirim/984631,title
+DSTKF,2021-12-17,other,İhraç Belgesi ve Eki - Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/984399,pdf_text
+ISCTR,2021-12-14,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/983119,title
+ISCTR,2021-12-27,conventional_bond,Yurtiçi Sermaye Benzeri Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/986324,title
+VAKBN,2021-12-24,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/986025,title
+VAKBN,2022-01-03,conventional_bond,Yurtdışı Borçlanma Aracı İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/988173,title
+YKBNK,2022-01-03,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/988039,title
+YKBNK,2022-01-03,conventional_bond,"Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/987773,title
+ISCTR,2021-12-31,conventional_bond,"Yurt Dışında İhraç Edilmek Üzere Tahvil, Bono veya Benzeri Türden Borçlanma Aracı İhracı ",https://www.kap.org.tr/tr/Bildirim/987491,title
+GARAN,2022-01-18,conventional_bond,"Borçlanma Araçları Onayı  SPK Bülten
+",https://www.kap.org.tr/tr/Bildirim/994725,title
+VAKBN,2022-01-12,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/993065,title
+HLGYO,2022-01-12,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/992829,title
+CCOLA,2022-01-11,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/992624,title
+HEKTS,2022-02-05,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/999638,title
+VAKBN,2022-02-03,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/999274,title
+GLYHO,2022-02-10,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1000714,pdf_text
+MEDTR,2022-02-21,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1003184,pdf_text
+ARCLK,2022-02-21,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1003094,title
+SASA,2022-03-01,conventional_bond,  Yurt Dışında Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1005146,title
+ISMEN,2022-02-26,conventional_bond,SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/1004772,pdf_text
+VAKBN,2022-02-26,conventional_bond,"GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.
+",https://www.kap.org.tr/tr/Bildirim/1004650,title
+DYOBY,2022-03-05,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1007528,title
+HALKB,2022-03-05,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1007428,pdf_text
+VAKBN,2022-03-05,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1007427,pdf_text
+AGHOL,2022-03-15,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1010398,title
+YKBNK,2022-03-14,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1010369,title
+CIMSA,2022-03-12,conventional_bond,Borçlanma aracına ilişkin İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1009724,title
+GARAN,2022-03-10,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/1008773,title
+NUGYO,2022-03-21,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1011747,pdf_text
+ZOREN,2022-03-19,conventional_bond,NİTELİKLİ YATIRIMCILARA SATIŞ ,https://www.kap.org.tr/tr/Bildirim/1011501,pdf_text
+TTKOM,2022-03-19,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1011480,title
+ISGYO,2022-03-15,conventional_bond,Borçlanma araçları ihracına ilişkin Sermaye Piyasası Kurulu onayı,https://www.kap.org.tr/tr/Bildirim/1010499,title
+YKBNK,2022-03-28,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1013469,title
+PETKM,2022-04-02,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1015226,title
+VAKBN,2022-04-07,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1016822,title
+SASA,2022-04-29,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1025581,pdf_text
+YKBNK,2022-05-10,other,Yurdışında İpotek Teminatlı Menkul Kıymet İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1028412,pdf_text
+ISMEN,2022-06-03,conventional_bond,Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu ,https://www.kap.org.tr/tr/Bildirim/1034525,title
+VAKBN,2022-06-01,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1033950,title
+VAKBN,2022-06-13,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1036988,title
+ERCB,2022-06-11,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1036816,title
+ENKAI,2022-06-08,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1035468,pdf_text
+MGROS,2022-06-21,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1038340,title
+PNSUT,2022-06-18,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1038107,title
+YKBNK,2022-06-16,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1037593,title
+TEZOL,2022-06-25,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1039222,pdf_text
+ISCTR,2022-06-25,conventional_bond,"Yeşil ve/veya Sürdürülebilir Tahvil, Bono ve Borçlanma Aracı İhracı",https://www.kap.org.tr/tr/Bildirim/1039209,title
+VESBE,2022-06-25,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1039201,pdf_text
+DMSAS,2022-06-24,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1039014,pdf_text
+VESTL,2022-06-24,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1039001,pdf_text
+VAKBN,2022-06-23,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1038955,title
+AYGAZ,2022-07-08,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1044330,pdf_text
+VAKBN,2022-07-07,conventional_bond,"
+GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.",https://www.kap.org.tr/tr/Bildirim/1043176,title
+ISMEN,2022-07-25,conventional_bond,Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1047514,title
+DOHOL,2022-07-20,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1046996,title
+TTKOM,2022-07-30,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1049719,title
+QUAGR,2022-08-08,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1052766,title
+AKBNK,2022-08-12,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1055089,title
+AKBNK,2022-08-12,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1055088,title
+TUKAS,2022-08-12,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1055074,pdf_text
+VAKBN,2022-08-11,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1054592,title
+MEGAP,2022-08-10,other,Sermaye Piyasası Kurulu Tarafından Onaylanan İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1054196,pdf_text
+YKBNK,2022-08-09,conventional_bond,Yurtdışı sürdürülebilir borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1053429,title
+BRISA,2022-08-23,sukuk,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1057651,pdf_text
+ISCTR,2022-08-23,other,Yurt Dışında İpotek Teminatlı Menkul Kıymet İhraç Limitine İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1057614,pdf_text
+SAYAS,2022-08-22,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1057522,pdf_text
+DYOBY,2022-08-20,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1057251,title
+AKBNK,2022-08-19,conventional_bond,Yurt Dışında Yeşil/Sürdürülebilir Temalı Borçlanma Aracına İlişkin SPK Onaylı İhraç Belgesi.,https://www.kap.org.tr/tr/Bildirim/1057099,title
+AKBNK,2022-08-19,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1057097,title
+VAKBN,2022-08-29,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1058919,title
+ISFIN,2022-08-29,conventional_bond,Borçlanma aracı ihracına ilişkin Sermaye Piyasası Kurulu onayı hakkında,https://www.kap.org.tr/tr/Bildirim/1058839,title
+ISFIN,2022-08-29,conventional_bond,Borçlanma aracı ihracına ilişkin Sermaye Piyasası Kurulu onayı hakkında,https://www.kap.org.tr/tr/Bildirim/1058831,title
+HEKTS,2022-08-27,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında ,https://www.kap.org.tr/tr/Bildirim/1058659,title
+ARCLK,2022-09-03,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1059747,title
+PNSUT,2022-09-03,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1059735,title
+MAVI,2022-09-13,conventional_bond,Borçlanma İhraç Tavanı YK Kararı,https://www.kap.org.tr/tr/Bildirim/1062490,title
+ISMEN,2022-09-09,conventional_bond,SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1062008,pdf_text
+GENTS,2022-09-08,other,İhraç Belgesi Birleşme Nedeni ile Sermaye Piyasası Araçlarına İlişkin ,https://www.kap.org.tr/tr/Bildirim/1061561,pdf_text
+BRISA,2022-09-07,other,"Tertip İhraç Belgesi (Nitelikli, 300 Mn TL)",https://www.kap.org.tr/tr/Bildirim/1061062,pdf_text
+DEVA,2022-09-19,conventional_bond,Borçlanma aracı İhraç Belgesinin SPK onayı ,https://www.kap.org.tr/tr/Bildirim/1064010,title
+ISCTR,2022-09-16,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1063639,pdf_text
+YKBNK,2022-09-16,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1063531,title
+KAREL,2022-09-14,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1062855,title
+SISE,2022-09-13,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1062528,title
+EREGL,2022-09-24,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1065035,title
+AKSA,2022-09-23,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1064985,title
+YKBNK,2022-09-22,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1064639,title
+YKBNK,2022-09-22,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1064638,title
+BRISA,2022-09-22,other,"Tertip İhraç Belgesi (Nitelikli, 250 Mn TL)",https://www.kap.org.tr/tr/Bildirim/1064580,pdf_text
+MPARK,2022-10-03,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/1066531,title
+TARKM,2022-09-29,other,Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. onaylı ihraç belgesini SPK'dan almıştır.,https://www.kap.org.tr/tr/Bildirim/1065872,pdf_text
+TARKM,2022-09-29,other,Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş.'nin SPK tarafından onaylanan ihraç belgesi kapsamında iletilen başvuru formu,https://www.kap.org.tr/tr/Bildirim/1065871,pdf_text
+TUPRS,2022-10-18,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1072565,title
+VAKBN,2022-10-17,conventional_bond,"Sermaye Benzeri Borçlanma Aracı İhraç Tavanı SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1072438,title
+VAKBN,2022-10-13,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1071600,title
+ISMEN,2022-10-11,conventional_bond,Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1070695,title
+CCOLA,2022-10-24,conventional_bond,Bono İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1073518,title
+OYAKC,2022-10-22,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1073409,title
+TTRAK,2022-10-22,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1073337,title
+BRISA,2022-10-21,other,"Tertip İhraç Belgesi (Nitelikli, 300 Mn TL)",https://www.kap.org.tr/tr/Bildirim/1073206,pdf_text
+YKBNK,2022-10-20,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1073104,title
+ENJSA,2022-10-19,conventional_bond,Yurtiçinde yeşil borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1072828,title
+AGHOL,2022-11-01,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1075538,title
+QUAGR,2022-10-31,sukuk,Kira Sertifikası İhraç Tavanı Onayı Hk.,https://www.kap.org.tr/tr/Bildirim/1075261,title
+SASA,2022-10-28,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1075049,pdf_text
+FORMT,2022-10-25,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1073882,pdf_text
+AEFES,2022-11-05,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1076963,title
+TCELL,2022-11-04,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1076843,title
+GUBRF,2022-11-02,conventional_bond,Yurt İçi Borçlanma Aracı İhraç Belgesi SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1076128,title
+MAVI,2022-11-01,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1075904,title
+ZOREN,2022-11-14,conventional_bond,Nitelikli Yatırımcılara Satış ,https://www.kap.org.tr/tr/Bildirim/1079807,pdf_text
+QUAGR,2022-11-14,other,Tertip İhraç Belgesi Onayı Hk.,https://www.kap.org.tr/tr/Bildirim/1079766,pdf_text
+INDES,2022-11-28,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Onayı.,https://www.kap.org.tr/tr/Bildirim/1082428,title
+ISCTR,2022-11-26,conventional_bond,Yurtiçi Sermaye Benzeri Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1082394,title
+ISCTR,2022-11-26,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1082393,title
+KMPUR,2022-11-26,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1082361,title
+BRISA,2022-11-25,sukuk,"Tertip İhraç Belgesi (Nitelikli, 156.400.000 TL)",https://www.kap.org.tr/tr/Bildirim/1082231,pdf_text
+YKBNK,2022-11-25,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1082212,title
+YKBNK,2022-11-24,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1081957,title
+ISCTR,2022-11-23,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1081870,pdf_text
+VESTL,2022-12-05,conventional_bond,İhraç Belgesi Onayı Hakkında.,https://www.kap.org.tr/tr/Bildirim/1084415,pdf_text
+SASA,2022-12-05,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1084132,pdf_text
+YKBNK,2022-12-01,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1083379,title
+VAKBN,2022-11-30,conventional_bond,GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.,https://www.kap.org.tr/tr/Bildirim/1083152,title
+CIMSA,2022-12-13,sukuk,Kira Sertifikasına ilişkin İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1086703,title
+YKBNK,2022-12-08,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1085786,title
+BRISA,2022-12-20,sukuk,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1088589,pdf_text
+GLYHO,2022-12-20,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1088491,pdf_text
+YKBNK,2022-12-20,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1088487,title
+YKBNK,2022-12-20,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1088485,title
+HLGYO,2022-12-17,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1088194,title
+AKBNK,2022-12-14,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1087119,title
+AKBNK,2022-12-14,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1087116,title
+YKBNK,2022-12-13,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1086893,title
+ENJSA,2022-12-13,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1086847,title
+SKBNK,2022-12-13,conventional_bond,"İhraç Tavanına İlişkin SPK Onaylı İhraç Belgesi Hk.
+
+",https://www.kap.org.tr/tr/Bildirim/1086792,pdf_text
+DARDL,2022-12-23,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Onayı.,https://www.kap.org.tr/tr/Bildirim/1089475,title
+ADEL,2022-12-31,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1091655,title
+EREGL,2022-12-31,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1091641,title
+PNSUT,2022-12-31,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1091638,title
+SASA,2022-12-31,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1091595,pdf_text
+DSTKF,2023-01-09,other,İhraç Belgesi ve Eki - Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1096689,pdf_text
+VAKBN,2023-01-06,conventional_bond,Yurtdışı Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1095424,title
+ISCTR,2023-01-06,conventional_bond,Yurt Dışında Tahvil veya Finansman Bonosu İhracı,https://www.kap.org.tr/tr/Bildirim/1095385,title
+SELEC,2023-01-04,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1093032,pdf_text
+TTKOM,2023-01-17,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1102655,title
+TKNSA,2023-01-16,conventional_bond,Borçlanma Aracı İhraç belgesinin SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1102610,title
+CONSE,2023-01-16,conventional_bond,"SPK Onayı ve İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1102395,pdf_text
+BRISA,2023-01-13,conventional_bond,Borçlanma aracına ilişkin İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1102155,title
+DSTKF,2023-01-13,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1102084,pdf_text
+YKBNK,2023-01-12,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1100687,title
+YKBNK,2023-01-12,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1100686,title
+DSTKF,2023-01-11,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1100318,pdf_text
+BANVT,2023-01-23,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1103623,title
+DSTKF,2023-01-20,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1103451,pdf_text
+YKBNK,2023-01-20,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1103364,title
+SARKY,2023-01-18,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı Hakkında,https://www.kap.org.tr/tr/Bildirim/1102903,title
+AKBNK,2023-01-30,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1105664,title
+YKBNK,2023-01-27,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1105382,title
+ARZUM,2023-01-25,conventional_bond,"SPK Onaylı İhraç Belgesi ve Eki ile Başvuru Formu
+",https://www.kap.org.tr/tr/Bildirim/1104647,pdf_text
+YKBNK,2023-01-24,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1104268,title
+OTKAR,2023-01-24,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1103987,title
+SASA,2023-01-31,conventional_bond,Paya Dönüştürülebilir Tahvil Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1107063,title
+SASA,2023-01-31,conventional_bond,Paya Dönüştürülebilir Tahvil İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1107062,title
+VAKBN,2023-02-20,conventional_bond,"GMTN programı çerçevesinde Türkiye dışında borçlanma aracı ihracı SPK onayı hk.
+",https://www.kap.org.tr/tr/Bildirim/1115151,title
+TSKB,2023-02-15,conventional_bond,"Yurt Dışında Yeşil ve/veya Sürdürülebilir Tahvil, Bono ve Borçlanma Aracı İhracı İçin SPK Onayı",https://www.kap.org.tr/tr/Bildirim/1113540,title
+TSKB,2023-02-15,conventional_bond,Borçlanma Aracı İhracı İçin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1113538,title
+DSTKF,2023-02-27,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1117061,pdf_text
+SKBNK,2023-02-25,conventional_bond,Yurt Dışı Yeşil/Sürdürülebilir Borçlanma Aracı İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1116876,title
+SKBNK,2023-02-25,conventional_bond,Yurt Dışı Borçlanma Aracı İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1116875,title
+ISCTR,2023-02-23,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1116380,pdf_text
+GARAN,2023-03-07,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/1120639,title
+ISCTR,2023-03-06,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1120518,pdf_text
+BIENY,2023-03-03,conventional_bond,İhraç Belgesi Onayı,https://www.kap.org.tr/tr/Bildirim/1119512,pdf_text
+DSTKF,2023-03-02,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1118967,pdf_text
+SELEC,2023-03-17,conventional_bond,Borçlanma Aracı İhracına Aracılık Konusunda İlave Yetkilendirme,https://www.kap.org.tr/tr/Bildirim/1125817,title
+ISCTR,2023-03-15,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1124548,pdf_text
+ISCTR,2023-03-24,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1127839,pdf_text
+ISCTR,2023-03-21,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1126788,pdf_text
+YKBNK,2023-03-21,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1126611,title
+HALKB,2023-04-04,other,İpotek Teminatlı Menkul Kıymet İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1131263,pdf_text
+VAKBN,2023-03-28,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1128524,pdf_text
+HALKB,2023-03-28,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1128510,pdf_text
+DYOBY,2023-04-08,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1134147,title
+ISCTR,2023-04-06,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1132358,pdf_text
+MPARK,2023-04-04,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/1131444,title
+ISCTR,2023-04-13,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1137717,pdf_text
+TCELL,2023-04-29,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1143629,title
+BIOEN,2023-04-26,sukuk,Onaylı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1140999,pdf_text
+AKBNK,2023-04-25,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1140688,title
+AKBNK,2023-04-25,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1140687,title
+YKBNK,2023-05-05,conventional_bond,Yurtdışı sürdürülebilir/yeşil borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1147285,title
+YKBNK,2023-05-05,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1147284,title
+ISCTR,2023-05-03,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1146345,pdf_text
+ISCTR,2023-05-12,conventional_bond,Tertip İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1151061,pdf_text
+ZOREN,2023-05-12,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1150965,pdf_text
+YKBNK,2023-05-10,other,Yurtdışı ipotek teminatlı menkul kıymet ihraç limitine ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1149558,pdf_text
+ISCTR,2023-05-10,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1149383,pdf_text
+DSTKF,2023-05-22,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1152573,pdf_text
+SASA,2023-05-19,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1152481,pdf_text
+ISCTR,2023-05-29,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1154293,pdf_text
+DSTKF,2023-05-24,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1153288,pdf_text
+AKBNK,2023-06-05,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı.,https://www.kap.org.tr/tr/Bildirim/1156029,title
+ISGYO,2023-06-19,conventional_bond,Borçlanma Araçları İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1159976,title
+DAPGM,2023-06-17,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1159546,pdf_text
+YKBNK,2023-06-16,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1159334,title
+ISCTR,2023-06-16,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1159314,pdf_text
+ISCTR,2023-06-13,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1158287,pdf_text
+HEKTS,2023-06-23,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/1161431,title
+AKBNK,2023-06-22,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1161108,title
+AKBNK,2023-06-22,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1161107,title
+TEZOL,2023-07-11,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1169671,pdf_text
+TUKAS,2023-07-07,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1167345,pdf_text
+AKBNK,2023-07-06,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1166238,title
+AKBNK,2023-07-13,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1171319,title
+YKBNK,2023-07-12,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1170813,title
+AKBNK,2023-07-24,conventional_bond,Yurtdışı Piyasalara Yeşil/Sürdürülebilir Temalı Sermaye Benzeri Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1174506,title
+VESBE,2023-07-24,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1174419,pdf_text
+ARCLK,2023-07-22,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1174329,title
+ISMEN,2023-07-18,other,Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1172987,pdf_text
+DYOBY,2023-07-31,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1177205,title
+GARAN,2023-07-29,conventional_bond,Medium Term Note Programı Kapsamında  Yurtdışı Piyasalara Tahvil İhracının Tamamlanması ,https://www.kap.org.tr/tr/Bildirim/1176721,title
+ISCTR,2023-07-27,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1175742,pdf_text
+OZKGY,2023-07-27,other,Sermaye artırımına ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1175499,pdf_text
+HEKTS,2023-08-05,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/1181107,title
+ZOREN,2023-08-04,conventional_bond,Nitelikli Yatırımcılara Satış ,https://www.kap.org.tr/tr/Bildirim/1180897,pdf_text
+YKBNK,2023-08-03,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1180295,title
+SASA,2023-08-01,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1178861,pdf_text
+QUAGR,2023-08-10,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1183812,title
+MNDRS,2023-08-09,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1182818,pdf_text
+YKBNK,2023-08-29,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1189977,title
+YKBNK,2023-08-29,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1189976,title
+TTRAK,2023-08-26,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1189778,title
+DEVA,2023-08-25,conventional_bond,Borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1189690,title
+YKBNK,2023-08-23,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1188510,title
+YKBNK,2023-08-23,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1188509,title
+AYGAZ,2023-09-04,conventional_bond,Yurt içinde borçlanma aracı ihracına ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1191352,title
+YKBNK,2023-09-04,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1191202,title
+VAKBN,2023-09-02,conventional_bond,Borçlanma Aracı İhraç Limiti SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1190952,title
+KARSN,2023-09-01,conventional_bond,Yurt içi Borçlanma Aracı İhraç Belgesi SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1190885,title
+ULKER,2023-08-30,other,"Birleşme İşlemi
+Kapsamında İhraç Belgesi SPK Onayı",https://www.kap.org.tr/tr/Bildirim/1190329,pdf_text
+GEDZA,2023-08-29,other,Sermaye Piyasası Kurulu'nun Kar payından bedelsiz Sermaye Artırımına ilişkin İhraç Belgesi Onayı hk.,https://www.kap.org.tr/tr/Bildirim/1190264,pdf_text
+ISCTR,2023-09-11,conventional_bond,"Yeşil ve/veya Sürdürülebilir Tahvil, Bono ve Borçlanma Aracı İhracı",https://www.kap.org.tr/tr/Bildirim/1193752,title
+ISCTR,2023-09-08,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1193281,pdf_text
+VAKBN,2023-09-07,conventional_bond,GMTN Programı Çerçevesinde Türkiye Dışında Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1192594,title
+NTGAZ,2023-09-07,conventional_bond,Borçlanma aracı ihraç belgesi hk.,https://www.kap.org.tr/tr/Bildirim/1192280,title
+ISFIN,2023-09-05,conventional_bond,Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1191762,pdf_text
+PETUN,2023-09-19,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196058,title
+GARAN,2023-09-19,conventional_bond,Borçlanma Araçları Onayı  SPK Bülten,https://www.kap.org.tr/tr/Bildirim/1195982,title
+SMRTG,2023-09-18,conventional_bond,Borçlanma Aracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1195544,title
+MPARK,2023-09-16,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/1195448,title
+ERCB,2023-09-14,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1194611,title
+YKBNK,2023-09-12,conventional_bond,Yurtdışı sürdürülebilir borçlanma aracı tertip ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1194090,title
+BRSAN,2023-09-26,conventional_bond,Borçlanma aracına ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1197176,title
+SISE,2023-09-25,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1197116,title
+CCOLA,2023-09-25,conventional_bond,Borçlanma aracına ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1197091,title
+FROTO,2023-09-23,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196929,title
+ARCLK,2023-09-23,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196914,title
+CIMSA,2023-09-22,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196741,pdf_text
+YKBNK,2023-09-21,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196609,title
+AKBNK,2023-09-20,conventional_bond,Yurt Dışında Yeşil/Sürdürülebilir Temalı Borçlanma Aracına İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1196460,title
+AKBNK,2023-09-20,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196459,title
+TTKOM,2023-09-20,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1196301,title
+TSKB,2023-09-19,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196219,title
+YKBNK,2023-09-19,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1196129,title
+KORDS,2023-10-03,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1198822,title
+AKCNS,2023-10-03,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1198807,title
+AKBNK,2023-10-03,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1198800,title
+AKBNK,2023-10-03,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1198799,title
+AEFES,2023-09-29,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1198258,title
+IZFAS,2023-09-28,other,TAHSİSLİ SERMAYE ARTIŞI -  İHRAÇ BEGESİ,https://www.kap.org.tr/tr/Bildirim/1197862,pdf_text
+ISCTR,2023-09-27,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1197655,title
+YKBNK,2023-09-27,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1197575,title
+YKBNK,2023-09-27,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1197574,title
+ISCTR,2023-09-27,conventional_bond,Yurt İçi Yeşil/Sürdürülebilir Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1197474,title
+PNSUT,2023-10-09,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1202473,title
+CIMSA,2023-10-07,conventional_bond,Borçlanma aracına ilişkin İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1201392,title
+GLYHO,2023-10-07,conventional_bond,"SPK Onayı ve İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1201244,pdf_text
+YKBNK,2023-10-04,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1199278,title
+ULUUN,2023-10-16,conventional_bond,Yurtiçinde borçlanma aracı ihracına ilişkin SPK onaylı ihraç belgesi hk.,https://www.kap.org.tr/tr/Bildirim/1206779,title
+FROTO,2023-10-14,conventional_bond,Yurtiçinde borçlanma aracı ihraç edilmesine ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1206243,title
+ENJSA,2023-10-14,conventional_bond,Yurtiçinde yeşil borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1206240,title
+SASA,2023-10-13,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1206079,pdf_text
+ISCTR,2023-10-13,conventional_bond, Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1206066,title
+YKBNK,2023-10-13,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1205784,title
+GARAN,2023-10-11,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1204111,title
+GARAN,2023-10-11,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1203938,title
+SELEC,2023-10-21,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1208320,pdf_text
+AGHOL,2023-10-18,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1207411,title
+YKBNK,2023-10-25,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1209684,title
+ISGYO,2023-11-06,conventional_bond,Borçlanma Araçları İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1214530,title
+YEOTK,2023-11-06,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1214480,title
+ZOREN,2023-11-06,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1214258,pdf_text
+PEKGY,2023-11-03,conventional_bond,1.500.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1214007,title
+ISMEN,2023-11-01,conventional_bond,Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1212880,pdf_text
+SUNTK,2023-11-01,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1212773,pdf_text
+ARCLK,2023-11-14,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1217563,title
+CANTE,2023-11-07,other,Tahsisli Sermaye Artırımı Süreci SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1214920,pdf_text
+RALYH,2023-11-17,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1218688,title
+ARCLK,2023-11-17,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1218501,title
+ISCTR,2023-11-16,conventional_bond,Yurtiçi Sermaye Benzeri Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1218486,title
+YKBNK,2023-11-16,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1218396,title
+ISCTR,2023-11-16,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1218264,title
+MIATK,2023-11-15,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1217974,pdf_text
+ISCTR,2023-11-14,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1217713,title
+ISCTR,2023-11-27,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1220144,title
+ARZUM,2023-11-24,conventional_bond,"SPK Onaylı İhraç Belgesi ve Eki ile Başvuru Formu
+",https://www.kap.org.tr/tr/Bildirim/1219876,pdf_text
+TAVHL,2023-11-24,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1219802,title
+YKBNK,2023-11-24,conventional_bond,Yurtdışı sürdürülebilir borçlanma aracı tertip ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1219790,title
+GARAN,2023-11-23,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk,https://www.kap.org.tr/tr/Bildirim/1219531,title
+GARAN,2023-11-23,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/1219530,title
+VESBE,2023-11-21,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1219079,title
+ISCTR,2023-11-29,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1220828,title
+TSKB,2023-11-28,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1220597,pdf_text
+BIENY,2023-12-11,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1224443,title
+YKBNK,2023-12-11,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1224374,title
+CCOLA,2023-12-11,conventional_bond,  Borçlanma aracı ihracına ilişkin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1224268,title
+ISCTR,2023-12-07,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi - Güncelleme,https://www.kap.org.tr/tr/Bildirim/1223716,title
+ISCTR,2023-12-07,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1223635,title
+KAREL,2023-12-07,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1223447,title
+YKBNK,2023-12-07,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1223385,title
+DYOBY,2023-12-06,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1222735,title
+ENJSA,2023-12-06,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1222601,title
+ADEL,2023-12-06,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1222526,title
+TAVHL,2023-12-06,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1222518,title
+TAVHL,2023-12-06,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1222495,title
+DARDL,2023-12-05,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı Hk.,https://www.kap.org.tr/tr/Bildirim/1222261,title
+KLSER,2023-12-19,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1226759,title
+YKBNK,2023-12-18,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1226394,title
+OYAKC,2023-12-16,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1226235,title
+YKBNK,2023-12-15,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgeleri,https://www.kap.org.tr/tr/Bildirim/1226094,title
+ISCTR,2023-12-13,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1225483,title
+YKBNK,2023-12-13,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1225298,title
+MGROS,2023-12-26,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1229090,title
+TUPRS,2023-12-26,conventional_bond,Yurt İçi Borçlanma Aracı İhracına İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1229081,title
+ISCTR,2023-12-25,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1228990,title
+ISCTR,2023-12-25,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1228761,title
+ISCTR,2023-12-20,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1227373,title
+YKBNK,2023-12-19,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgeleri,https://www.kap.org.tr/tr/Bildirim/1227024,title
+MAVI,2023-12-29,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1230724,title
+YKBNK,2023-12-29,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1230521,title
+ISCTR,2023-12-27,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1229750,title
+ISCTR,2023-12-27,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1229718,title
+YKBNK,2023-12-26,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1229185,title
+YKBNK,2024-01-08,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1234094,title
+ISCTR,2024-01-05,other,Yurt Dışında İpotek Teminatlı Menkul Kıymet İhraç Limitine İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1233104,pdf_text
+YKBNK,2024-01-04,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1232393,title
+VAKBN,2024-01-04,conventional_bond,GMTN Programı Çerçevesinde Türkiye Dışında Borçlanma Aracı İhracı SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1232219,title
+VAKBN,2024-01-04,conventional_bond,GMTN Programı Çerçevesinde Türkiye Dışında Sürdürülebilir Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1232217,title
+VESTL,2024-01-02,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1231474,title
+MAVI,2024-01-02,conventional_bond,"Borçlanma Aracı İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1231186,title
+GARAN,2024-01-12,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1238623,title
+GARAN,2024-01-12,conventional_bond,Medium Term Note (MTN) programı kapsamında yurtdışında ihraç edilen borçlanma aracının itfası,https://www.kap.org.tr/tr/Bildirim/1238622,title
+ISCTR,2024-01-11,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1238350,title
+YKBNK,2024-01-11,conventional_bond,Yurtdışı sermaye benzeri tahvil tertip ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1238331,title
+HEKTS,2024-01-11,conventional_bond,Borçlanma aracına ilişkin ihraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/1238228,title
+SKBNK,2024-01-11,conventional_bond,"İhraç Tavanına İlişkin SPK Onaylı İhraç Belgesi Hk.
+",https://www.kap.org.tr/tr/Bildirim/1238202,pdf_text
+ISCTR,2024-01-11,conventional_bond,Yurt dışında Tahvil veya Finansman Bonosu İhracına İlişkin İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1238173,title
+QUAGR,2024-01-10,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1237922,title
+SKBNK,2024-01-20,conventional_bond,"
+Yeşil/Sürdürülebilir Yurt Dışı Borçlanma Aracı İhraç Limitine ilişkin SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1241770,title
+SKBNK,2024-01-20,conventional_bond,Yurt Dışı Borçlanma Aracı İhraç Limitine ilişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1241769,title
+YKBNK,2024-01-19,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1241575,title
+SASA,2024-01-19,conventional_bond,Yurt İçi Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1241533,title
+ISCTR,2024-01-17,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1241076,title
+GARAN,2024-01-30,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1243373,title
+GARAN,2024-01-29,conventional_bond,Medium Term Note (MTN) programı kapsamında yurtdışında ihraç edilen borçlanma aracının itfası,https://www.kap.org.tr/tr/Bildirim/1243301,title
+TUKAS,2024-01-29,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1243264,title
+DSTKF,2024-01-29,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1243210,pdf_text
+YKBNK,2024-01-25,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1242686,title
+ICUGS,2024-01-25,other,Tahsisli Sermaye Artırımı İhraç Belgesi SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1242617,pdf_text
+ISCTR,2024-02-05,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1246874,title
+SAHOL,2024-02-02,other,Birleşme Kapsamında Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1246429,pdf_text
+ISCTR,2024-02-02,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1246364,title
+ISCTR,2024-02-01,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1246133,title
+AKBNK,2024-02-01,conventional_bond,Yurtdışı Piyasalara Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1246045,title
+DSTKF,2024-02-01,other,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1246018,pdf_text
+ISCTR,2024-01-31,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1244561,title
+ISCTR,2024-01-31,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1244481,title
+YKBNK,2024-01-31,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1244098,title
+ISCTR,2024-01-30,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1243591,title
+ASUZU,2024-02-13,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1248948,title
+SARKY,2024-02-12,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı Hakkında,https://www.kap.org.tr/tr/Bildirim/1248846,title
+ISCTR,2024-02-12,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1248842,title
+VAKBN,2024-02-09,conventional_bond,Yeşil / Sürdürülebilir Borçlanma Aracı İhraç Limiti SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1248576,title
+TSKB,2024-02-08,conventional_bond,Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1248176,pdf_text
+ISCTR,2024-02-08,conventional_bond,Yurt Dışında Sürdürülebilir Tahvil İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1248119,title
+YKBNK,2024-02-07,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1247511,title
+ISCTR,2024-02-06,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1247042,title
+YKBNK,2024-02-06,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1247039,title
+KONTR,2024-02-17,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1250196,title
+ISCTR,2024-02-16,conventional_bond,Yurt Dışında Bono İhracına ilişkin Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1250034,title
+KMPUR,2024-02-15,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1249588,title
+RYSAS,2024-02-14,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1249522,title
+CONSE,2024-02-14,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1249337,pdf_text
+YKBNK,2024-02-13,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1249037,title
+QUAGR,2024-02-24,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1251720,title
+YKBNK,2024-02-21,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1250990,title
+GARAN,2024-02-29,conventional_bond,SPK?nın tertip ihraç belgesi onayı ve Bankamızca yurtdışında ihraç edilen sermaye benzeri tahvil ihracının tamamlanması,https://www.kap.org.tr/tr/Bildirim/1252776,title
+BRISA,2024-02-28,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1252437,title
+TSKB,2024-03-12,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1257717,pdf_text
+VAKBN,2024-03-07,conventional_bond,"Yurtdışı Borçlanma Aracı İhracı SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1256369,title
+YKBNK,2024-03-07,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1256280,title
+BIENY,2024-03-18,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1259639,title
+AKBNK,2024-03-14,conventional_bond,Yurtdışı Piyasalara İlave Ana Sermayeye Dâhil Edilebilir Tahvil İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1258577,title
+KARSN,2024-03-13,sukuk,Kira Sertifikası İhraç Tavanı SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1258235,title
+DAPGM,2024-03-22,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1261493,pdf_text
+TSKB,2024-03-22,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1261174,title
+YKBNK,2024-03-20,conventional_bond,Yurtdışı borçlanma aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1260488,title
+GARAN,2024-04-09,conventional_bond,Borçlanma Aracı İhraç Limiti Başvurusu hk.,https://www.kap.org.tr/tr/Bildirim/1271474,title
+FROTO,2024-04-23,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1276251,title
+YKBNK,2024-04-22,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1276102,title
+GARAN,2024-04-17,conventional_bond,MTN ihracı itfa ,https://www.kap.org.tr/tr/Bildirim/1273064,pdf_text
+VESTL,2024-04-26,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1277583,title
+SKBNK,2024-04-25,other,Revize İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1276645,pdf_text
+ULKER,2024-05-14,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1285855,pdf_text
+VESTL,2024-05-10,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1285033,title
+MEGAP,2024-05-08,other,Tahsisli Sermaye Artırımı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1283246,pdf_text
+TTKOM,2024-05-07,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1282398,title
+TTKOM,2024-05-17,conventional_bond,Tertip İhraç Belgesi Onayı ve Yüklenim Sözleşmesinin İmzalanması,https://www.kap.org.tr/tr/Bildirim/1287182,pdf_text
+SASA,2024-05-22,other,Nakdi ve Tahsisli Sermaye Artırımı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1289608,pdf_text
+JANTS,2024-06-03,other,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/1293647,pdf_text
+GARAN,2024-05-28,conventional_bond,"Tahvil, sermaye benzeri borçlanmalar, özkaynak hesaplamasına dahil edilecek borçlanma aracı ihracı SPK başvurusu",https://www.kap.org.tr/tr/Bildirim/1291785,title
+TCELL,2024-07-02,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1304225,title
+SMRTG,2024-06-28,conventional_bond,Borçlanma Aracına ilişkin SPK onaylı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1302884,title
+VAKBN,2024-06-27,conventional_bond,Yurtdışında sermaye benzeri tahvil ihracına ilişkin SPK onayı ,https://www.kap.org.tr/tr/Bildirim/1302586,title
+ULKER,2024-07-05,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1306815,title
+ZOREN,2024-07-05,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1306810,pdf_text
+CVKMD,2024-07-04,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1305898,title
+EREGL,2024-07-03,conventional_bond,Yurt Dışı Borçlanma Aracı İhraç Edilmesine İlişkin SPK İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1304676,title
+HALKB,2024-07-02,conventional_bond,Sermaye Benzeri Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1304488,title
+TKNSA,2024-07-10,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1311088,title
+EREGL,2024-07-18,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1313326,title
+RALYH,2024-07-25,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1315464,title
+ISGYO,2024-07-24,conventional_bond,Borçlanma Araçları İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1315010,title
+YKBNK,2024-07-24,other,Yurtdışı ipotek teminatlı menkul kıymet ihraç limitine ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1314947,pdf_text
+SISE,2024-08-05,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1320808,title
+BORLS,2024-08-05,conventional_bond,Borçlanma Aracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1320737,title
+DAPGM,2024-08-03,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1320630,pdf_text
+EREGL,2024-07-31,conventional_bond,Yurt Dışı Borçlanma Aracı Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1317155,title
+DYOBY,2024-08-12,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1323875,title
+SASA,2024-08-09,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1323375,pdf_text
+PGSUS,2024-08-09,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1323131,title
+KERVT,2024-08-07,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1322111,pdf_text
+BRISA,2024-08-19,sukuk,Kira Sertifikası Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1326051,title
+PNSUT,2024-08-14,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1324887,title
+ARZUM,2024-08-26,conventional_bond,SPK Onaylı İhraç Belgesi ve Eki ile Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1327797,pdf_text
+KGYO,2024-08-21,other,Tahsisli Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1326675,pdf_text
+ISCTR,2024-09-02,conventional_bond,Yurt Dışında Yeşil ve/veya Sürdürülebilir Tahvil ve/veya Finansman Bonosu Türünden Borçlanma Aracı İhracı,https://www.kap.org.tr/tr/Bildirim/1329276,title
+DOAS,2024-09-10,conventional_bond,Borçlanma Aracı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1332194,title
+PGSUS,2024-09-09,conventional_bond,Yurt Dışında Satılmak Üzere Borçlanma Aracı İhracı Hakkında Gelişmeler - İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1331945,title
+PGSUS,2024-09-06,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1331494,title
+TKFEN,2024-09-23,conventional_bond,Borçlanma Aracı İhracı için SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1336850,title
+ZOREN,2024-09-27,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1338380,title
+ERCB,2024-09-26,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1338064,title
+GLYHO,2024-09-25,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1337369,pdf_text
+BRISA,2024-09-24,sukuk,"Tertip İhraç Belgesi (Nitelikli, 400.000.000 TL)",https://www.kap.org.tr/tr/Bildirim/1337296,pdf_text
+BRISA,2024-09-24,sukuk,"Tertip İhraç Belgesi (Nitelikli, 800.000.000 TL)",https://www.kap.org.tr/tr/Bildirim/1337295,pdf_text
+AKBNK,2024-10-07,conventional_bond,Yurt Dışında Yeşil/Sürdürülebilir Temalı Borçlanma Aracına İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1343013,title
+AKBNK,2024-10-07,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1343011,title
+AKBNK,2024-10-07,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1343010,title
+AKBNK,2024-10-07,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1343009,title
+TSKB,2024-10-07,conventional_bond,İhraç Belgesi      ,https://www.kap.org.tr/tr/Bildirim/1342667,pdf_text
+TSKB,2024-10-07,conventional_bond,"Yurt Dışında Yeşil ve/veya Sürdürülebilir Tahvil, Bono ve Borçlanma Aracı İhracı İçin SPK Onayı",https://www.kap.org.tr/tr/Bildirim/1342664,title
+ZRGYO,2024-10-09,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1346072,title
+AKFIS,2024-10-25,other,Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1350776,pdf_text
+ZOREN,2024-10-22,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1349991,title
+AKFIS,2024-10-30,conventional_bond,"Şirketimize ait 30.06.2024 tarihli (ve karşılaştırmalı olarak sunulan 31.12.2023, 31.12.2022 ve 31.12.2021 tarihli) bağı",https://www.kap.org.tr/tr/Bildirim/1351570,pdf_text
+AEFES,2024-11-19,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1358714,title
+PETUN,2024-11-18,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1358474,title
+MPARK,2024-11-18,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/1358466,title
+BRISA,2024-11-14,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL)
+",https://www.kap.org.tr/tr/Bildirim/1357832,pdf_text
+BRISA,2024-11-14,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL)",https://www.kap.org.tr/tr/Bildirim/1357831,pdf_text
+AKFYE,2024-11-26,other,Tahsisli Sermaye Artırımına İlişkin SPK Onaylı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1360310,pdf_text
+HALKB,2024-11-26,conventional_bond,Sermaye Benzeri Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1360294,title
+VESTL,2024-11-25,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1360164,title
+ALKLC,2024-11-20,conventional_bond,İhraç belgesinin onaylanması,https://www.kap.org.tr/tr/Bildirim/1359183,pdf_text
+ZOREN,2024-11-19,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1358801,pdf_text
+TTKOM,2024-12-03,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1361961,title
+TCELL,2024-12-02,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı   ,https://www.kap.org.tr/tr/Bildirim/1361825,title
+ADEL,2024-11-30,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1361612,title
+PAPIL,2024-11-26,other,Bedelsiz Sermaye Arttırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1360480,pdf_text
+AGHOL,2024-12-10,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1364317,title
+CCOLA,2024-12-09,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1363857,title
+SASA,2024-12-09,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1363850,pdf_text
+CVKMD,2024-12-07,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1363725,title
+SNGYO,2024-12-06,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı Borsa İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1363473,pdf_text
+ISFIN,2024-12-03,conventional_bond,Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1362150,pdf_text
+TEZOL,2024-12-10,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1364592,pdf_text
+BORLS,2024-12-30,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1369652,title
+ISCTR,2024-12-30,conventional_bond,Yurt Dışında Tahvil veya Bono İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1369625,title
+SKBNK,2024-12-30,conventional_bond,İhraç Tavanına İlişkin SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1369540,pdf_text
+GARAN,2024-12-28,conventional_bond,Yeşil/Sürdürülebilir Borçlanma Aracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1369395,title
+PEKGY,2024-12-26,conventional_bond,150.000.000 Euro ihraç tavanlı Tahvil/Finansman Bonosu SPK onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1368773,title
+PEKGY,2024-12-25,conventional_bond,150.000.000 Euro ihraç tavanlı Tahvil/Finansman Bonosu SPK onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1368486,title
+PEKGY,2024-12-25,conventional_bond,1.500.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1368483,title
+KGYO,2024-12-25,conventional_bond,"Borçlanma Aracı İhracına İlişkin İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1368278,title
+PETKM,2024-12-24,conventional_bond,Yurt içinde borçlanma aracı ihraç belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1368198,title
+VESBE,2024-12-24,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1368098,title
+ALVES,2024-12-24,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1368045,title
+KZBGY,2025-01-06,other,"Bedelsiz Sermaye Artırımına İlişkin Onaylı Borsa İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1372218,pdf_text
+SELEC,2025-01-04,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1371820,pdf_text
+ERCB,2025-01-03,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1371591,title
+QUAGR,2024-12-31,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1370115,title
+LKMNH,2025-01-14,sukuk,Kira Sertifikası İhracına İlişkin Tertip İhraç Belgesi Onayı,https://www.kap.org.tr/tr/Bildirim/1379895,title
+QUAGR,2025-01-14,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1379852,title
+YKBNK,2025-01-13,conventional_bond,Yurtdışı sürdürülebilir/yeşil/mavi borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1379546,title
+YKBNK,2025-01-13,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1379509,title
+YKBNK,2025-01-13,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1379508,title
+EGPRO,2025-01-13,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1379351,pdf_text
+BTCIM,2025-01-13,other,İhraç Belgesinin Onaylanması Hk.,https://www.kap.org.tr/tr/Bildirim/1379145,pdf_text
+DARDL,2025-01-10,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı Hk.,https://www.kap.org.tr/tr/Bildirim/1378633,title
+KONTR,2025-01-18,conventional_bond,Borçlanma Aracı İhraç Belgesinin Onaylanması,https://www.kap.org.tr/tr/Bildirim/1382278,title
+ENJSA,2025-01-17,conventional_bond,"Yurtiçinde borçlanma aracı İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1382012,title
+BRSAN,2025-01-16,other,Birleşme Kapsamında Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1381444,pdf_text
+ISCTR,2025-01-16,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1381315,title
+ISCTR,2025-01-16,conventional_bond,Yurtiçi Sermaye Benzeri Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1381314,title
+ENJSA,2025-01-15,conventional_bond,Yurtiçinde yeşil borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1380972,title
+LIDER,2025-01-15,conventional_bond,Sermaye Piyasası Kurulu Tarafından Onaylanan Borçlanma Aracı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1380929,title
+TCELL,2025-01-22,conventional_bond,Tertip ihraç belgesi onayı ,https://www.kap.org.tr/tr/Bildirim/1383218,pdf_text
+CVKMD,2025-02-04,other,Bedelsiz Sermaye Artırımına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1388828,pdf_text
+ARCLK,2025-02-01,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1388210,title
+TUPRS,2025-02-01,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1388145,title
+TUKAS,2025-01-31,other,Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1387937,pdf_text
+VRGYO,2025-01-28,conventional_bond,Borçlanma Aracı İhraç Belgesinin Onaylanması,https://www.kap.org.tr/tr/Bildirim/1384938,title
+AYGAZ,2025-02-08,conventional_bond,Yurt içinde borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1390942,title
+DSTKF,2025-02-06,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1389680,pdf_text
+BIENY,2025-02-05,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1389300,title
+CONSE,2025-02-25,conventional_bond,"SPK Onayı ve İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1395281,pdf_text
+AKBNK,2025-02-22,other,Yurt Dışı İpotek Teminatlı Menkul Kıymet İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1394952,pdf_text
+GLYHO,2025-02-22,other,Bedelsiz Sermaye Artırımına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1394865,pdf_text
+BRISA,2025-02-20,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL) ",https://www.kap.org.tr/tr/Bildirim/1394438,pdf_text
+BRISA,2025-02-20,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL) ",https://www.kap.org.tr/tr/Bildirim/1394437,pdf_text
+BRISA,2025-02-20,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL) ",https://www.kap.org.tr/tr/Bildirim/1394436,pdf_text
+BRISA,2025-02-20,sukuk,"Tertip İhraç Belgesi (Nitelikli, 500.000.000 TL) ",https://www.kap.org.tr/tr/Bildirim/1394435,pdf_text
+TRILC,2025-03-03,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1398240,title
+GARAN,2025-02-27,conventional_bond,Borçlanma Araçları Onayı - SPK Bülten,https://www.kap.org.tr/tr/Bildirim/1396461,title
+KAREL,2025-02-26,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1395818,title
+ARZUM,2025-03-05,other,VDMK İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1400679,pdf_text
+VAKBN,2025-03-05,conventional_bond,Yeşil / Sürdürülebilir Borçlanma Aracı İhraç Limiti SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1400659,title
+VAKBN,2025-03-05,conventional_bond,Yurtdışı Borçlanma Aracı İhracı SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1400658,title
+RALYH,2025-03-17,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1407490,pdf_text
+SRVGY,2025-03-13,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı Borsa İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1406198,pdf_text
+DEVA,2025-03-11,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1404108,pdf_text
+SKBNK,2025-03-11,conventional_bond,"Yurt Dışı Borçlanma Aracı İhraç Tavan SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1404106,title
+SKBNK,2025-03-11,conventional_bond,"Yurt Dışı Yeşil/Sürdürülebilir Borçlanma Aracı İhraç Tavan SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1404105,title
+ALKLC,2025-03-20,conventional_bond,İhraç belgesinin onaylanması,https://www.kap.org.tr/tr/Bildirim/1408865,pdf_text
+KLSER,2025-03-18,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1407738,title
+BIENY,2025-03-29,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1415305,title
+TUREX,2025-04-04,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1417398,pdf_text
+ISMEN,2025-04-02,conventional_bond,Borçlanma Tavanı Başvurusu Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1416259,title
+YKBNK,2025-04-14,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1425068,title
+MAVI,2025-04-09,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1420347,title
+KARTN,2025-04-21,conventional_bond,Yurtiçi Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1428153,title
+AKSEN,2025-04-21,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK  Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1428098,title
+CWENE,2025-04-26,conventional_bond,İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1429753,pdf_text
+FROTO,2025-04-23,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1428811,title
+KARSN,2025-04-29,conventional_bond,Yurt içi Borçlanma Aracı İhraç Belgesi SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1430800,title
+KARTN,2025-04-29,conventional_bond,Yurtiçi Borçlanma Aracı İhraç Belgesi Tadil Edilmiştir.,https://www.kap.org.tr/tr/Bildirim/1430677,title
+HALKB,2025-05-12,conventional_bond,Yurt Dışında Borçlanma Araçları İhraç Tavanına İlişkin İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1437369,title
+MGROS,2025-05-17,conventional_bond,Borçlanma Aracı İhraç Belgesi ,https://www.kap.org.tr/tr/Bildirim/1439900,title
+AYDEM,2025-05-14,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1438690,title
+ENTRA,2025-05-23,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1441403,pdf_text
+TUKAS,2025-05-20,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1440286,title
+VESBE,2025-06-02,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1444656,title
+GARAN,2025-06-02,conventional_bond,"  Tahvil, sermaye benzeri borçlanmalar, özkaynak hesaplamasına dahil edilecek borçlanma aracı ihracı belgesi ",https://www.kap.org.tr/tr/Bildirim/1444370,title
+PETUN,2025-06-17,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1449232,title
+AKBNK,2025-06-12,other,Yurt Dışında İTMK İhraç Edilmesine İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1447743,pdf_text
+ISCTR,2025-06-11,other,Yurt Dışında İpotek Teminatlı Menkul Kıymet İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1447691,pdf_text
+BRISA,2025-06-10,sukuk,Kira Sertifikası İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1446824,title
+TKNSA,2025-06-23,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1450993,title
+ERCB,2025-06-21,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1450728,title
+ERCB,2025-06-21,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1450724,title
+USAK,2025-06-21,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1450690,title
+TCELL,2025-06-17,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı   ,https://www.kap.org.tr/tr/Bildirim/1449372,title
+ALVES,2025-06-17,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1449326,title
+ASUZU,2025-07-08,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1458251,title
+DYOBY,2025-07-07,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1457695,title
+KONTR,2025-07-05,conventional_bond,Yurt Dışı Borçlanma Aracı İhraç Belgesinin Onaylanması,https://www.kap.org.tr/tr/Bildirim/1456453,title
+SMRTG,2025-07-04,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1456335,title
+ALKLC,2025-07-03,other,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/1454468,pdf_text
+PNSUT,2025-07-02,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1454176,title
+DCTTR,2025-07-09,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1461281,pdf_text
+YEOTK,2025-07-09,conventional_bond,Borçlanma aracına ilişkin ihraç belgesinin SPK tarafından onaylanması.,https://www.kap.org.tr/tr/Bildirim/1460556,title
+ISGYO,2025-07-21,conventional_bond,Borçlanma Araçları İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1465126,title
+KARSN,2025-07-25,conventional_bond,Yurt içi Borçlanma Aracı İhraç Belgesi SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1466395,title
+VESTL,2025-07-22,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1465362,title
+CCOLA,2025-08-04,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1471684,title
+BRISA,2025-08-07,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1473283,title
+ITTFH,2025-08-21,conventional_bond,Borçlanma Aracı İhraç Tavanına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1481463,title
+ISMEN,2025-08-19,conventional_bond,Onaylı İhraç Belgesi ve Eki,https://www.kap.org.tr/tr/Bildirim/1480414,pdf_text
+ARZUM,2025-09-09,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1488155,pdf_text
+BLUME,2025-09-12,other,İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/1489264,pdf_text
+ALKLC,2025-09-09,conventional_bond,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/1488244,pdf_text
+TRILC,2025-09-23,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1491927,title
+BORLS,2025-09-22,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1491618,title
+AGHOL,2025-09-27,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1493477,title
+AYDEM,2025-09-26,conventional_bond,Tertip İhraç Onayı,https://www.kap.org.tr/tr/Bildirim/1493108,pdf_text
+TTKOM,2025-09-26,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1493106,title
+MOBTL,2025-10-06,conventional_bond,Yurtiçi Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1496592,title
+ZOREN,2025-10-06,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1496561,pdf_text
+ALVES,2025-10-06,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1496272,title
+TTKOM,2025-10-04,conventional_bond,Tertip İhraç Onayı ve Yüklenim Sözleşmesinin İmzalanması,https://www.kap.org.tr/tr/Bildirim/1496145,pdf_text
+AKFIS,2025-10-03,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1495935,title
+TTKOM,2025-10-01,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1494494,title
+GLYHO,2025-10-20,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1505625,pdf_text
+HLGYO,2025-10-16,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1504809,title
+DSTKF,2025-10-14,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1504054,pdf_text
+AEFES,2025-10-27,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1508161,title
+RYSAS,2025-10-31,conventional_bond,İhraç Limitine İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1509747,pdf_text
+FORTE,2025-10-30,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1508848,title
+YEOTK,2025-11-22,conventional_bond,İhraç Belgesi.,https://www.kap.org.tr/tr/Bildirim/1519133,pdf_text
+AKBNK,2025-11-20,conventional_bond,Yurt Dışında Yeşil/Sürdürülebilir Temalı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi.,https://www.kap.org.tr/tr/Bildirim/1518289,title
+AKBNK,2025-11-20,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1518288,title
+ENJSA,2025-12-01,conventional_bond,Yurtiçinde Yeşil Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1521735,title
+ENJSA,2025-11-28,conventional_bond,"Yurtiçinde borçlanma aracı İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1521190,title
+TKNSA,2025-11-27,conventional_bond,Yurt İçinde Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1520815,title
+EFORC,2025-11-26,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1520452,pdf_text
+AKBNK,2025-12-09,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1524845,title
+AKBNK,2025-12-09,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1524843,title
+SASA,2025-12-08,conventional_bond,Paya Dönüştürülebilir Tahvil İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1524549,title
+OTKAR,2025-12-13,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1526364,title
+ISFIN,2025-12-12,conventional_bond,Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1526246,pdf_text
+DARDL,2025-12-12,conventional_bond,Borçlanma Aracı İhracına İlişkin Sermaye Piyasası Kurulu Onayı Hk.,https://www.kap.org.tr/tr/Bildirim/1526135,title
+SKBNK,2025-12-23,conventional_bond,"İhraç Tavanına İlişkin SPK Onaylı İhraç Belgesi Hk.
+",https://www.kap.org.tr/tr/Bildirim/1528683,pdf_text
+ISCTR,2025-12-30,conventional_bond,Yurt Dışında Yeşil ve/veya Sürdürülebilir Tahvil ve/veya Finansman Bonosu Türünden Borçlanma Aracı İhracı,https://www.kap.org.tr/tr/Bildirim/1530758,title
+ISCTR,2025-12-30,conventional_bond,Yurt Dışında Tahvil veya Bono İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1530757,title
+ALTNY,2025-12-25,other,Bedelsiz Sermaye Artırımına İlişkin Onaylı Borsa İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1529740,pdf_text
+SELEC,2025-12-25,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1529705,pdf_text
+ALKLC,2025-12-25,conventional_bond,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/1529592,pdf_text
+ARCLK,2025-12-25,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1529469,title
+ADEL,2026-01-06,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1533205,title
+AGROT,2026-01-05,other,SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1532664,pdf_text
+TSKB,2026-01-19,conventional_bond,İhraç Belgesi (Yeşil / Sürdürülebilir),https://www.kap.org.tr/tr/Bildirim/1544695,pdf_text
+TSKB,2026-01-19,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1544694,pdf_text
+MPARK,2026-01-19,conventional_bond,Borçlanma Aracı İhraç Belgesinin SPK Onayına İlişkin Açıklama,https://www.kap.org.tr/tr/Bildirim/1544457,title
+ISCTR,2026-01-17,conventional_bond,Yurtiçi Sermaye Benzeri Borçlanma Aracı İhracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1544312,title
+ISCTR,2026-01-17,conventional_bond,Yurtiçinde Yapılandırılmış Borçlanma Aracı İhraç Limiti İle İlgili SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1544304,title
+VAKBN,2026-01-20,conventional_bond,Yeşil / Sürdürülebilir Borçlanma Aracı İhraç Limiti SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1544985,title
+VAKBN,2026-01-20,conventional_bond,Yurt dışı Borçlanma Aracı İhracı SPK Onayı ,https://www.kap.org.tr/tr/Bildirim/1544984,title
+HALKB,2026-02-03,conventional_bond,Yurt Dışında Borçlanma Araçları İhraç Tavanına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1551550,title
+QUAGR,2026-01-30,conventional_bond,Yurtdışı Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1549078,title
+AYGAZ,2026-01-28,conventional_bond,Yurt içinde borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1547469,title
+YKBNK,2026-02-03,conventional_bond,Yurtiçinde yapılandırılmış borçlanma aracı ihracına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1551806,title
+DSTKF,2026-02-14,conventional_bond,Yurtdışı borçlanma aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1556602,title
+AKBNK,2026-02-12,other,Yurt Dışında İTMK İhraç Edilmesine İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1555983,pdf_text
+YKBNK,2026-02-10,conventional_bond,Yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1555356,title
+YKBNK,2026-02-10,conventional_bond,Yurtdışı borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1555355,title
+YKBNK,2026-02-10,conventional_bond,Yurtdışı sürdürülebilir/yeşil borçlanma aracı ihraç limitine ilişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1555354,title
+TTKOM,2026-02-23,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1560188,title
+USAK,2026-02-21,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1560087,title
+KONTR,2026-02-21,conventional_bond,Borçlanma Aracı Tavanı Başvurusu Sonucu Onaylı İhraç Belgesi ve Eki,https://www.kap.org.tr/tr/Bildirim/1559869,title
+VAKBN,2026-02-17,conventional_bond,İpotek Teminatlı Menkul Kıymet İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1557549,pdf_text
+KAREL,2026-02-27,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi ve Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1562628,title
+KAREL,2026-02-27,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1562267,title
+ALKLC,2026-02-26,conventional_bond,SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1561817,pdf_text
+ARZUM,2026-03-09,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1568193,pdf_text
+GARAN,2026-03-07,conventional_bond,Yeşil/Sürdürülebilir Borçlanma Aracı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1567624,title
+PETUN,2026-03-12,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1571660,title
+LINK,2026-03-11,other,SPK Onaylı İhraç Belgesi Hk.,https://www.kap.org.tr/tr/Bildirim/1570419,pdf_text
+ISMEN,2026-03-24,conventional_bond,Borçlanma Tavanı Başvurusu Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1575099,title
+HEKTS,2026-04-07,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1585269,title
+KARTN,2026-04-06,conventional_bond,Yurtiçi Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1584183,title
+CIMSA,2026-04-14,conventional_bond,Yurtiçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1592497,title
+CCOLA,2026-04-13,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1591943,title
+KGYO,2026-04-13,conventional_bond,"Borçlanma Aracı İhracına İlişkin İhraç Belgesi
+",https://www.kap.org.tr/tr/Bildirim/1591273,title
+BIENY,2026-04-08,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1586861,title
+GARAN,2026-04-20,conventional_bond,Borçlanma Araçları Onayı - SPK Bülten,https://www.kap.org.tr/tr/Bildirim/1595237,title
+MTRKS,2026-04-18,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1594923,title
+CEMZY,2026-04-24,other,İhraç Belgesi Hakkında,https://www.kap.org.tr/tr/Bildirim/1597077,pdf_text
+SASA,2026-04-28,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1598001,title
+OTKAR,2026-05-12,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1605035,title
+DYOBY,2026-05-11,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1604682,title
+SASA,2026-05-09,conventional_bond,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1603653,pdf_text
+LIDER,2026-05-05,conventional_bond,Sermaye Piyasası Kurulu Tarafından Onaylanan Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1601161,title
+PGSUS,2026-05-05,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1601072,pdf_text
+TUKAS,2026-05-14,conventional_bond,Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1606977,title
+ALVES,2026-05-22,other,İHRAÇ BELGESİ,https://www.kap.org.tr/tr/Bildirim/1610333,pdf_text
+HALKB,2026-05-22,conventional_bond,Sermaye Benzeri Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1610264,title
+SKBNK,2026-05-22,conventional_bond,Yurt Dışı Borçlanma Aracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1610071,title
+YKBNK,2026-05-20,other,Yurtdışı ipotek teminatlı menkul kıymet ihraç limitine ilişkin ihraç belgesi,https://www.kap.org.tr/tr/Bildirim/1608882,pdf_text
+BRISA,2026-06-08,sukuk,Kira Sertifikası İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1614602,title
+PNSUT,2026-06-12,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1616838,title
+DEVA,2026-06-12,conventional_bond,İhraç belgesi,https://www.kap.org.tr/tr/Bildirim/1616629,pdf_text
+MAGEN,2026-06-09,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1615248,title
+SASA,2026-06-09,other,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1615224,pdf_text
+ALKLC,2026-06-18,conventional_bond,SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1618509,pdf_text
+GARAN,2026-06-27,conventional_bond,"Tahvil, sermaye benzeri borçlanmalar, özkaynak hesaplamasına dahil edilecek borçlanma aracı ihracı SPK başvurusu",https://www.kap.org.tr/tr/Bildirim/1621183,title
+TCELL,2026-06-23,conventional_bond,Yurt İçinde Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1619746,title
+SKBNK,2026-07-06,conventional_bond,"Yurt Dışı Yeşil/Sürdürülebilir Borçlanma Aracı İhraç Tavan SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1624350,title
+ISGYO,2026-07-02,conventional_bond,Borçlanma Araçları İhracına İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1623002,title
+SASA,2026-07-08,other,Şarta Bağlı Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1628721,pdf_text
+ERCB,2026-07-08,conventional_bond,"Borçlanma Aracı İhracına İlişkin SPK Onayı
+",https://www.kap.org.tr/tr/Bildirim/1627993,title
+ISMEN,2026-07-18,conventional_bond,Borçlanma Tavanı Başvurusu Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1634622,title
+HALKB,2026-07-17,conventional_bond,Yurt Dışında Borçlanma Aracı İhraç Tavanına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1634491,title
+KLSER,2026-07-15,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1633935,title
+PGSUS,2026-07-15,conventional_bond,Yurt Dışında Satılmak Üzere İhraç Edilecek Borçlanma Araçları için Tertip İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1633751,title
+SKBNK,2026-07-28,other,Yurt Dışı Varlık Teminatlı Menkul Kıymet İhraç Tavanı SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1637368,pdf_text
+MAVI,2026-07-24,conventional_bond,Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1636466,title
+ASUZU,2026-08-04,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1642318,title
+KTLEV,2026-08-04,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1642313,pdf_text
+RYGYO,2026-07-31,conventional_bond,İhraç Limitine İlişkin Sermaye Piyasası Kurulu Onayı,https://www.kap.org.tr/tr/Bildirim/1640113,pdf_text
+BRISA,2026-08-07,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1644992,title
+VESBE,2026-08-07,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1644721,title
+AGHOL,2026-08-15,conventional_bond,Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1650931,title
+AKFIS,2026-08-15,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1650420,pdf_text
+VESTL,2026-08-25,conventional_bond,Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı,https://www.kap.org.tr/tr/Bildirim/1654618,title
+AEFES,2026-08-24,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1654373,title
+DZGYO,2026-08-19,conventional_bond,2.000.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu,https://www.kap.org.tr/tr/Bildirim/1652335,title
+ORGE,2026-08-18,other,Sermaye Artırımına ilişkin İhraç Belgesinin onaylanması,https://www.kap.org.tr/tr/Bildirim/1652028,pdf_text
+AKBNK,2026-08-31,conventional_bond,Yurt Dışı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1656366,title
+ZOREN,2026-08-28,conventional_bond,Nitelikli Yatırımcılara Satış,https://www.kap.org.tr/tr/Bildirim/1655850,pdf_text
+CCOLA,2026-09-07,conventional_bond,Yurt Dışı Borçlanma Aracı İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1659267,title
+PEKGY,2026-09-11,conventional_bond,Borçlanma Araçları İhracına İlişkin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1661949,title
+PEKGY,2026-09-11,conventional_bond,Borçlanma Araçları İhracına İlişkin SPK Onayıı,https://www.kap.org.tr/tr/Bildirim/1661948,title
+HRKET,2026-09-11,other,Bedelsiz Sermaye Artırımına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1661812,pdf_text
+KORDS,2026-09-11,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1661784,pdf_text
+AKFYE,2026-09-18,other,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1664978,pdf_text
+AKBNK,2026-10-13,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1680485,title
+AKBNK,2026-10-13,conventional_bond,Yurt İçi Borçlanma Aracı SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1680471,title
+AKBNK,2026-10-13,conventional_bond,Yurt Dışında Yeşil/Sürdürülebilir Temalı Borçlanma Aracı Senelik İzin Yenilemesine İlişkin SPK Onaylı İhraç Belgesi.,https://www.kap.org.tr/tr/Bildirim/1680469,title
+SMRTG,2026-10-23,conventional_bond,SPK Onaylı Borçlanma Aracı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1686138,title
+ENTRA,2026-10-21,conventional_bond,İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1685128,pdf_text
+AEFES,2026-10-20,conventional_bond,Yurtiçinde Borçlanma Aracı İhracına İlişkin SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1684494,title
+TUPRS,2026-10-20,conventional_bond,Yurtiçinde Borçlanma Aracı İhraç Belgesinin SPK Onayı,https://www.kap.org.tr/tr/Bildirim/1684223,title
+YEOTK,2026-11-17,conventional_bond,Yurtdışında Borçlanma Aracı İhracına İlişkin SPK Onaylı İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1698722,title
+VESTL,2026-12-01,conventional_bond,Yurt dışı borçlanma aracı tertip ihraç başvurusunun SPK tarafından onaylanması,https://www.kap.org.tr/tr/Bildirim/1704026,title
+VESTL,2026-11-28,conventional_bond,Yurt Dışında Borçlanma Aracı İhracına İlişkin İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1703449,title
+GLYHO,2026-11-27,conventional_bond,SPK Onayı ve İhraç Belgesi,https://www.kap.org.tr/tr/Bildirim/1703076,pdf_text

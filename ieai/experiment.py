@@ -7,7 +7,9 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import numpy as np
 import pandas as pd
 from . import __version__
-from .backtest import IEACS_STRATEGIES, STRATEGIES, performance, simulate
+from .backtest import IEACS_STRATEGIES, MONITOR_STRATEGIES, STRATEGIES, performance, simulate
+from .debt_monitor import monitor as debt_monitor
+from .sharia_filter import activity_screen, sharia_status
 from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
@@ -85,6 +87,14 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     eligibility = screening_panel(dataset, protocol)
     stage("backward_features_and_separate_forward_labels")
     features = feature_panel(dataset, eligibility, protocol)
+    stage("sharia_activity_filter")
+    sectors = dataset.get("sectors.csv")
+    activity = activity_screen(sectors) if not sectors.empty and "sub_sector" in sectors else pd.DataFrame(
+        columns=["symbol", "activity_status", "activity_category", "activity_reason_ar", "activity_reason_en"])
+    prohibited = set(activity.loc[activity.activity_status == "prohibited", "symbol"])
+    removed_by_activity = int((features.eligible & features.symbol.isin(prohibited)).sum())
+    # TKBB §1.1: a prohibited activity is never eligible, whatever any other source says
+    features["eligible"] = features.eligible & ~features.symbol.isin(prohibited)
     # Labels maturing after the declared study end are not evaluated or used in training.
     outside = features.label_end > pd.Timestamp(protocol.study_end)
     features.loc[outside, ["target_event", "forward_loss"]] = np.nan
@@ -98,6 +108,17 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     if ieacs_frame is not None:
         scores = scores.merge(ieacs_frame, on=["date", "symbol"], how="left")
         strategies += IEACS_STRATEGIES
+    stage("debt_monitor")
+    monitor_frame = None
+    if not dataset.get("kafif.csv").empty or not dataset.get("statements_q.csv").empty:
+        shares = dataset.get("shares.csv")
+        shares = shares.assign(effective_from=shares[["available_at", "effective_from"]].max(axis=1))
+        monitor_frame = debt_monitor(dataset.get("prices.csv")[["date", "symbol", "close"]], shares,
+                                     dataset.get("kafif.csv"), dataset.get("statements_q.csv"), dataset.get("debt_events.csv"))
+        scores = scores.merge(monitor_frame[["date", "symbol", "debt_breach"]], on=["date", "symbol"], how="left")
+        if ieacs_frame is not None:
+            strategies += MONITOR_STRATEGIES
+    sharia = sharia_status(features[["date", "symbol", "eligible"]], activity, monitor_frame)
     stage("next_session_execution_and_costs")
     delistings = dataset.get("delistings.csv")
     tests = {name: simulate(scores, protocol, name, delistings) for name in strategies}
@@ -176,6 +197,12 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         "forecast_validation": forecast_metrics(scores), "real_return": real_metrics,
         "factor_models": factor_models(tests["adaptive_ml"].daily, factors, market_factors, ff3_factors),
         "panel_model": panel_model(scores), "ieacs": ieacs_info, "fairness_audit": fairness,
+        "sharia_filter": {"rows_removed_by_activity": removed_by_activity, "prohibited_symbols": sorted(prohibited),
+                          "status_share": sharia.sharia_status.value_counts(normalize=True).round(4).to_dict(),
+                          "official_activity_conflicts": sorted(sharia.loc[sharia.official_activity_conflict, "symbol"].unique()),
+                          "debt_monitor": None if monitor_frame is None else {
+                              "basis_share": monitor_frame.basis.value_counts(normalize=True).round(4).to_dict(),
+                              "breach_share_of_eligible": round(float(sharia.loc[sharia.eligible.fillna(False), "sharia_status"].eq("warning").mean()), 4)}},
         "warnings": warnings,
         "research_claim_status": "EMPIRICAL_RESULTS_REQUIRE_ACADEMIC_REVIEW" if is_real else "SOFTWARE_TEST_ONLY_NOT_EMPIRICAL_EVIDENCE",
         "source_review_note": "Input reviewed status is declared by the supplier, not authenticated by this software",
@@ -187,7 +214,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
                         "Price conventions and point-in-time source records require independent data review"],
     })
     return {"report": report, "eligibility": eligibility, "features": features,
-            "scores": scores, "model_audit": audits, "backtests": tests, "benchmarks": benchmarks}
+            "scores": scores, "model_audit": audits, "backtests": tests, "benchmarks": benchmarks,
+            "sharia": sharia, "debt_monitor": monitor_frame}
 
 
 def result_files(result):
@@ -199,6 +227,9 @@ def result_files(result):
             files[f"{name}_{kind}.csv"] = getattr(test, kind).to_csv(index=False).encode()
     for name, frame in result["benchmarks"].items():
         files[name + ".csv"] = frame.to_csv(index=False).encode()
+    for name in ("sharia", "debt_monitor"):
+        if result.get(name) is not None:
+            files[f"{name}.csv"] = result[name].to_csv(index=False).encode()
     from hashlib import sha256
     sums = "".join(f"{sha256(raw).hexdigest()}  {name}\n" for name, raw in sorted(files.items()))
     files["SHA256SUMS.txt"] = sums.encode()
