@@ -1,0 +1,576 @@
+[
+ {
+  "file": "isy/ASELS_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "c63d963d1f1534a22e824410450a3e2da29911131b8b0810c3b2f1c00241e37e",
+  "bytes": 174703,
+  "fetched_utc": "2026-12-01T12:24:33"
+ },
+ {
+  "file": "isy/ASELS_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "36f004590f94a35af0e223d011aec9b163201cbf0f65e90506585c2c43cf1893",
+  "bytes": 178019,
+  "fetched_utc": "2026-12-01T12:24:35"
+ },
+ {
+  "file": "isy/ASELS_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "8b9175489f08e56f7299ece1289ee45a1751671bc58a257f762cbaf9d1f9c584",
+  "bytes": 175390,
+  "fetched_utc": "2026-12-01T12:24:37"
+ },
+ {
+  "file": "isy/ASELS_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "e18807ca4a0b0e424e91085c1beb3c337075b07716267773c8b5912ce00b2498",
+  "bytes": 176493,
+  "fetched_utc": "2026-12-01T12:24:38"
+ },
+ {
+  "file": "isy/ASELS_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "4905ab62346859851f153501ddedff58b844aecf022a822be224d3bec69f52db",
+  "bytes": 178858,
+  "fetched_utc": "2026-12-01T12:24:40"
+ },
+ {
+  "file": "isy/ASELS_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ASELS&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "bea85db3e6eb99957d1fd2c47798f0884d57dfff96dda67988a2fb273dc6d9ec",
+  "bytes": 163799,
+  "fetched_utc": "2026-12-01T12:24:42"
+ },
+ {
+  "file": "isy/BIMAS_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "1603cee4d96b9267d0bbd73efb6fc1afa0ec985baf487df80837a0f1125f6ab4",
+  "bytes": 175236,
+  "fetched_utc": "2026-12-01T12:24:43"
+ },
+ {
+  "file": "isy/BIMAS_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "606af620761445aeff7ec7b3eb1176f08f4b120e89126e563dd4d5d306455564",
+  "bytes": 177791,
+  "fetched_utc": "2026-12-01T12:24:45"
+ },
+ {
+  "file": "isy/BIMAS_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "be1f41e4aa29393124dc718ed21736f644f97c507237b45c2aa7aa8915bc9b6d",
+  "bytes": 176017,
+  "fetched_utc": "2026-12-01T12:24:47"
+ },
+ {
+  "file": "isy/BIMAS_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "e2984d07d1d9b3f01f1e96f165f533e537556119d62bd9fc783500a29e4d6fa4",
+  "bytes": 178322,
+  "fetched_utc": "2026-12-01T12:24:49"
+ },
+ {
+  "file": "isy/BIMAS_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "466a3bfa007bd8f3a39e0d82d7120d8e6f6aaeee22688be3f02135d36faa8177",
+  "bytes": 178692,
+  "fetched_utc": "2026-12-01T12:24:50"
+ },
+ {
+  "file": "isy/BIMAS_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=BIMAS&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "00db02d43cb8720c03bebe8a53c275b40c2c856d25804309cc7468f6e9b3a90a",
+  "bytes": 161957,
+  "fetched_utc": "2026-12-01T12:24:52"
+ },
+ {
+  "file": "isy/KONTR_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "7f6faefba67a2b7420bf6a5b331eda4689b8d481e6f1d50dc1c7fcb9ae17898f",
+  "bytes": 173415,
+  "fetched_utc": "2026-12-01T12:24:54"
+ },
+ {
+  "file": "isy/KONTR_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "a0075d7e646dd15fc6808abcecdded69e48e71f6752f2b3dba9afeb85a24047c",
+  "bytes": 176620,
+  "fetched_utc": "2026-12-01T12:24:56"
+ },
+ {
+  "file": "isy/KONTR_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "a5e68e096fa32db0a01290802f651338760fcafa63f8cc61284fc82b087c5638",
+  "bytes": 174877,
+  "fetched_utc": "2026-12-01T12:24:58"
+ },
+ {
+  "file": "isy/KONTR_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "dfa7ff41b58b7aaefe11ac3604a2da1521b483215ce9dd53040b96b7d02fe57f",
+  "bytes": 175931,
+  "fetched_utc": "2026-12-01T12:25:00"
+ },
+ {
+  "file": "isy/KONTR_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "a036d187a2c8faa720184f2a9d533ee8e8a7bd7c7b6d18f22511ea280e4e188f",
+  "bytes": 176110,
+  "fetched_utc": "2026-12-01T12:25:01"
+ },
+ {
+  "file": "isy/KONTR_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KONTR&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "11a30c06e48f4f067b3f53c37235b732b6e0081e44c474228315cfe09a2e48ad",
+  "bytes": 155243,
+  "fetched_utc": "2026-12-01T12:25:03"
+ },
+ {
+  "file": "isy/KOZAL_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "e9bef783c4d7e233dd68b0e9843298dbc68b237964f729fec95192b038b6b678",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:04"
+ },
+ {
+  "file": "isy/KOZAL_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "4300003da48991d35191f42b9fea0bda52b42c3f6b996174a46a0a0b0c98f1f6",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:06"
+ },
+ {
+  "file": "isy/KOZAL_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "95f9098668b3f6722516d0193dda67e04942155a70bb84814f93948e88dc5acb",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:07"
+ },
+ {
+  "file": "isy/KOZAL_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "136ff5b4b231343a6b73e347e0990a746776171f32b18e2ae408b17c0606c856",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:08"
+ },
+ {
+  "file": "isy/KOZAL_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "93e280dc3253635b57f902d58603b41431c48ced7badfcdb2d173f24832ba616",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:09"
+ },
+ {
+  "file": "isy/KOZAL_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=KOZAL&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "5f8539ecb0782fe063a6bb46144f231f5f8ce97b89a9e9a683c38566b4317e3b",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:11"
+ },
+ {
+  "file": "isy/ORGE_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "97f91a9126e21b01931ec9116e28e3de80f4c02969cec36c9306ddf89653ead6",
+  "bytes": 169106,
+  "fetched_utc": "2026-12-01T12:25:12"
+ },
+ {
+  "file": "isy/ORGE_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "5cd7139826f2d3ee173162d5bd97d8e1b3ddff7d8ee31ff1e408ab60a93d5e31",
+  "bytes": 171456,
+  "fetched_utc": "2026-12-01T12:25:14"
+ },
+ {
+  "file": "isy/ORGE_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "e978c50c703045d1b7fb5bcdb2fd398b99434ac3d38b43c8735c2c9af0060576",
+  "bytes": 169952,
+  "fetched_utc": "2026-12-01T12:25:16"
+ },
+ {
+  "file": "isy/ORGE_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "d6a3a686ba10cff797fac757d7e4393a27d235d962a73ac9594261528af1ddec",
+  "bytes": 172131,
+  "fetched_utc": "2026-12-01T12:25:20"
+ },
+ {
+  "file": "isy/ORGE_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "7bb4188c156e0ad624b6d8b1db02af838f78f1212b5c96941342369542424d1e",
+  "bytes": 172841,
+  "fetched_utc": "2026-12-01T12:25:22"
+ },
+ {
+  "file": "isy/ORGE_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=ORGE&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "42fa27fe9a01828553f9f453fe2278f62cf629451e8f293f719cbbc22495d284",
+  "bytes": 157097,
+  "fetched_utc": "2026-12-01T12:25:23"
+ },
+ {
+  "file": "isy/OZBAL_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "545293984451ef106975c8e0fb300566c94fe01018c178a94f9c3590fe6fa842",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:25"
+ },
+ {
+  "file": "isy/OZBAL_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "f19472954baef990121230ac51d3ef63fbcbf4b94fb2ff08006f896b047901d5",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:26"
+ },
+ {
+  "file": "isy/OZBAL_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "93d0d2124c7ef7ecd922017817d7c0b1fcd8b1b344256663900dfaa5b89e2d36",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:27"
+ },
+ {
+  "file": "isy/OZBAL_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "a1334ac99ad3273fa9ace9dd6a02abdbae103ff68630c61a6aa42adef3425b53",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:28"
+ },
+ {
+  "file": "isy/OZBAL_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "e150e2599a719d9b880db0b7015e73ddef63c89fb82b6c6410f272dbc6c27d77",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:30"
+ },
+ {
+  "file": "isy/OZBAL_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=OZBAL&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "740d42da2b2a04e87e5265129b89fc5bad866311a43ba354817c2711d982b68a",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:31"
+ },
+ {
+  "file": "isy/PEHOL_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "8dbaac6c38f31f50e348512863d7718568dc654a3b576bbfe35ddc226eb9dfa9",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:34"
+ },
+ {
+  "file": "isy/PEHOL_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "56cda41ea03505d9357fc5ea493e378c3fcadae220a0c7275cf8bd16caee6095",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:35"
+ },
+ {
+  "file": "isy/PEHOL_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "b2897fed851171cdcdbc7877b2b66b01c8827d60fe69c496f19049de2a16dc9e",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:36"
+ },
+ {
+  "file": "isy/PEHOL_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "caab58fefccc4f289168252d6fd4cd5a01d63ef339f42571c3ca359786e581d7",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:37"
+ },
+ {
+  "file": "isy/PEHOL_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "6d359a96114799437102cebdf1edadb8e0f5dd07c934ae48be2a2aa39200e2c4",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:39"
+ },
+ {
+  "file": "isy/PEHOL_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=PEHOL&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "bf5543f932f8cc0d947815955bcc70380c5ba8f48bcb8fa6db53fcc0b6619168",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:25:40"
+ },
+ {
+  "file": "isy/SASA_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "3ae8f7414ff25da8df8468c17c5b6d989bfd7236a9b421722e780378f828a440",
+  "bytes": 174640,
+  "fetched_utc": "2026-12-01T12:25:42"
+ },
+ {
+  "file": "isy/SASA_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "340bdcf8740bf93a4f88f54348a7ea5219d44a82569b2bb494b96c9273a789d3",
+  "bytes": 177643,
+  "fetched_utc": "2026-12-01T12:25:44"
+ },
+ {
+  "file": "isy/SASA_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "ddd6cf96edabccf1c6d88f459b8f89d5d29e90488be12d4e881aa1726a75f518",
+  "bytes": 175743,
+  "fetched_utc": "2026-12-01T12:25:45"
+ },
+ {
+  "file": "isy/SASA_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "aeddcf718be58a7e409fa3852fae7bff12386886e28f9d95eb176467a1d2a4af",
+  "bytes": 175581,
+  "fetched_utc": "2026-12-01T12:25:47"
+ },
+ {
+  "file": "isy/SASA_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "eb89d60791c96fc95c075607e508272268f48ce99d42c9bc92dfab296b2a24b7",
+  "bytes": 175083,
+  "fetched_utc": "2026-12-01T12:25:49"
+ },
+ {
+  "file": "isy/SASA_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=SASA&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "e861878f6072c9134a50b8e65879a4e5f8fbebe0f11a2eda0867e7a6f6ac4aab",
+  "bytes": 159680,
+  "fetched_utc": "2026-12-01T12:25:51"
+ },
+ {
+  "file": "isy/TEHOL_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "221604038a5bc968ed9832dfd7c4239559d888d4690fdcb1b4662c90b881b121",
+  "bytes": 166705,
+  "fetched_utc": "2026-12-01T12:25:52"
+ },
+ {
+  "file": "isy/TEHOL_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "73c46dcae1d9e0537057dda403db6776ed0c2899592c27f82a1fd68798022dd1",
+  "bytes": 168810,
+  "fetched_utc": "2026-12-01T12:25:54"
+ },
+ {
+  "file": "isy/TEHOL_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "003c8c95524c1bbc238946703d754353619b5f5e4a082c2391eb688ceb7beadd",
+  "bytes": 166321,
+  "fetched_utc": "2026-12-01T12:25:56"
+ },
+ {
+  "file": "isy/TEHOL_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "edf357ccddd485f8d07186e4e102fda0d9c8a4a20da173e7072c8298e11c2b54",
+  "bytes": 167776,
+  "fetched_utc": "2026-12-01T12:25:58"
+ },
+ {
+  "file": "isy/TEHOL_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "7c0cb8c15110e2ab1130b01dca06f92f35f77a4ca2815230d60f8f3dfa54656d",
+  "bytes": 172646,
+  "fetched_utc": "2026-12-01T12:26:00"
+ },
+ {
+  "file": "isy/TEHOL_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TEHOL&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "da01727cfb35b10e9d97b5a81e934a41f6b1f96c737b1427400fdb5bccd6b334",
+  "bytes": 158261,
+  "fetched_utc": "2026-12-01T12:26:01"
+ },
+ {
+  "file": "isy/TIRE_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "9822f75a2b3b4245ea7c7fff4e430d2a338717a2520712042e5112d67aa85e80",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:03"
+ },
+ {
+  "file": "isy/TIRE_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "274950ae6d5a7a9bd6ceb7737a857c77b890e632d91fec18a518fe7e0c743dde",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:04"
+ },
+ {
+  "file": "isy/TIRE_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "cd6a3e9e18a2770edaa6ffe04e4cc4de5bbcd2f5c7d613f06b340a6563a3bd12",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:06"
+ },
+ {
+  "file": "isy/TIRE_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "7b83204c5fc9c8d377544e9cb4c0be449761ce2f5686e4b9f650be40d1ccdddc",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:07"
+ },
+ {
+  "file": "isy/TIRE_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "07a30bd6306588951eab0735712219506b7ed37525b588a516673b7b23d49066",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:08"
+ },
+ {
+  "file": "isy/TIRE_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TIRE&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "9b9042b58ee6e295f85f42470cc8b66c2c429cd0ca946ffa80422f9a05ef60a8",
+  "bytes": 114,
+  "fetched_utc": "2026-12-01T12:26:10"
+ },
+ {
+  "file": "isy/TRALT_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "c80fdb0599f8059d7ae91d018535398b70e6580d0bd043e8d5f448ff87903f98",
+  "bytes": 168876,
+  "fetched_utc": "2026-12-01T12:26:13"
+ },
+ {
+  "file": "isy/TRALT_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "eec6cc13e1bd65f32ec21a741ca4a2480053ec5598e46ccf8a67705c831e9e13",
+  "bytes": 171226,
+  "fetched_utc": "2026-12-01T12:26:14"
+ },
+ {
+  "file": "isy/TRALT_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "31711377193c589bb5d8e86a50ba0dac0223030c77c1056ccc328dc1edac89f7",
+  "bytes": 169189,
+  "fetched_utc": "2026-12-01T12:26:16"
+ },
+ {
+  "file": "isy/TRALT_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "5f87efab79584f50e35693360b369e2ca68143e77181e8ad665b0df6da244939",
+  "bytes": 170480,
+  "fetched_utc": "2026-12-01T12:26:18"
+ },
+ {
+  "file": "isy/TRALT_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "b2f2d3639f809f7a3859f68afae204027b1ab282b99b1a7d65ba523694323a3b",
+  "bytes": 171953,
+  "fetched_utc": "2026-12-01T12:26:20"
+ },
+ {
+  "file": "isy/TRALT_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=TRALT&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "6d0ee9b321a6e163c488fd794daed0bc0c365a0c68507873e9cb995bcd41ae77",
+  "bytes": 161429,
+  "fetched_utc": "2026-12-01T12:26:21"
+ },
+ {
+  "file": "isy/USAK_2021.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2021&enddate=31-12-2021",
+  "sha256": "c0fe2f51526d67da8eae83ea2b303e17c3960d35b9f610d083789428b246ec09",
+  "bytes": 171911,
+  "fetched_utc": "2026-12-01T12:26:23"
+ },
+ {
+  "file": "isy/USAK_2022.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2022&enddate=31-12-2022",
+  "sha256": "1c158a45fb0e995ce4f44fc31b9723f0464eff03d53cc02d3fc34684e83674b9",
+  "bytes": 174039,
+  "fetched_utc": "2026-12-01T12:26:25"
+ },
+ {
+  "file": "isy/USAK_2023.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2023&enddate=31-12-2023",
+  "sha256": "630c9a6b6164f4cfbca540aeca3f0c7c2da2c7ce48a81ec2b3d6a4653ae72d33",
+  "bytes": 171517,
+  "fetched_utc": "2026-12-01T12:26:26"
+ },
+ {
+  "file": "isy/USAK_2024.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2024&enddate=31-12-2024",
+  "sha256": "4ded55e9f940d63ebc9e2f94d1b6c7e13bd9ff7c94bb1b4c1fabcb5d4e54f2f6",
+  "bytes": 173455,
+  "fetched_utc": "2026-12-01T12:26:29"
+ },
+ {
+  "file": "isy/USAK_2025.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2025&enddate=31-12-2025",
+  "sha256": "d84019d2fc7f373ae7c79c44f764e3bd398f06caf253b6af8309d9a6d4ac7ba3",
+  "bytes": 174385,
+  "fetched_utc": "2026-12-01T12:26:31"
+ },
+ {
+  "file": "isy/USAK_2026.json",
+  "url": "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil?hisse=USAK&startdate=01-01-2026&enddate=01-12-2026",
+  "sha256": "1428a612a26e2f4995564697f2480e020ec7ed99be834d88919b79f538f5d087",
+  "bytes": 154667,
+  "fetched_utc": "2026-12-01T12:26:32"
+ },
+ {
+  "file": "yahoo/ASELS.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASELS.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "3e1e8ac38fd369a1472bcf241ec773a7cd2823cdc5a2da386179ffa8e587b0e3",
+  "bytes": 146684,
+  "fetched_utc": "2026-12-01T12:26:33"
+ },
+ {
+  "file": "yahoo/BIMAS.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/BIMAS.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "c611da62ddad540ef4682757ed4833a1aea5ecb9a08b62a7a5a81bad0e27d886",
+  "bytes": 120549,
+  "fetched_utc": "2026-12-01T12:26:34"
+ },
+ {
+  "file": "yahoo/KONTR.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/KONTR.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "46899ba7bfbc33eb3d9c017d576308543136c6d631809ca61da4e44d0e26982f",
+  "bytes": 163038,
+  "fetched_utc": "2026-12-01T12:26:34"
+ },
+ {
+  "file": "yahoo/ORGE.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORGE.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "a5bf188c5b72f3fd6e54199652e55e44fbd2eb5b999d9eb768b984922ffcf025",
+  "bytes": 163151,
+  "fetched_utc": "2026-12-01T12:26:35"
+ },
+ {
+  "file": "yahoo/SASA.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/SASA.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "0bd6150e5a190a4e7eaf1d1b700ac3a1e1301de163fba97071ac9a305fdcaa5e",
+  "bytes": 163878,
+  "fetched_utc": "2026-12-01T12:26:37"
+ },
+ {
+  "file": "yahoo/TEHOL.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TEHOL.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "f5dd8c25a481527cc816e3fee620ad17c906bed736cb97eb6e17dd829135452b",
+  "bytes": 165821,
+  "fetched_utc": "2026-12-01T12:26:38"
+ },
+ {
+  "file": "yahoo/TRALT.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRALT.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "32e562187257d0f07c0103049e0d0e716237932043de4b0adb436ad5a006aa5f",
+  "bytes": 163273,
+  "fetched_utc": "2026-12-01T12:26:39"
+ },
+ {
+  "file": "yahoo/USAK.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/USAK.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "6fb03ce1341a17a39185fdce0d7e3f0d402e866584449b3e04a123b29f3d5271",
+  "bytes": 168113,
+  "fetched_utc": "2026-12-01T12:26:40"
+ },
+ {
+  "file": "yahoo/XU100.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "c6ec28a0b87aabe171d87de01d644d0b574ed313c3de8e08d3985aa6180877ce",
+  "bytes": 145056,
+  "fetched_utc": "2026-12-01T12:26:40"
+ },
+ {
+  "file": "yahoo/XKTUM.IS.json",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/XKTUM.IS?period1=1609448400&period2=1796072400&interval=1d&events=div%2Csplit&includeAdjustedClose=true",
+  "sha256": "bcba0cc31d9f8d84b5aa1d82ed015307f0b473407ac3ddc0be6a1f3cabcf1660",
+  "bytes": 1051,
+  "fetched_utc": "2026-12-01T12:26:41"
+ }
+]

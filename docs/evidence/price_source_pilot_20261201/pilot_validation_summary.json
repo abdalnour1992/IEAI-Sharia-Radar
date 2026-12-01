@@ -1,0 +1,23 @@
+{
+ "bulletin_files": 1483,
+ "bulletin_days_with_trades": 1478,
+ "bulletin_days_without_trades": [
+  "2023-02-08",
+  "2023-02-09",
+  "2023-02-10",
+  "2023-02-13",
+  "2023-02-14"
+ ],
+ "bulletin_first": "2021-01-04",
+ "bulletin_last": "2026-11-30",
+ "xu100_days_checked": 1294,
+ "xu100_days_exact_match": 1294,
+ "xu100_days_with_official_n_not_100": 0,
+ "xktum_flag_first_day": "2023-09-25",
+ "xk100_days_checked_vs_xktum": 799,
+ "xk100_days_fully_inside_xktum": 799,
+ "event_rows": 39,
+ "limit_breaches_official": 18,
+ "limit_breaches_explained_by_isy_factor": 18,
+ "isy_events_with_adjusted_range_inside_limits": 39
+}

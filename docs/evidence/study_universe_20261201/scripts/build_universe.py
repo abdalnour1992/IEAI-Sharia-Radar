@@ -3,7 +3,9 @@ xk,xu,cur_all,out=sys.argv[1:5]
 START,END=dt.date(2021,10,1),dt.date(2026,12,31)
 WARM,HORIZON=dt.timedelta(days=95),dt.timedelta(days=31)  # ~63 sessions warm-up, ~20 sessions forward label
 # rename chains: old -> (new, date)
-REN={'PEHOL':('TEHOL','2025-08-01'),'EFORC':('EFOR','2025-11-03'),'KOZAA':('TRMET','2025-11-24'),'KOZAL':('TRALT','2025-11-24'),'IPEKE':('TRENJ','2025-11-24')}
+REN={'PEHOL':('TEHOL','2025-08-01'),'EFORC':('EFOR','2025-11-03'),'KOZAA':('TRMET','2025-11-24'),'KOZAL':('TRALT','2025-11-24'),'IPEKE':('TRENJ','2025-11-24'),
+     # found in the official daily bulletins (price-source pilot, 01.12.2026); all after the security left its index
+     'TIRE':('MNDTR','2022-11-01'),'ITTFH':('LRSHO','2023-11-01'),'KERVT':('BESLR','2025-06-02')}
 new2old={v[0]:k for k,v in REN.items()}
 def sec_id(t): return new2old.get(t,t)  # identify security by its ticker at study start
 D=lambda s:dt.date.fromisoformat(s)
