@@ -6,6 +6,7 @@ from .data import DataError, DELISTING_TREATMENTS
 from .portfolio import target_weights
 
 STRATEGIES = ["adaptive_ml", "static_eligible", "rules_risk", "exposure_control"]
+IEACS_STRATEGIES = ["ieacs_static", "ieacs_adaptive"]
 
 
 @dataclass

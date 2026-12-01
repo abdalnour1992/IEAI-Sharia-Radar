@@ -46,7 +46,7 @@ def stock_indicators(prices, market_tr, shares=None, free_float=None, measures=N
     shares      symbol, effective_from, shares_outstanding        (for S2)
     free_float  date, symbol, free_float_ratio                    (for M3)
     measures    date, symbol, gross_settlement, single_price, watchlist   (for S1; booleans)
-    disclosures symbol, period_end, published_at                  (for G3)
+    disclosures symbol, period_end, available_at                  (for G3; first session the report is usable)
     """
     sessions = pd.DatetimeIndex(sorted(prices.date.unique()))
     rm = market_tr.reindex(sessions).pct_change(fill_method=None)
@@ -103,11 +103,12 @@ def stock_indicators(prices, market_tr, shares=None, free_float=None, measures=N
         panel = panel.merge(free_float[["date", "symbol", "free_float_ratio"]].rename(
             columns={"free_float_ratio": "M3_free_float"}), on=["date", "symbol"], how="left")
     if disclosures is not None and len(disclosures):
-        d = disclosures.dropna(subset=["published_at", "period_end"]).copy()
-        d["lag"] = (d.published_at - d.period_end).dt.days.astype(float)
-        d = d.sort_values("published_at")
-        panel = pd.merge_asof(panel.sort_values("date"), d[["published_at", "symbol", "lag"]].rename(
-            columns={"published_at": "date", "lag": "G3_disclosure_lag"}), on="date", by="symbol",
+        d = disclosures.dropna(subset=["available_at", "period_end"]).copy()
+        d["available_at"] = pd.to_datetime(d.available_at)
+        d["lag"] = (d.available_at - pd.to_datetime(d.period_end)).dt.days.astype(float)
+        d = d.sort_values("available_at")
+        panel = pd.merge_asof(panel.sort_values("date"), d[["available_at", "symbol", "lag"]].rename(
+            columns={"available_at": "date", "lag": "G3_disclosure_lag"}), on="date", by="symbol",
             direction="backward")
     for col in DIRECTION:
         if col not in panel:
@@ -138,9 +139,12 @@ def ieacs_scores(indicators, universe=None):
 
 
 FAIRNESS_THRESHOLDS = {"auc_gap": 0.05, "size_tilt_sd": 0.5, "sector_tilt_pp": 15.0}
+# An AUC on a handful of events is sampling noise, not (un)fairness: F1 compares only groups with at
+# least this many events AND non-events; the groups left out are reported by name.
+F1_MIN_CLASS_ROWS = 100
 
 
-def fairness_audit(model_rows, portfolio_weights, universe):
+def fairness_audit(model_rows, portfolio_weights, universe, min_class_rows=F1_MIN_CLASS_ROWS):
     """D4 algorithmic-fairness audit (mandatory; thresholds fixed in IEACS_SPEC.md).
 
     model_rows        target_event, probability, sector, size_group  (validation predictions)
@@ -150,15 +154,22 @@ def fairness_audit(model_rows, portfolio_weights, universe):
     """
     from sklearn.metrics import roc_auc_score
     out = {}
-    aucs = {}
+    aucs, skipped = {}, []
     for col in ("sector", "size_group"):
         for group, g in model_rows.groupby(col):
-            if g.target_event.nunique() == 2:
+            counts = g.target_event.value_counts()
+            if counts.get(1, 0) >= min_class_rows and counts.get(0, 0) >= min_class_rows:
                 aucs[(col, group)] = roc_auc_score(g.target_event, g.probability)
+            else:
+                skipped.append(f"{col}={group}")
     gap = max(aucs.values()) - min(aucs.values()) if len(aucs) >= 2 else np.nan
     out["F1_auc_gap"] = {"value": gap, "pass": bool(gap <= FAIRNESS_THRESHOLDS["auc_gap"]) if np.isfinite(gap) else None,
-                         "groups": {f"{k[0]}={k[1]}": round(v, 4) for k, v in aucs.items()}}
-    merged = portfolio_weights.merge(universe, on=["date", "symbol"], how="left")
+                         "groups": {f"{k[0]}={k[1]}": round(v, 4) for k, v in aucs.items()},
+                         "groups_too_small": skipped}
+    pw_ = portfolio_weights[portfolio_weights.weight > 0].copy()
+    # audit the composition of the equity sleeve: cash held by AEWS is not a sector or size bet
+    pw_["weight"] = pw_.weight / pw_.groupby("date").weight.transform("sum")
+    merged = pw_.merge(universe, on=["date", "symbol"], how="left")
     u = universe.assign(log_cap=np.log(universe.market_cap))
     port_cap = merged.assign(log_cap=np.log(merged.market_cap)).groupby("date").apply(
         lambda g: np.average(g.log_cap, weights=g.weight), include_groups=False)

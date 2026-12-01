@@ -15,6 +15,7 @@ prices = pd.read_csv(P / "prices.csv", parse_dates=["date"])
 shares = pd.read_csv(P / "shares.csv", parse_dates=["effective_from"])
 ff = pd.read_csv(P / "free_float.csv", parse_dates=["date"])
 meas = pd.read_csv(P / "market_measures.csv", parse_dates=["date"])
+disc = pd.read_csv(P / "disclosures.csv", parse_dates=["period_end", "available_at"]) if (P / "disclosures.csv").exists() else None
 d = pd.DataFrame(json.loads(IDX.read_text())["data"])
 market = d.assign(date=pd.to_datetime(d.hisTs).dt.normalize()).set_index("date").clval.sort_index()
 patched = []
@@ -26,7 +27,7 @@ for _, r in miss.iterrows():
         patched.append({"date": str(r.date.date()), "replicated_return": round(float(r.rep_uncapped), 6)})
 market = market.sort_index()
 
-ind = stock_indicators(prices, market, shares, ff, meas)
+ind = stock_indicators(prices, market, shares, ff, meas, disc)
 seg = pd.read_csv(SEG, encoding="utf-8-sig", parse_dates=["from (inclusive)", "to (inclusive)"])
 seg.columns = ["symbol", "index", "ticker", "from", "to"]
 dates = pd.DatetimeIndex(sorted(prices.date.unique()))

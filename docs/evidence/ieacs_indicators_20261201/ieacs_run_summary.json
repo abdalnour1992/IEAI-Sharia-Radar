@@ -10,42 +10,42 @@
  "indicator_coverage": {
   "G1_idio_vol": 0.9971,
   "G2_expected_shortfall": 0.9288,
-  "G3_disclosure_lag": 0.0,
+  "G3_disclosure_lag": 0.9998,
   "S1_official_measures": 0.9972,
   "S2_abnormal_turnover": 0.9265,
   "S3_limit_hits": 0.9971,
   "M1_downside_beta": 0.9288,
   "M2_amihud": 0.9971,
   "M3_free_float": 0.9776,
-  "D1_gharar": 0.9288,
+  "D1_gharar": 0.9971,
   "D2_speculation": 0.9971,
   "D3_stability": 0.9966,
-  "IEACS": 0.9288
+  "IEACS": 0.9966
  },
  "daily_scored_share": {
-  "min": 0.857,
-  "median": 0.931,
-  "from_2022_11_min": 0.857
+  "min": 0.883,
+  "median": 1.0,
+  "from_2022_11_min": 0.883
  },
- "monthly_rank_persistence_spearman_median": 0.897,
+ "monthly_rank_persistence_spearman_median": 0.879,
  "scores_by_group_mean": {
   "both": {
-   "D1_gharar": 53.3,
+   "D1_gharar": 51.28,
    "D2_speculation": 50.64,
    "D3_stability": 55.59,
-   "IEACS": 51.39
+   "IEACS": 50.75
   },
   "conventional": {
-   "D1_gharar": 57.14,
+   "D1_gharar": 55.82,
    "D2_speculation": 51.06,
    "D3_stability": 54.3,
-   "IEACS": 52.62
+   "IEACS": 52.15
   },
   "participation": {
-   "D1_gharar": 42.54,
+   "D1_gharar": 43.61,
    "D2_speculation": 48.98,
    "D3_stability": 41.95,
-   "IEACS": 42.21
+   "IEACS": 42.57
   }
  }
 }
