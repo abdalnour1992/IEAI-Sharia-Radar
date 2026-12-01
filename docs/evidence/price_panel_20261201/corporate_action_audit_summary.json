@@ -1,0 +1,20 @@
+{
+ "isy_events": 764,
+ "official_flags_on_panel_rows": 831,
+ "status_counts": {
+  "matched": 764,
+  "small_dividend_applied_below_threshold": 56,
+  "value_neutral_capital_reduction_or_merger": 7,
+  "flag_repeated_day_after_event": 3,
+  "isy_factor_rejected_no_flag": 1,
+  "first_row_in_window": 1
+ },
+ "flag_codes_inferred": {
+  "01": "rights issue (bedelli)",
+  "03": "bonus issue (bedelsiz)",
+  "06": "cash dividend",
+  "04": "capital reduction (e.g. cancelled treasury shares)",
+  "05": "merger (absorption)",
+  "99": "other (POLHO 2025 partial demerger)"
+ }
+}
