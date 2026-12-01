@@ -30,14 +30,20 @@ SCHEMAS = {
     # Securities that stopped trading (merger, delisting, bankruptcy). Declared explicitly so a
     # missing quote is never silently filled; anything not listed here still stops the simulation.
     "delistings.csv": ["symbol", "last_trade_date", "treatment", "reason", "source_url"],
+    # IEACS inputs (docs/IEACS_SPEC.md); optional — without them the IEACS strategies are not run.
+    "free_float.csv": ["date", "symbol", "free_float_ratio"],
+    "market_measures.csv": ["date", "symbol", "gross_settlement", "single_price", "watchlist"],
+    "disclosures.csv": ["symbol", "period_end", "available_at", "source_url"],
+    "sectors.csv": ["symbol", "analysis_sector", "source_url"],
 }
 # last_close_to_cash: valued at the last official close and held as cash until the next rebalance
 # (what the index does on removal); zero: written off (bankruptcy, delisting without consideration).
 DELISTING_TREATMENTS = {"last_close_to_cash": 1.0, "zero": 0.0}
 REQUIRED = {"prices.csv", "eligibility.csv", "shares.csv", "manifest.json"}
 DATE_FIELDS = {"date", "available_at", "effective_from", "effective_to", "period_end", "last_trade_date"}
-BOOL_FIELDS = {"eligible", "is_tradable", "activity_pass", "other_criteria_pass"}
-STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason"}
+BOOL_FIELDS = {"eligible", "is_tradable", "activity_pass", "other_criteria_pass",
+               "gross_settlement", "single_price", "watchlist"}
+STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason", "analysis_sector"}
 
 
 def _bool(series, field):
@@ -76,7 +82,8 @@ def validate_frame(name, frame):
         "prices.csv": ["date", "symbol"], "eligibility.csv": ["symbol", "available_at", "effective_from"],
         "shares.csv": ["symbol", "available_at", "effective_from"], "financials.csv": ["symbol", "available_at"],
         "benchmarks.csv": ["date", "benchmark"], "factors.csv": ["date"], "factors_ff3.csv": ["date"], "market_factors.csv": ["date"], "cpi.csv": ["date"],
-        "delistings.csv": ["symbol"],
+        "delistings.csv": ["symbol"], "free_float.csv": ["date", "symbol"],
+        "market_measures.csv": ["date", "symbol"], "disclosures.csv": ["symbol", "period_end"], "sectors.csv": ["symbol"],
     }[name]
     if frame.duplicated(keys).any():
         raise DataError(f"{name}: ambiguous duplicate {keys}")
@@ -104,6 +111,10 @@ def validate_frame(name, frame):
             raise DataError("Benchmarks must use the same TRY currency as the portfolio")
         if frame.groupby("benchmark").kind.nunique().max() != 1:
             raise DataError("Benchmark kind changes within a series")
+    if name == "free_float.csv" and ((frame.free_float_ratio <= 0) | (frame.free_float_ratio > 1)).any():
+        raise DataError("free_float.csv: free_float_ratio must lie in (0, 1]")
+    if name == "disclosures.csv" and (frame.available_at < frame.period_end).any():
+        raise DataError("disclosures.csv: a report cannot be available before its period end")
     if name == "delistings.csv" and not frame.treatment.isin(list(DELISTING_TREATMENTS)).all():
         raise DataError(f"delistings.csv: treatment must be one of {sorted(DELISTING_TREATMENTS)}")
     if name == "cpi.csv" and (frame.cpi <= 0).any():

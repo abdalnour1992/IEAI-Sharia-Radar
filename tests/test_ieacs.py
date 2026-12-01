@@ -103,13 +103,63 @@ class FairnessAudit(unittest.TestCase):
         d = pd.Timestamp("2024-01-02")
         uni = pd.DataFrame({"date": d, "symbol": list("WXYZ"), "sector": ["A", "A", "B", "B"], "market_cap": [100., 200., 300., 400.]})
         balanced = pd.DataFrame({"date": d, "symbol": list("WXYZ"), "weight": [.1, .2, .3, .4]})
-        res = fairness_audit(rows, balanced, uni)
+        res = fairness_audit(rows, balanced, uni, min_class_rows=20)
         self.assertTrue(res["F1_auc_gap"]["pass"] and res["F3_sector_tilt_pp"]["pass"])
+        strict = fairness_audit(rows, balanced, uni, min_class_rows=10_000)
+        self.assertEqual(len(strict["F1_auc_gap"]["groups_too_small"]), 4)
         tilted = pd.DataFrame({"date": d, "symbol": ["W", "X"], "weight": [.5, .5]})
-        res = fairness_audit(rows, tilted, uni)
+        res = fairness_audit(rows, tilted, uni, min_class_rows=20)
         self.assertFalse(res["F3_sector_tilt_pp"]["pass"])
         self.assertFalse(res["passed"])
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class IEACSInEngine(unittest.TestCase):
+    """End-to-end on the synthetic fixture: IEACS strategies and the D4 audit run inside the engine."""
+
+    @classmethod
+    def setUpClass(cls):
+        from ieai.data import Dataset
+        from ieai.experiment import run_experiment
+        from tests.fixtures import fixture_files, fixture_protocol
+        files = fixture_files()
+        prices = pd.read_csv(pd.io.common.BytesIO(files["prices.csv"]), parse_dates=["date"])
+        dates = sorted(prices.date.unique())
+        rng = np.random.default_rng(5)
+        level = 100 * np.cumprod(1 + rng.normal(0, .01, len(dates)))
+        extra = {
+            "benchmarks.csv": pd.DataFrame({"date": dates, "benchmark": "BIST_100", "level": level,
+                                            "kind": "total_return", "currency": "TRY"}),
+            "free_float.csv": prices[["date", "symbol"]].assign(free_float_ratio=.3),
+            "market_measures.csv": prices[["date", "symbol"]].assign(
+                gross_settlement=prices.symbol.eq("TEST01"), single_price=False, watchlist=False),
+            "sectors.csv": pd.DataFrame({"symbol": sorted(prices.symbol.unique())}).assign(
+                analysis_sector=lambda d: np.where(d.index % 2, "A", "B"), source_url="https://example.org/SYNTHETIC"),
+        }
+        for name, frame in extra.items():
+            files[name] = frame.to_csv(index=False).encode()
+        cls.result = run_experiment(Dataset.from_bytes(files), fixture_protocol(), allow_synthetic=True)
+
+    def test_ieacs_strategies_and_audit_run(self):
+        report = self.result["report"]
+        self.assertEqual(report["ieacs"]["status"], "computed")
+        self.assertIn("ieacs_static", self.result["backtests"])
+        self.assertIn("ieacs_adaptive", report["metrics"])
+        self.assertEqual(report["fairness_audit"]["status"], "run")
+        self.assertIn("F3_sector_tilt_pp", report["fairness_audit"]["result"])
+
+    def test_ieacs_tilts_weights_and_aews_sets_exposure(self):
+        from ieai.portfolio import target_weights
+        from tests.fixtures import fixture_protocol
+        cfg = fixture_protocol(max_stock_weight=1)
+        rows = pd.DataFrame({"symbol": ["A", "B"], "eligible": True, "is_tradable": True, "market_cap": 1.0,
+                             "IEACS": [80.0, 20.0], "score": [60.0, 40.0],
+                             **{f: .01 for f in __import__("ieai.features", fromlist=["FEATURES"]).FEATURES}})
+        static, _ = target_weights(rows, "ieacs_static", cfg)
+        self.assertAlmostEqual(static["A"], .8); self.assertAlmostEqual(static.sum(), 1.0)
+        adaptive, info = target_weights(rows, "ieacs_adaptive", cfg)
+        self.assertAlmostEqual(info["requested_exposure"], .5)
+        self.assertAlmostEqual(adaptive.sum(), .5); self.assertAlmostEqual(adaptive["A"] / adaptive["B"], 4.0)

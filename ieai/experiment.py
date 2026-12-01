@@ -7,7 +7,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import numpy as np
 import pandas as pd
 from . import __version__
-from .backtest import STRATEGIES, performance, simulate
+from .backtest import IEACS_STRATEGIES, STRATEGIES, performance, simulate
+from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
 from .features import feature_panel
@@ -29,6 +30,50 @@ def clean_json(value):
     return value
 
 
+def ieacs_layer(dataset, features):
+    """IEACS dimension scores ranked within the eligible, tradable set of each session."""
+    bench = dataset.get("benchmarks.csv")
+    market = bench[(bench.benchmark == "BIST_100") & (bench.kind == "total_return")] if not bench.empty else bench
+    if market.empty:
+        return {"status": "not_computed", "reason": "BIST_100 total-return benchmark missing"}, None
+    prices = dataset.get("prices.csv")
+    shares = dataset.get("shares.csv")
+    # a share count is usable from the later of its availability and effective dates
+    shares = shares.assign(effective_from=shares[["available_at", "effective_from"]].max(axis=1))
+    indicators = stock_indicators(prices, market.set_index("date").level, shares, dataset.get("free_float.csv"),
+                                  dataset.get("market_measures.csv"), dataset.get("disclosures.csv"))
+    tradable = prices.loc[prices.is_tradable, ["date", "symbol"]]
+    universe = features.loc[features.eligible, ["date", "symbol"]].merge(tradable, on=["date", "symbol"])
+    ranked = ieacs_scores(indicators, universe)
+    cols = ["date", "symbol", "IEACS", "IEACS_arithmetic"] + DIMENSIONS
+    info = {"status": "computed", "ranked_rows": int(len(ranked)),
+            "coverage": {c: round(float(ranked[c].notna().mean()), 4) for c in DIMENSIONS + ["IEACS"]} if len(ranked) else {},
+            "inputs_present": {n: not dataset.get(n).empty for n in ("free_float.csv", "market_measures.csv", "disclosures.csv")}}
+    return info, ranked[cols]
+
+
+def fairness_layer(dataset, scores, features, tests, protocol):
+    """D4 audit on everything before the frozen holdout (model predictions and the IEACS portfolio)."""
+    sectors = dataset.get("sectors.csv")
+    if sectors.empty or "ieacs_adaptive" not in tests:
+        return {"status": "not_run", "reason": "sectors.csv or IEACS portfolio unavailable"}
+    holdout = pd.Timestamp(protocol.holdout_start)
+    sector = sectors.set_index("symbol").analysis_sector
+    pre = scores[(scores.date < holdout) & scores.event_probability.notna() & scores.target_event.notna()].copy()
+    pre["sector"] = pre.symbol.map(sector)
+    pre["probability"] = pre.event_probability
+    pre["size_group"] = pre.groupby("date").market_cap.transform(
+        lambda s: pd.qcut(s.rank(method="first"), 3, labels=["small", "mid", "large"]) if s.notna().sum() >= 3 else "all")
+    positions = tests["ieacs_adaptive"].positions
+    positions = positions[positions.date < holdout] if len(positions) else pd.DataFrame(columns=["date", "symbol", "weight"])
+    universe = features[features.eligible & (features.date < holdout) & features.market_cap.notna()][["date", "symbol", "market_cap"]]
+    universe = universe.assign(sector=universe.symbol.map(sector)).dropna(subset=["sector"])
+    if pre.empty or positions.empty or universe.empty:
+        return {"status": "not_run", "reason": "no pre-holdout predictions or IEACS positions"}
+    result = fairness_audit(pre.dropna(subset=["sector"]), positions[["date", "symbol", "weight"]], universe)
+    return {"status": "run", "period_end_exclusive": holdout, "result": result}
+
+
 def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     if dataset.manifest["dataset_kind"] == "synthetic" and not allow_synthetic:
         raise DataError("Synthetic datasets are disabled for research; explicitly opt in for software tests only")
@@ -47,9 +92,17 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     scores, audits = walk_forward(features, protocol)
     start = scores.loc[scores.score.notna(), "date"].min()
     scores = scores[scores.date >= start].copy()
+    stage("ieacs_dimensions")
+    ieacs_info, ieacs_frame = ieacs_layer(dataset, features)
+    strategies = list(STRATEGIES)
+    if ieacs_frame is not None:
+        scores = scores.merge(ieacs_frame, on=["date", "symbol"], how="left")
+        strategies += IEACS_STRATEGIES
     stage("next_session_execution_and_costs")
     delistings = dataset.get("delistings.csv")
-    tests = {name: simulate(scores, protocol, name, delistings) for name in STRATEGIES}
+    tests = {name: simulate(scores, protocol, name, delistings) for name in strategies}
+    stage("mandatory_fairness_audit")
+    fairness = fairness_layer(dataset, scores, features, tests, protocol)
     factors = dataset.get("factors.csv")
     ff3_factors = dataset.get("factors_ff3.csv")
     market_factors = dataset.get("market_factors.csv")
@@ -85,6 +138,10 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
                          "frozen_holdout": performance(b[b.holdout], protocol, reference)}
         if kind != "total_return":
             warnings.append(f"{name} is PRICE-only; not a like-for-like total-return benchmark")
+    if ieacs_frame is None:
+        warnings.append(f"IEACS not computed: {ieacs_info.get('reason')}")
+    if fairness.get("status") == "run" and not fairness["result"]["passed"]:
+        warnings.append("D4 algorithmic-fairness audit FAILED: the final test must not be opened before the declared remedy (IEACS_SPEC.md D4)")
     if factors.empty:
         warnings.append("No local-market FF5 data: FF5 cannot be reported")
     if ff3_factors.empty:
@@ -118,7 +175,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         "actual_test_end": scores.date.max(), "metrics": metrics,
         "forecast_validation": forecast_metrics(scores), "real_return": real_metrics,
         "factor_models": factor_models(tests["adaptive_ml"].daily, factors, market_factors, ff3_factors),
-        "panel_model": panel_model(scores), "warnings": warnings,
+        "panel_model": panel_model(scores), "ieacs": ieacs_info, "fairness_audit": fairness,
+        "warnings": warnings,
         "research_claim_status": "EMPIRICAL_RESULTS_REQUIRE_ACADEMIC_REVIEW" if is_real else "SOFTWARE_TEST_ONLY_NOT_EMPIRICAL_EVIDENCE",
         "source_review_note": "Input reviewed status is declared by the supplier, not authenticated by this software",
         "assumptions": ["Daily signals; next observed session CLOSE execution; long-only",

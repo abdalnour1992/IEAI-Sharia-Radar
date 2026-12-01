@@ -42,6 +42,19 @@ def target_weights(rows, strategy, protocol):
         score = rows.score
         exposure = float(score.mean() / 100) if protocol.exposure_policy == "mean_score" else 1.0
         raw = base * score if strategy == "adaptive_ml" else base
+    elif strategy in {"ieacs_static", "ieacs_adaptive"}:
+        # IEACS orders the eligible set; AEWS (the calibrated loss-risk score) sets equity exposure.
+        if "IEACS" not in rows:
+            return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_unavailable"}
+        rows = rows[rows.IEACS.notna()]
+        if strategy == "ieacs_adaptive":
+            rows = rows[rows.score.notna()]
+        base = base.loc[rows.index]
+        if rows.empty:
+            return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_or_model_unavailable"}
+        exposure = (float(rows.score.mean() / 100) if strategy == "ieacs_adaptive"
+                    and protocol.exposure_policy == "mean_score" else 1.0)
+        raw = base * rows.IEACS / 100
     elif strategy == "static_eligible":
         raw, exposure = base, 1.0
     else:
