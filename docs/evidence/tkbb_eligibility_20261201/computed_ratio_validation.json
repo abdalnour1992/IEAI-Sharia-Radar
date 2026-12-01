@@ -1,0 +1,65 @@
+{
+ "xk100_member_days": 126500,
+ "xk100_status_share": {
+  "eligible": 0.5823,
+  "ineligible": 0.2425,
+  "unknown": 0.1752
+ },
+ "official_list_from_2023_09_25_member_days": 129397,
+ "unknown_share": 0.3153,
+ "confusion_official_vs_computed": {
+  "official=False": {
+   "computed_eligible=False": 17995,
+   "computed_eligible=True": 12261
+  },
+  "official=True": {
+   "computed_eligible=False": 15811,
+   "computed_eligible=True": 42536
+  }
+ },
+ "agreement": 0.6832,
+ "recall_of_official_eligible": 0.729,
+ "precision_computed_eligible": 0.7762,
+ "xk100_ineligible_reasons": {
+  "ratio_above_tolerance": 0.934,
+  "ratio_above_threshold_two_reviews": 0.066
+ },
+ "computed_eligible_not_official_top": {
+  "BRYAT": 595,
+  "BRSAN": 595,
+  "SOKM": 595,
+  "KOZAL": 595,
+  "MGROS": 595,
+  "SAHOL": 595,
+  "TTRAK": 590,
+  "AGHOL": 538,
+  "BTCIM": 430,
+  "ENERY": 421,
+  "EGEEN": 383,
+  "KCHOL": 376,
+  "TTKOM": 352,
+  "ALFAS": 344,
+  "AGROT": 307
+ },
+ "official_not_computed_top": {
+  "AKSEN": 506,
+  "VESTL": 501,
+  "KONTR": 491,
+  "KARSN": 491,
+  "BINHO": 404,
+  "QUAGR": 404,
+  "CEMAS": 402,
+  "OYAKC": 402,
+  "ASUZU": 397,
+  "KZBGY": 369,
+  "AVPGY": 369,
+  "LOGO": 356,
+  "ALTNY": 340,
+  "ADESE": 320,
+  "BORLS": 315
+ },
+ "official_not_computed_reasons": {
+  "ratio_above_tolerance": 14828,
+  "ratio_above_threshold_two_reviews": 983
+ }
+}
