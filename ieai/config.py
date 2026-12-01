@@ -6,7 +6,7 @@ import pandas as pd
 @dataclass(frozen=True)
 class Protocol:
     study_start: str = "2021-10-01"
-    study_end: str = "2025-12-31"
+    study_end: str = "2026-12-31"
     evaluation_start: str = "2023-01-01"
     holdout_start: str = "2025-01-01"
     lookback: int = 63

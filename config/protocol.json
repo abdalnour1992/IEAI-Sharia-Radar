@@ -1,6 +1,6 @@
 {
   "study_start": "2021-10-01",
-  "study_end": "2025-12-31",
+  "study_end": "2026-12-31",
   "evaluation_start": "2023-01-01",
   "holdout_start": "2025-01-01",
   "lookback": 63,
