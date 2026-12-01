@@ -120,6 +120,27 @@ class FeatureCausality(unittest.TestCase):
         frame = feature_panel(data, screening_panel(data, cfg), cfg)
         self.assertTrue(frame.loc[frame.symbol == "TEST00", "amihud"].isna().all())
 
+    def test_new_listing_is_excluded_until_lookback_history_is_complete(self):
+        # Protocol decision 2026-12-01: a newly listed share is excluded from
+        # prediction (and from every portfolio) until it has a full lookback window.
+        from ieai.portfolio import target_weights
+        data = fixture_dataset(2); cfg = fixture_protocol()
+        prices = data.frames["prices.csv"]
+        dates = sorted(prices.date.unique())
+        listing = dates[100]
+        data.frames["prices.csv"] = prices[~((prices.symbol == "TEST00") & (prices.date < listing))].reset_index(drop=True)
+        frame = feature_panel(data, screening_panel(data, cfg), cfg)
+        listed = frame[(frame.symbol == "TEST00") & (frame.date >= listing)].reset_index(drop=True)
+        self.assertTrue(listed.loc[:cfg.lookback - 1, FEATURES].isna().any(axis=1).all())
+        self.assertTrue(np.isfinite(listed.loc[cfg.lookback + 1, FEATURES].astype(float)).all())
+        day = listed.date[cfg.lookback // 2]
+        rows = frame[frame.date == day].assign(eligible=True, is_tradable=True, score=50.0, market_cap=1.0)
+        weights, _ = target_weights(rows, "static_eligible", cfg)
+        self.assertNotIn("TEST00", weights.index)
+        later = frame[frame.date == listed.date[cfg.lookback + 5]].assign(eligible=True, is_tradable=True, score=50.0, market_cap=1.0)
+        weights, _ = target_weights(later, "static_eligible", cfg)
+        self.assertIn("TEST00", weights.index)
+
     def test_unmatured_targets_are_unknown_not_non_events(self):
         data = fixture_dataset(2); cfg = fixture_protocol()
         frame = feature_panel(data, screening_panel(data, cfg), cfg)
