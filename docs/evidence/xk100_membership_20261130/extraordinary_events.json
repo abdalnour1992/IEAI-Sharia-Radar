@@ -1,0 +1,5 @@
+[{"date":"2022-01-13","type":"replacement","out":["OZBAL"],"in":["OZGYO"],"source":"BIST duyuru 12914 (12.01.2022) — https://www.borsaistanbul.com/files/DuyuruMetni12012022-TR.pdf"},
+ {"date":"2022-10-21","type":"replacement","out":["TIRE"],"in":["KFEIN"],"source":"BIST duyuru 14451 (20.10.2022) — https://www.borsaistanbul.com/files/duyuru-kafein-yazilim-TR.pdf"},
+ {"date":"2025-08-01","type":"ticker_change","out":["PEHOL"],"in":["TEHOL"],"source":"Ticker change PEHOL→TEHOL effective 01.08.2025 (secondary: yatirimx.com.tr)"},
+ {"date":"2025-11-03","type":"ticker_change","out":["EFORC"],"in":["EFOR"],"source":"Ticker change EFORC→EFOR effective 03.11.2025 (secondary: borsagundem.com.tr)"},
+ {"date":"2026-09-10","type":"replacement","out":["ALVES"],"in":["FORTE"],"source":"ALVES to Watchlist Market; FORTE 1st reserve added, effective 10.09.2026 (secondary: borsagundem.com.tr, citing KAP)"}]

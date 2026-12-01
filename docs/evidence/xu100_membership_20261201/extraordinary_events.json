@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2025-11-03",
+  "type": "ticker_change",
+  "out": [
+   "EFORC"
+  ],
+  "in": [
+   "EFOR"
+  ],
+  "source": "EFORC→EFOR effective 03.11.2025 (secondary: borsagundem.com.tr)"
+ },
+ {
+  "date": "2025-11-24",
+  "type": "ticker_change",
+  "out": [
+   "KOZAA"
+  ],
+  "in": [
+   "TRMET"
+  ],
+  "source": "BIST duyuru 15263 / E-41008 (12.11.2025) — https://borsaistanbul.com/files/duyuru-41008-TR.pdf"
+ },
+ {
+  "date": "2025-11-24",
+  "type": "ticker_change",
+  "out": [
+   "KOZAL"
+  ],
+  "in": [
+   "TRALT"
+  ],
+  "source": "BIST duyuru 15263 / E-41008 (12.11.2025) — https://borsaistanbul.com/files/duyuru-41008-TR.pdf"
+ },
+ {
+  "date": "2025-11-24",
+  "type": "ticker_change",
+  "out": [
+   "IPEKE"
+  ],
+  "in": [
+   "TRENJ"
+  ],
+  "source": "BIST duyuru 15263 / E-41008 (12.11.2025) — https://borsaistanbul.com/files/duyuru-41008-TR.pdf"
+ },
+ {
+  "date": "2026-06-18",
+  "type": "replacement",
+  "out": [
+   "KONTR"
+  ],
+  "in": [
+   "BERA"
+  ],
+  "source": "KONTR to Watchlist Market; BERA (1st reserve) added, effective 18.06.2026 (secondary: borsagundem.com.tr, paratic.com, citing KAP)"
+ }
+]

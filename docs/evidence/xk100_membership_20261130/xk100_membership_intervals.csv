@@ -1,0 +1,364 @@
+﻿ticker,name,member_from (inclusive),member_until (exclusive; blank=still member),entry_source,exit_source
+ADESE,ADESE GAYRIMENKUL,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+ADESE,ADESE GAYRIMENKUL,2024-07-01,2025-10-01,participation_changes_20240626,participation_changes_20250926
+AFYON,AFYON CIMENTO,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+AHGAZ,AHLATCI DOGALGAZ,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+AHGAZ,AHLATCI DOGALGAZ,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+AKCNS,AKCANSA,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+AKCNS,AKCANSA,2023-05-01,2025-10-01,participation_changes_20230426,participation_changes_20250926
+AKCNS,AKCANSA,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+AKFIS,AKFEN INSAAT,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+AKFYE,AKFEN YEN. ENERJI,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+AKFYE,AKFEN YEN. ENERJI,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+AKSA,AKSA,2021-11-12,2026-05-01,reconstructed_opening,participation_changes_20260427
+AKSEN,AKSA ENERJI,2022-05-01,2025-10-01,participation_changes_20220425,participation_changes_20250926
+ALBRK,ALBARAKA TURK,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+ALCTL,ALCATEL LUCENT TELETAS,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+ALCTL,ALCATEL LUCENT TELETAS,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+ALFAS,ALFA SOLAR ENERJI,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+ALFAS,ALFA SOLAR ENERJI,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+ALKA,ALKIM KAGIT,2022-10-01,2024-07-01,participation_changes_20220927,participation_changes_20240626
+ALKIM,ALKIM KIMYA,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+ALKLC,ALTINKILIC GIDA VE SUT,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+ALTNY,ALTINAY SAVUNMA,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+ALVES,ALVES KABLO,2024-07-01,2026-09-10,participation_changes_20240626,"replacement: ALVES to Watchlist Market; FORTE 1st reserve added, effective 10.09.2026 (secondary: borsagundem.com.tr, citing KAP)"
+ANELE,ANEL ELEKTRIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+ANGEN,ANATOLIA TANI VE BIYOTEKNOLOJI,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+ARASE,DOGU ARAS ENERJI,2022-05-01,2025-05-01,participation_changes_20220425,participation_changes_20250425
+ARASE,DOGU ARAS ENERJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ARDYZ,ARD BILISIM TEKNOLOJILERI,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+ARENA,ARENA BILGISAYAR,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+ARENA,ARENA BILGISAYAR,2025-05-01,2025-10-01,participation_changes_20250425,participation_changes_20250926
+ARSAN,ARSAN TEKSTIL,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+ARZUM,ARZUM EV ALETLERI,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+ASELS,ASELSAN,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+ASGYO,ASCE GMYO,2023-10-01,2024-12-01,participation_changes_20230927,participation_changes_20241127
+ASTOR,ASTOR ENERJI,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+ASUZU,ANADOLU ISUZU,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+ASUZU,ANADOLU ISUZU,2023-10-01,2025-05-01,participation_changes_20230927,participation_changes_20250425
+ATAKP,ATAKEY PATATES,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+ATAKP,ATAKEY PATATES,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ATATP,ATP YAZILIM,2022-05-01,2023-05-01,participation_changes_20220425,participation_changes_20230426
+ATATP,ATP YAZILIM,2024-07-01,2025-05-01,participation_changes_20240626,participation_changes_20250425
+ATATP,ATP YAZILIM,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+AVOD,A.V.O.D GIDA VE TARIM,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+AVPGY,AVRUPAKENT GMYO,2024-07-01,2026-05-01,participation_changes_20240626,participation_changes_20260427
+AVPGY,AVRUPAKENT GMYO,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+AYDEM,AYDEM ENERJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+BANVT,BANVIT,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+BASGZ,BASKENT DOGALGAZ GMYO,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+BASGZ,BASKENT DOGALGAZ GMYO,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+BAYRK,BAYRAK TABAN SANAYI,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+BEGYO,BATI EGE GMYO,2025-05-01,2026-10-01,participation_changes_20250425,participation_changes_20260929
+BERA,BERA HOLDING,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+BERA,BERA HOLDING,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+BETAE,BETA ENERJI VE TEKNOLOJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+BIENY,BIEN YAPI URUNLERI,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+BIENY,BIEN YAPI URUNLERI,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+BIMAS,BIM MAGAZALAR,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+BINBN,BIN ULASIM TEKNOLOJILERI,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+BINHO,1000 YATIRIMLAR HOL.,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+BIOEN,BIOTREND CEVRE VE ENERJI,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+BLUME,BLUME METAL KIMYA,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+BMSTL,BMS BIRLESIK METAL,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+BNTAS,BANTAS AMBALAJ,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+BOBET,BOGAZICI BETON SANAYI,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+BORLS,BORLEASE OTOMOTIV,2024-07-01,2025-10-01,participation_changes_20240626,participation_changes_20250926
+BORSK,BOR SEKER,2024-07-01,2025-05-01,participation_changes_20240626,participation_changes_20250425
+BRLSM,BIRLESIM MUHENDISLIK,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+BRLSM,BIRLESIM MUHENDISLIK,2023-05-01,2024-12-01,participation_changes_20230426,participation_changes_20241127
+BSOKE,BATISOKE CIMENTO,2024-12-01,2026-10-01,participation_changes_20241127,participation_changes_20260929
+BUCIM,BURSA CIMENTO,2021-11-12,2025-05-01,reconstructed_opening,participation_changes_20250425
+BUCIM,BURSA CIMENTO,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+BURCE,BURCELIK,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+CANTE,CAN2 TERMIK,2022-10-01,2023-10-01,participation_changes_20220927,participation_changes_20230927
+CANTE,CAN2 TERMIK,2024-07-01,2026-10-01,participation_changes_20240626,participation_changes_20260929
+CATES,CATES ELEKTRIK,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+CCOLA,COCA COLA ICECEK,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+CCOLA,COCA COLA ICECEK,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+CEMAS,CEMAS DOKUM,2022-05-01,2025-05-01,participation_changes_20220425,participation_changes_20250425
+CEMTS,CEMTAS,2021-11-12,2025-05-01,reconstructed_opening,participation_changes_20250425
+CEMTS,CEMTAS,2025-10-01,2026-10-01,participation_changes_20250926,participation_changes_20260929
+CEMZY,CEM ZEYTIN,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+CIMSA,CIMSA,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+CIMSA,CIMSA,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+CIMSA,CIMSA,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+CLEBI,CELEBI,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+CMBTN,CIMBETON,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+CMBTN,CIMBETON,2024-07-01,2026-05-01,participation_changes_20240626,participation_changes_20260427
+CONSE,CONSUS ENERJI,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+CVKMD,CVK MADEN,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+CWENE,CW ENERJI,2023-10-01,,participation_changes_20230927,still member on 2026-11-30
+DAPGM,DAP GAYRIMENKUL,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+DAPGM,DAP GAYRIMENKUL,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+DAPGM,DAP GAYRIMENKUL,2025-05-01,2026-10-01,participation_changes_20250425,participation_changes_20260929
+DARDL,DARDANEL,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+DCTTR,DCT TRADING DIS TICARET,2025-10-01,2026-10-01,participation_changes_20250926,participation_changes_20260929
+DGNMO,DOGANLAR MOBILYA,2022-10-01,2023-10-01,participation_changes_20220927,participation_changes_20230927
+DMSAS,DEMISAS DOKUM,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+DOAS,DOGUS OTOMOTIV,2022-05-01,2025-05-01,participation_changes_20220425,participation_changes_20250425
+DOFRB,DOF ROBOTIK,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+DYOBY,DYO BOYA,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+DYOBY,DYO BOYA,2025-05-01,2026-05-01,participation_changes_20250425,participation_changes_20260427
+DZGYO,DENIZ GMYO,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+EBEBK,EBEBEK MAGAZACILIK,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+EFOR,EFOR YATIRIM,2025-11-03,2026-10-01,ticker_change: Ticker change EFORC→EFOR effective 03.11.2025 (secondary: borsagundem.com.tr),participation_changes_20260929
+EFORC,EFOR CAY SANAYI,2025-05-01,2025-11-03,participation_changes_20250425,ticker_change: Ticker change EFORC→EFOR effective 03.11.2025 (secondary: borsagundem.com.tr)
+EGEEN,EGE ENDUSTRI,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+EGGUB,EGE GUBRE,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+EGGUB,EGE GUBRE,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+EGPRO,EGE PROFIL,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+EGPRO,EGE PROFIL,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+EGPRO,EGE PROFIL,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+EKGYO,EMLAK KONUT GMYO,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+EKOS,EKOS TEKNOLOJI,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+EKOS,EKOS TEKNOLOJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+EKSUN,EKSUN GIDA,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+ELITE,ELITE NATUREL ORGANIK GIDA,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+ELITE,ELITE NATUREL ORGANIK GIDA,2025-05-01,2026-05-01,participation_changes_20250425,participation_changes_20260427
+EMPAE,EMPA ELEKTRONIK,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ENERY,ENERYA ENERJI,2025-05-01,2025-10-01,participation_changes_20250425,participation_changes_20250926
+ENERY,ENERYA ENERJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ENJSA,ENERJISA ENERJI,2023-05-01,,participation_changes_20230426,still member on 2026-11-30
+ERCB,ERCIYAS CELIK BORU,2023-05-01,2025-05-01,participation_changes_20230426,participation_changes_20250425
+EREGL,EREGLI DEMIR CELIK,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+ESCOM,ESCORT TEKNOLOJI,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+ESCOM,ESCORT TEKNOLOJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ESEN,ESENBOGA ELEKTRIK,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+EUPWR,EUROPOWER ENERJI,2024-07-01,2026-10-01,participation_changes_20240626,participation_changes_20260929
+FADE,FADE GIDA,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+FMIZP,F-M IZMIT PISTON,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+FONET,FONET BILGI TEKNOLOJILERI,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+FONET,FONET BILGI TEKNOLOJILERI,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+FORMT,FORMET METAL VE CAM,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+FORMT,FORMET METAL VE CAM,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+FORMT,FORMET METAL VE CAM,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+FORTE,FORTE BILGI ILETISIM,2026-09-10,,"replacement: ALVES to Watchlist Market; FORTE 1st reserve added, effective 10.09.2026 (secondary: borsagundem.com.tr, citing KAP)",still member on 2026-11-30
+FZLGY,FUZUL GMYO,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+FZLGY,FUZUL GMYO,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+GEDZA,GEDIZ AMBALAJ,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+GENIL,GEN ILAC,2022-05-01,2023-10-01,participation_changes_20220425,participation_changes_20230927
+GENIL,GEN ILAC,2024-07-01,2026-10-01,participation_changes_20240626,participation_changes_20260929
+GENTS,GENTAS,2025-10-01,2026-10-01,participation_changes_20250926,participation_changes_20260929
+GEREL,GERSAN ELEKTRIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+GEREL,GERSAN ELEKTRIK,2023-10-01,,participation_changes_20230927,still member on 2026-11-30
+GESAN,GIRISIM ELEKTRIK SANAYI,2022-05-01,2024-12-01,participation_changes_20220425,participation_changes_20241127
+GESAN,GIRISIM ELEKTRIK SANAYI,2025-05-01,2026-10-01,participation_changes_20250425,participation_changes_20260929
+GLRMK,GULERMAK AGIR SANAYI,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+GMTAS,GIMAT MAGAZACILIK,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+GMTAS,GIMAT MAGAZACILIK,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+GOKNR,GOKNUR GIDA,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+GOLTS,GOLTAS CIMENTO,2023-10-01,2026-05-01,participation_changes_20230927,participation_changes_20260427
+GOODY,GOOD-YEAR,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+GOODY,GOOD-YEAR,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+GOZDE,GOZDE GIRISIM,2022-05-01,2023-05-01,participation_changes_20220425,participation_changes_20230426
+GRSEL,GUR-SEL TURIZM TASIMACILIK,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+GRTHO,GRAINTURK HOLDING,2024-12-01,2026-10-01,participation_changes_20241127,participation_changes_20260929
+GUBRF,GUBRE FABRIK.,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+GUNDG,GUNDOGDU GIDA,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+GWIND,GALATA WIND ENERJI,2022-05-01,2023-10-01,participation_changes_20220425,participation_changes_20230927
+GWIND,GALATA WIND ENERJI,2024-12-01,2025-10-01,participation_changes_20241127,participation_changes_20250926
+HATSN,HATSAN GEMI,2024-07-01,2026-05-01,participation_changes_20240626,participation_changes_20260427
+HATSN,HATSAN GEMI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+HLGYO,HALK GMYO,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+HRKET,HAREKET PROJE TASIMACILIGI,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+HTTBT,HITIT BILGISAYAR,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+HUNER,HUN YENILENEBILIR ENERJI,2022-05-01,2024-07-01,participation_changes_20220425,participation_changes_20240626
+HUNER,HUN YENILENEBILIR ENERJI,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+ICUGS,ICU GIRISIM,2025-05-01,2025-10-01,participation_changes_20250425,participation_changes_20250926
+IEYHO,ISIKLAR ENERJI YAPI HOL.,2023-10-01,2024-12-01,participation_changes_20230927,participation_changes_20241127
+IHLAS,IHLAS HOLDING,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+IHLGM,IHLAS GAYRIMENKUL,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+IHLGM,IHLAS GAYRIMENKUL,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+IMASM,IMAS MAKINA,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+INVES,INVESTCO HOLDING,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+ISDMR,ISKENDERUN DEMIR CELIK,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+ISKPL,ISIK PLASTIK,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+ISSEN,ISBIR SENTETIK DOKUMA,2022-10-01,2023-10-01,participation_changes_20220927,participation_changes_20230927
+ITTFH,ITTIFAK HOLDING,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+IZFAS,IZMIR FIRCA,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+JANTS,JANTSA JANT SANAYI,2021-11-12,2026-10-01,reconstructed_opening,participation_changes_20260929
+KAREL,KAREL ELEKTRONIK,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+KARSN,KARSAN OTOMOTIV,2023-05-01,2024-12-01,participation_changes_20230426,participation_changes_20241127
+KARSN,KARSAN OTOMOTIV,2025-05-01,,participation_changes_20250425,still member on 2026-11-30
+KATMR,KATMERCILER EKIPMAN,2023-05-01,,participation_changes_20230426,still member on 2026-11-30
+KAYSE,KAYSERI SEKER FABRIKASI,2023-10-01,2025-05-01,participation_changes_20230927,participation_changes_20250425
+KBORU,KUZEY BORU,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+KBORU,KUZEY BORU,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+KCAER,KOCAER CELIK,2022-10-01,,participation_changes_20220927,still member on 2026-11-30
+KERVT,KEREVITAS GIDA,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+KERVT,KEREVITAS GIDA,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+KFEIN,KAFEIN YAZILIM,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+KFEIN,KAFEIN YAZILIM,2022-10-21,2023-05-01,replacement: BIST duyuru 14451 (20.10.2022) — https://www.borsaistanbul.com/files/duyuru-kafein-yazilim-TR.pdf,participation_changes_20230426
+KGYO,KORAY GMYO,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+KLKIM,KALEKIM KIMYEVI MADDELER,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+KLSER,KALESERAMIK,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+KMPUR,KIMTEKS POLIURETAN,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+KOCMT,KOC METALURJI,2025-05-01,2026-05-01,participation_changes_20250425,participation_changes_20260427
+KOCMT,KOC METALURJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+KONKA,KONYA KAGIT,2022-10-01,2024-07-01,participation_changes_20220927,participation_changes_20240626
+KONTR,KONTROLMATIK TEKNOLOJI,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+KONTR,KONTROLMATIK TEKNOLOJI,2025-05-01,2026-05-01,participation_changes_20250425,participation_changes_20260427
+KONYA,KONYA CIMENTO,2021-11-12,2026-05-01,reconstructed_opening,participation_changes_20260427
+KOPOL,KOZA POLYESTER,2023-10-01,2026-10-01,participation_changes_20230927,participation_changes_20260929
+KORDS,KORDSA TEKNIK TEKSTIL,2022-05-01,2023-10-01,participation_changes_20220425,participation_changes_20230927
+KOTON,KOTON MAGAZACILIK,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+KRDMD,KARDEMIR (D),2021-11-12,,reconstructed_opening,still member on 2026-11-30
+KRONT,TELEKOMUNIKAS,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+KRSTL,KRISTAL KOLA,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+KRVGD,KERVAN GIDA,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+KTLEV,KATILIMEVIM TAS. FIN.,2023-10-01,2026-10-01,participation_changes_20230927,participation_changes_20260929
+KUTPO,KUTAHYA PORSELEN,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+KUYAS,KUYAS YATIRIM,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+KUYAS,KUYAS YATIRIM,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+KUYAS,KUYAS YATIRIM,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+KZBGY,KIZILBUK GYO,2022-05-01,,participation_changes_20220425,still member on 2026-11-30
+LILAK,LILA KAGIT,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+LINK,LINK BILGISAYAR,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+LINK,LINK BILGISAYAR,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+LKMNH,LOKMAN HEKIM SAGLIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+LMKDC,LIMAK DOGU ANADOLU,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+LOGO,LOGO YAZILIM,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+LOGO,LOGO YAZILIM,2023-10-01,,participation_changes_20230927,still member on 2026-11-30
+LRSHO,LORAS HOLDING,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+LXGYO,LUXERA GMYO,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+LYDHO,LYDIA HOLDING,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+MAGEN,MARGUN ENERJI,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+MAGEN,MARGUN ENERJI,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+MAGEN,MARGUN ENERJI,2025-10-01,2026-10-01,participation_changes_20250926,participation_changes_20260929
+MAKTK,MAKINA TAKIM,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+MAVI,MAVI GIYIM,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+MCARD,METROPAL KURUMSAL HIZMETLER,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+MEDTR,MEDITERA TIBBI MALZEME,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+MEGAP,MEGA POLIETILEN,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+MEGMT,MEGA METAL,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+MEGMT,MEGA METAL,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+MERCN,MERCAN KIMYA,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+MEYSU,MEYSU GIDA,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+MIATK,MIA TEKNOLOJI,2022-05-01,2025-05-01,participation_changes_20220425,participation_changes_20250425
+MNDRS,MENDERES TEKSTIL,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+MNDTR,MONDI TURKEY,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+MOBTL,MOBILTEL ILETISIM,2022-05-01,2023-05-01,participation_changes_20220425,participation_changes_20230426
+MOGAN,MOGAN ENERJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+MOPAS,MOPAS MARKETCILIK,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+MPARK,MLP SAGLIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+MPARK,MLP SAGLIK,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+MPARK,MLP SAGLIK,2023-10-01,,participation_changes_20230927,still member on 2026-11-30
+MTRKS,MATRIKS FINANSAL TEKNOLOJILER,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+NATEN,NATUREL ENERJI,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+NATEN,NATUREL ENERJI,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+NATEN,NATUREL ENERJI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+NETAS,NETAS TELEKOM.,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+NETAS,NETAS TELEKOM.,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+NETCD,NETCAD YAZILIM,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+NIBAS,NIGBAS NIGDE BETON,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+NTGAZ,NATURELGAZ,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+NTGAZ,NATURELGAZ,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+NTGAZ,NATURELGAZ,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+NUGYO,NUROL GMYO,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+NUHCM,NUH CIMENTO,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+NUHCM,NUH CIMENTO,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+OBAMS,OBA MAKARNACILIK,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+ODAS,ODAS ELEKTRIK,2022-10-01,2024-12-01,participation_changes_20220927,participation_changes_20241127
+ONCSM,ONCOSEM ONKOLOJIK SISTEMLER,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ORGE,ORGE ENERJI ELEKTRIK,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+OTKAR,OTOKAR,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+OTKAR,OTOKAR,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+OYAKC,OYAK CIMENTO,2021-11-12,2025-05-01,reconstructed_opening,participation_changes_20250425
+OZATD,OZATA DENIZCILIK,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+OZBAL,OZBAL CELIK BORU,2021-11-12,2022-01-13,reconstructed_opening,replacement: BIST duyuru 12914 (12.01.2022) — https://www.borsaistanbul.com/files/DuyuruMetni12012022-TR.pdf
+OZGYO,OZDERICI GMYO,2022-01-13,2022-05-01,replacement: BIST duyuru 12914 (12.01.2022) — https://www.borsaistanbul.com/files/DuyuruMetni12012022-TR.pdf,participation_changes_20220425
+OZKGY,OZAK GMYO,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+PARSN,PARSAN,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+PARSN,PARSAN,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+PASEU,PASIFIK EURASIA LOJISTIK,2023-10-01,2026-10-01,participation_changes_20230927,participation_changes_20260929
+PATEK,PASIFIK TEKNOLOJI,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+PEHOL,PERA YATIRIM HOLDING,2024-12-01,2025-08-01,participation_changes_20241127,ticker_change: Ticker change PEHOL→TEHOL effective 01.08.2025 (secondary: yatirimx.com.tr)
+PEKGY,PEKER GMYO,2021-11-12,2025-05-01,reconstructed_opening,participation_changes_20250425
+PENGD,PENGUEN GIDA,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+PENTA,PENTA TEKNOLOJI URUNLERI DAGITIM,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+PETKM,PETKIM,2024-07-01,,participation_changes_20240626,still member on 2026-11-30
+PETUN,PINAR ET VE UN,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+PGSUS,PEGASUS,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+PNLSN,PANELSAN CATI CEPHE,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+PNSUT,PINAR SUT,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+POLHO,POLISAN HOLDING,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+POLHO,POLISAN HOLDING,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+PRKAB,TURK PRYSMIAN KABLO,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+PSGYO,PASIFIK GMYO,2022-05-01,2024-07-01,participation_changes_20220425,participation_changes_20240626
+QUAGR,QUA GRANITE HAYAL YAPI,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+QUAGR,QUA GRANITE HAYAL YAPI,2024-07-01,2026-10-01,participation_changes_20240626,participation_changes_20260929
+RALYH,RAL YATIRIM HOLDING,2023-10-01,2024-07-01,participation_changes_20230927,participation_changes_20240626
+RALYH,RAL YATIRIM HOLDING,2024-12-01,2025-10-01,participation_changes_20241127,participation_changes_20250926
+RALYH,RAL YATIRIM HOLDING,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+RGYAS,RONESANS GAYRIMENKUL YAT.,2025-10-01,2026-10-01,participation_changes_20250926,participation_changes_20260929
+RTALB,LABORATUVARL,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+RUBNS,RUBENIS TEKSTIL,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+SAFKR,SAFKAR EGE SOGUTMACILIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+SAFKR,SAFKAR EGE SOGUTMACILIK,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+SARKY,SARKUYSAN,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
+SASA,SASA POLYESTER,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+SAYAS,SAY YENILENEBILIR ENERJI,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+SAYAS,SAY YENILENEBILIR ENERJI,2024-12-01,2026-10-01,participation_changes_20241127,participation_changes_20260929
+SDTTR,SDT UZAY VE SAVUNMA,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+SELEC,SELCUK ECZA DEPOSU,2021-11-12,,reconstructed_opening,still member on 2026-11-30
+SMRTG,SMART GUNES ENERJISI TEK.,2022-10-01,2026-05-01,participation_changes_20220927,participation_changes_20260427
+SMRTG,SMART GUNES ENERJISI TEK.,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+SNGYO,SINPAS GMYO,2022-05-01,,participation_changes_20220425,still member on 2026-11-30
+SNICA,SANICA ISI SANAYI,2023-05-01,2023-10-01,participation_changes_20230426,participation_changes_20230927
+SNICA,SANICA ISI SANAYI,2024-12-01,2026-05-01,participation_changes_20241127,participation_changes_20260427
+SOKE,SOKE DEGIRMENCILIK,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+SRVGY,SERVET GMYO,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+SRVGY,SERVET GMYO,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+SSAAT,SAAT VE SAAT SANAYI,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+SUNTK,SUN TEKSTIL,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+SUNTK,SUN TEKSTIL,2025-05-01,2026-10-01,participation_changes_20250425,participation_changes_20260929
+SURGY,SUR TATIL EVLERI GMYO,2024-07-01,2025-05-01,participation_changes_20240626,participation_changes_20250425
+SURGY,SUR TATIL EVLERI GMYO,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+SUWEN,SUWEN TEKSTIL,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+TABGD,TAB GIDA,2024-07-01,2024-12-01,participation_changes_20240626,participation_changes_20241127
+TARKM,TARKIM BITKI KORUMA,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+TCKRC,KIRAC GALVANIZ,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+TEHOL,TERA YATIRIM TEK. HOL.,2025-08-01,2025-10-01,ticker_change: Ticker change PEHOL→TEHOL effective 01.08.2025 (secondary: yatirimx.com.tr),participation_changes_20250926
+TEZOL,EUROPAP TEZOL KAGIT,2022-05-01,2024-12-01,participation_changes_20220425,participation_changes_20241127
+TEZOL,EUROPAP TEZOL KAGIT,2025-05-01,2026-10-01,participation_changes_20250425,participation_changes_20260929
+THYAO,TURK HAVA YOLLARI,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+TIRE,MONDI TIRE KUTSAN,2021-11-12,2022-10-21,reconstructed_opening,replacement: BIST duyuru 14451 (20.10.2022) — https://www.borsaistanbul.com/files/duyuru-kafein-yazilim-TR.pdf
+TKFEN,TEKFEN HOLDING,2021-11-12,2022-10-01,reconstructed_opening,participation_changes_20220927
+TKFEN,TEKFEN HOLDING,2023-05-01,2025-10-01,participation_changes_20230426,participation_changes_20250926
+TKFEN,TEKFEN HOLDING,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+TKNSA,TEKNOSA IC VE DIS TICARET,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+TKNSA,TEKNOSA IC VE DIS TICARET,2025-10-01,,participation_changes_20250926,still member on 2026-11-30
+TMPOL,TEMAPOL POLIMER PLASTIK,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+TMSN,MOTOR VE,2021-11-12,2024-12-01,reconstructed_opening,participation_changes_20241127
+TMSN,MOTOR VE,2025-05-01,2026-05-01,participation_changes_20250425,participation_changes_20260427
+TRCAS,TURCAS PETROL,2022-10-01,2023-10-01,participation_changes_20220927,participation_changes_20230927
+TRGYO,TORUNLAR GMYO,2022-05-01,2022-10-01,participation_changes_20220425,participation_changes_20220927
+TRILC,TURK ILAC SERUM,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+TTRAK,TURK TRAKTOR,2021-11-12,2023-10-01,reconstructed_opening,participation_changes_20230927
+TUKAS,TUKAS,2021-11-12,2026-10-01,reconstructed_opening,participation_changes_20260929
+TUPRS,TUPRAS,2022-10-01,,participation_changes_20220927,still member on 2026-11-30
+TUREX,TUREKS TURIZM TASIMACILIK,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+TUREX,TUREKS TURIZM TASIMACILIK,2024-12-01,,participation_changes_20241127,still member on 2026-11-30
+UCAYM,UCAY MUHENDISLIK,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+ULUUN,ULUSOY UN SANAYI,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+USAK,USAK SERAMIK,2021-11-12,2023-05-01,reconstructed_opening,participation_changes_20230426
+USAK,USAK SERAMIK,2024-12-01,2026-10-01,participation_changes_20241127,participation_changes_20260929
+VAKKO,VAKKO TEKSTIL,2021-11-12,2022-05-01,reconstructed_opening,participation_changes_20220425
+VAKKO,VAKKO TEKSTIL,2023-05-01,2024-07-01,participation_changes_20230426,participation_changes_20240626
+VAKKO,VAKKO TEKSTIL,2025-05-01,2025-10-01,participation_changes_20250425,participation_changes_20250926
+VAKKO,VAKKO TEKSTIL,2026-10-01,,participation_changes_20260929,still member on 2026-11-30
+VBTYZ,VBT YAZILIM,2024-12-01,2025-05-01,participation_changes_20241127,participation_changes_20250425
+VERTU,VERUSATURK GIRISIM,2022-05-01,2023-05-01,participation_changes_20220425,participation_changes_20230426
+VERUS,VERUSA HOLDING,2022-05-01,2023-05-01,participation_changes_20220425,participation_changes_20230426
+VESBE,VESTEL BEYAZ ESYA,2021-11-12,2026-05-01,reconstructed_opening,participation_changes_20260427
+VESTL,VESTEL,2023-10-01,2025-10-01,participation_changes_20230927,participation_changes_20250926
+VRGYO,VERA KONSEPT GMYO,2025-10-01,2026-05-01,participation_changes_20250926,participation_changes_20260427
+VSNMD,VISNE MADENCILIK,2025-05-01,2025-10-01,participation_changes_20250425,participation_changes_20250926
+YATAS,YATAS,2021-11-12,2024-07-01,reconstructed_opening,participation_changes_20240626
+YEOTK,YEO TEKNOLOJI ENERJI,2022-05-01,,participation_changes_20220425,still member on 2026-11-30
+YIGIT,YIGIT AKU,2026-05-01,,participation_changes_20260427,still member on 2026-11-30
+YUNSA,YUNSA,2022-10-01,2023-05-01,participation_changes_20220927,participation_changes_20230426
+YUNSA,YUNSA,2023-10-01,2025-05-01,participation_changes_20230927,participation_changes_20250425
+YYLGD,YAYLA GIDA,2022-10-01,2024-07-01,participation_changes_20220927,participation_changes_20240626
+ZERGY,ZERAY GMYO,2026-05-01,2026-10-01,participation_changes_20260427,participation_changes_20260929
