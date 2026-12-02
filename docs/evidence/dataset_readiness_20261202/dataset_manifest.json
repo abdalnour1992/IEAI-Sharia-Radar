@@ -1,0 +1,117 @@
+{
+ "dataset_id": "IEAI-BIST-XK100-XU100-20261202",
+ "dataset_kind": "real",
+ "audit_status": "unreviewed",
+ "currency": "TRY",
+ "universe": "Historical point-in-time members of XK100 and XU100, 01.10.2021-30.11.2026 (342 securities)",
+ "price_convention": "Official BIST closes; total return with cash dividends net of withholding tax; corporate actions from İş Yatırım ratios checked against official flags; suspension days explicit (is_tradable=false, last official close)",
+ "sources": [
+  {
+   "file": "prices.csv",
+   "provider": "Borsa Istanbul daily bulletins (official closes) + İş Yatırım adjustment ratios; explicit suspension rows",
+   "url": "https://www.borsaistanbul.com/tr/sayfa/2493/gunluk-bultenler",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "eligibility.csv",
+   "provider": "TKBB official screening outcome: XK100 membership + BIST Katılım Tüm bulletin flag",
+   "url": "https://github.com/abdalnour1992/IEAI-Sharia-Radar/tree/main/docs/evidence/tkbb_eligibility_20261201",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "shares.csv",
+   "provider": "İş Yatırım company capital history",
+   "url": "https://www.isyatirim.com.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "delistings.csv",
+   "provider": "Borsa Istanbul announcements",
+   "url": "https://www.borsaistanbul.com",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "free_float.csv",
+   "provider": "İş Yatırım free-float (HAO) history",
+   "url": "https://www.isyatirim.com.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "market_measures.csv",
+   "provider": "Borsa Istanbul daily bulletins (settlement, method, market flags)",
+   "url": "https://www.borsaistanbul.com/tr/sayfa/2493/gunluk-bultenler",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "disclosures.csv",
+   "provider": "KAP public financial-report disclosures",
+   "url": "https://www.kap.org.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "sectors.csv",
+   "provider": "KAP sector list",
+   "url": "https://www.kap.org.tr/tr/api/company/sectors/excel",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "kafif.csv",
+   "provider": "KAP KAFİF forms",
+   "url": "https://www.kap.org.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "statements_q.csv",
+   "provider": "İş Yatırım quarterly statements",
+   "url": "https://www.isyatirim.com.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "debt_events.csv",
+   "provider": "KAP debt-issuance disclosures",
+   "url": "https://www.kap.org.tr",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "memberships.csv",
+   "provider": "Reconstructed XK100/XU100 constituents from Borsa Istanbul announcements",
+   "url": "https://github.com/abdalnour1992/IEAI-Sharia-Radar/tree/main/docs/evidence/study_universe_20261201",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "benchmarks.csv",
+   "provider": "Borsa Istanbul official TR index series (XU100_CFNNTLTL, XK100_CFCNTLTL); 24.04.2023 patched from replication",
+   "url": "https://www.borsaistanbul.com/graphic.php",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "market_factors.csv",
+   "provider": "XU100 TR and BISTTLREF (cash-rate proxy)",
+   "url": "https://www.borsaistanbul.com/graphic.php",
+   "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "cpi.csv",
+   "provider": "TCMB consumer prices (TÜİK CPI monthly % changes) chained to 30.09.2021=100; dated at period end; ex-post real-return evaluation only",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari",
+   "retrieved_at": "2026-12-02"
+  }
+ ],
+ "sha256": {
+  "prices.csv": "577d977d234ca5c4d44ab47be0779780881f83014b411c3ee5d2cab03f27e8a0",
+  "eligibility.csv": "d8465185c23a111846cf8c037e571f8398e367daf5d8ba16d5066b9916195a04",
+  "shares.csv": "729602ad3652fefdef50dc7bee08029e1ecc4f8a5a4bdcf8ec5c467bb9fb749b",
+  "delistings.csv": "3f8cd4c8f8cb7e452e3101915d266cadfa6a22e458ec83c565585935b2c3fb5e",
+  "free_float.csv": "8fcd6a11b5d168918492f6bac2dc994938ca03adbb86e17943587cc9c385630d",
+  "market_measures.csv": "b4086166ec8de399fd2d497bfeb849ea65c2f3f4ca12f788f201e733cc4bdf4e",
+  "disclosures.csv": "e2fda6f76cf1410801bb8f5f67696d640a1c40ddc5f45f758cad8737a79e49cd",
+  "sectors.csv": "0c5debc64d1eac5b66a446a3bb5a48b1e4e01a85e21648eecbd55ea25a17228b",
+  "kafif.csv": "ef6f17979a7382a8c82c05a7f1c0b8eb5e0b9fab90b6b552f094e06650764f85",
+  "statements_q.csv": "2a3a95dec4bced60f83120d7508877a0baf8344cc15c923cfea00ba2adf87272",
+  "debt_events.csv": "2369e69336bfa88dce2369efeda8b28b02595966d089ede000662a524b31dea9",
+  "memberships.csv": "f5ac5fc4e95e315c30da71120d132f4ef91b6039ec0364df0d3f56e091b4a598",
+  "benchmarks.csv": "217527319a463fb1b02023612c33bc11b7deb035e8e2454fff43c551a4891822",
+  "market_factors.csv": "538e2f79ad1864fe32bce1183a3f3d7fa72147ebca704017532cb7eb60fa6b34",
+  "cpi.csv": "75682986332abe60b621eefcbc0fee26176d0d17c43eecaba6c841b2fe4aa8aa"
+ }
+}

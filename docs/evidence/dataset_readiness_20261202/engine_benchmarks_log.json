@@ -1,0 +1,36 @@
+{
+ "dropped_non_sessions": {
+  "BIST_100": [
+   "2023-02-08"
+  ],
+  "BIST_PARTICIPATION_100": [
+   "2023-02-08"
+  ]
+ },
+ "patched_sessions": [
+  {
+   "benchmark": "BIST_100",
+   "date": "2023-04-24",
+   "variant": "rep_uncapped",
+   "replicated_return": 0.002402
+  },
+  {
+   "benchmark": "BIST_PARTICIPATION_100",
+   "date": "2023-04-24",
+   "variant": "rep_capped10_drift",
+   "replicated_return": 0.001087
+  }
+ ],
+ "tlref_interpolated": [
+  {
+   "date": "2023-04-24",
+   "between": [
+    "2023-04-20",
+    "2023-04-25"
+   ]
+  }
+ ],
+ "sessions": 1294,
+ "benchmark_rows": 2588,
+ "market_factor_rows": 1294
+}
