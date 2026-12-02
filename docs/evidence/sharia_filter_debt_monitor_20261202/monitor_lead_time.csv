@@ -1,127 +1,127 @@
-symbol,removed,warned_within_6m,lead_days,reason_at_removal_eve
-ADESE,2023-10-02,True,182.0,income 17.9% > 5.5%
-ADESE,2025-10-01,True,42.0,income 8.2% > 5.5%
-AFYON,2024-12-02,True,101.0,income 7.3% > 5.5%
-AHGAZ,2023-10-02,True,42.0,income 6.0% > 5.5%
-AKCNS,2025-10-01,True,182.0,income 5.9% > 5.5%
-AKFYE,2024-12-02,True,77.0,income 13.5% > 5.5%
-AKSA,2026-05-04,False,,
-AKSEN,2025-10-01,True,163.0,debt 38.7% > 36.3%
-ALFAS,2023-10-02,True,61.0,income 10.4% > 5.5%
-ALFAS,2026-10-01,True,41.0,income 8.4% > 5.5%
-ALKLC,2026-10-01,False,,
-ALVES,2026-09-10,False,,
-ARENA,2025-10-01,False,,
-ASGYO,2024-12-02,True,69.0,income 93.5% > 5.5%
-ASTOR,2023-10-02,True,47.0,income 10.8% > 5.5%
-ATATP,2025-05-02,True,57.0,income 5.5% > 5.5%
-BANVT,2026-05-04,False,,
-BAYRK,2025-05-02,False,,
-BEGYO,2024-12-02,False,,
-BERA,2023-10-02,False,,
-BIENY,2023-10-02,True,41.0,income 8.1% > 5.5%
-BIOEN,2024-12-02,True,66.0,debt 45.4% > 36.3%
-BOBET,2024-12-02,True,103.0,income 6.3% > 5.5%
-BORLS,2025-10-01,True,41.0,
-BSOKE,2026-10-01,False,,
-BUCIM,2025-10-01,True,42.0,income 6.3% > 5.5%
-CANTE,2023-10-02,True,59.0,income 8.4% > 5.5%
-CANTE,2026-10-01,True,41.0,income 10.5% > 5.5%
-CATES,2024-12-02,True,97.0,income 8.4% > 5.5%
-CCOLA,2024-12-02,False,,
-CEMAS,2025-05-02,True,51.0,income 5.5% > 5.5%
-CEMZY,2026-10-01,True,50.0,income 13.7% > 5.5%
-CIMSA,2023-10-02,True,55.0,income 6.1% > 5.5%
-CIMSA,2024-12-02,False,,
-CLEBI,2024-12-02,False,,
-CONSE,2023-10-02,True,153.0,
-DAPGM,2024-12-02,True,95.0,income 11.0% > 5.5%
-DOAS,2025-05-02,False,,
-DYOBY,2023-10-02,True,48.0,debt 39.0% > 36.3%
-EFORC,2024-12-02,False,,
-EGEEN,2023-10-02,False,,
-EKOS,2024-12-02,True,61.0,income 23.7% > 5.5%
-ENERY,2025-10-01,True,43.0,income 7.3% > 5.5%
-ERCB,2025-05-02,False,,
-ESEN,2025-05-02,True,50.0,income 7.1% > 5.5%
-EUPWR,2023-10-02,True,42.0,income 19.7% > 5.5%
-GENIL,2023-10-02,True,46.0,income 10.8% > 5.5%
-GENTS,2026-10-01,True,48.0,income 16.3% > 5.5%
-GESAN,2024-12-02,True,75.0,income 8.6% > 5.5%
-GMTAS,2024-12-02,False,,
-GOODY,2024-07-01,True,91.0,
-GRTHO,2026-10-01,True,44.0,income 9.8% > 5.5%
-GUNDG,2026-10-01,True,50.0,income 18.9% > 5.5%
-GWIND,2023-10-02,True,151.0,income 15.3% > 5.5%
-GWIND,2025-10-01,True,51.0,income 13.3% > 5.5%
-HLGYO,2023-10-02,True,182.0,
-HUNER,2025-05-02,True,51.0,income 42.6% > 5.5%
-ICUGS,2024-12-02,False,,
-ICUGS,2025-10-01,True,50.0,income 7.0% > 5.5%
-IEYHO,2024-12-02,False,,
-IHLGM,2024-07-01,True,40.0,income 7.2% > 5.5%
-IHLGM,2025-05-02,True,51.0,income 5.9% > 5.5%
-IMASM,2023-10-02,True,182.0,income 5.9% > 5.5%
-INVES,2024-07-01,True,53.0,income 64.6% > 5.5%
-ISSEN,2023-10-02,True,47.0,income 12.4% > 5.5%
-KARSN,2024-12-02,True,60.0,debt 44.9% > 36.3%
-KAYSE,2025-05-02,False,,
-KBORU,2024-12-02,True,81.0,income 5.8% > 5.5%
-KERVT,2023-10-02,True,182.0,
-KLSER,2024-07-01,True,55.0,income 10.6% > 5.5%
-KMPUR,2023-10-02,True,55.0,income 6.5% > 5.5%
-KOCMT,2024-12-02,True,73.0,income 9.5% > 5.5%
-KONTR,2024-12-02,False,,
-KONTR,2026-05-04,True,182.0,debt 36.8% > 36.3%; income 8.4% > 5.5%
-KOPOL,2026-10-01,False,,
-KORDS,2023-10-02,True,55.0,debt 36.3% > 36.3%
-KUYAS,2023-10-02,False,,
-KUYAS,2026-05-04,False,,
-LILAK,2025-05-02,True,77.0,income 7.1% > 5.5%
-LINK,2024-12-02,True,87.0,income 40.8% > 5.5%
-LYDHO,2025-05-02,True,183.0,income 6.4% > 5.5%
-MAGEN,2025-05-02,True,50.0,income 7.1% > 5.5%
-MEGMT,2024-12-02,True,104.0,
-MIATK,2025-05-02,True,59.0,income 36.4% > 5.5%
-NATEN,2025-05-02,False,,
-NUGYO,2023-10-02,True,53.0,income 8.1% > 5.5%
-ODAS,2024-12-02,False,,
-OTKAR,2023-10-02,True,182.0,income 7.3% > 5.5%
-OTKAR,2024-12-02,False,,
-OYAKC,2025-05-02,True,59.0,income 5.6% > 5.5%
-OZATD,2025-05-02,True,16.0,income 12.0% > 5.5%
-OZATD,2026-10-01,True,183.0,income 6.3% > 5.5%
-PATEK,2024-12-02,True,84.0,income 8.2% > 5.5%
-PEHOL,2025-10-01,False,,
-PEKGY,2025-05-02,False,,
-PGSUS,2024-12-02,False,,
-PNLSN,2024-07-01,True,89.0,income 17.1% > 5.5%
-PSGYO,2024-07-01,False,,
-RALYH,2025-10-01,False,,
-RALYH,2026-10-01,True,183.0,income 14.7% > 5.5%
-RGYAS,2026-10-01,False,,
-RYGYO,2024-12-02,True,68.0,income 14.3% > 5.5%
-SASA,2024-12-02,False,,
-SAYAS,2023-10-02,False,,
-SMRTG,2026-05-04,True,55.0,income 5.7% > 5.5%
-SNICA,2023-10-02,True,42.0,income 6.2% > 5.5%
-SUNTK,2026-10-01,True,44.0,income 6.5% > 5.5%
-SURGY,2025-05-02,False,,
-TABGD,2024-12-02,False,,
-THYAO,2024-12-02,False,,
-TKFEN,2025-10-01,False,,
-TKNSA,2023-10-02,False,,
-TMSN,2024-12-02,True,70.0,income 9.1% > 5.5%
-TMSN,2026-05-04,True,52.0,income 8.8% > 5.5%
-TRCAS,2023-10-02,True,52.0,income 10.5% > 5.5%
-TTRAK,2023-10-02,False,,
-TUKAS,2026-10-01,True,140.0,income 6.8% > 5.5%
-ULUUN,2024-07-01,False,,
-USAK,2026-10-01,False,,
-VBTYZ,2025-05-02,True,44.0,debt 42.3% > 36.3%
-VESBE,2026-05-04,True,63.0,income 6.4% > 5.5%
-VESTL,2025-10-01,True,42.0,income 6.5% > 5.5%
-VRGYO,2026-05-04,True,80.0,income 11.6% > 5.5%
-VSNMD,2025-10-01,True,49.0,income 12.3% > 5.5%
-YYLGD,2024-07-01,True,181.0,income 8.2% > 5.5%
-ZERGY,2026-10-01,True,50.0,income 35.4% > 5.5%
+symbol,removal_date,warned,first_warning,lead_days,reason_at_first_warning
+ADESE,2023-10-02,True,2023-04-03,182.0,income 95.4% > 5.5%
+ADESE,2025-10-01,True,2025-08-20,42.0,income 8.2% > 5.5%
+AFYON,2024-12-02,True,2024-08-23,101.0,income 7.3% > 5.5%
+AHGAZ,2023-10-02,True,2023-08-21,42.0,income 6.0% > 5.5%
+AKCNS,2025-10-01,True,2025-04-02,182.0,income 6.4% > 5.5%
+AKFYE,2024-12-02,True,2024-09-16,77.0,income 13.5% > 5.5%
+AKSA,2026-05-04,True,2025-11-06,179.0,debt 38.1% > 36.3%
+AKSEN,2025-10-01,True,2025-04-21,163.0,debt 34.3% in tolerance band + conventional bond issued
+ALFAS,2023-10-02,True,2023-08-02,61.0,income 10.4% > 5.5%
+ALFAS,2026-10-01,True,2026-08-21,41.0,income 8.4% > 5.5%
+ALKLC,2026-10-01,False,,,
+ALVES,2026-09-10,False,,,
+ARENA,2025-10-01,False,,,
+ASGYO,2024-12-02,True,2024-09-24,69.0,income 93.5% > 5.5%
+ASTOR,2023-10-02,True,2023-08-16,47.0,income 10.8% > 5.5%
+ATATP,2025-05-02,True,2025-03-06,57.0,income 5.5% > 5.5%
+BANVT,2026-05-04,False,,,
+BAYRK,2025-05-02,False,,,
+BEGYO,2024-12-02,False,,,
+BERA,2023-10-02,False,,,
+BIENY,2023-10-02,True,2023-08-22,41.0,income 8.1% > 5.5%
+BIOEN,2024-12-02,True,2024-09-27,66.0,debt 46.3% > 36.3%
+BOBET,2024-12-02,True,2024-08-21,103.0,income 6.3% > 5.5%
+BORLS,2025-10-01,True,2025-08-21,41.0,debt 37.8% > 36.3%
+BSOKE,2026-10-01,False,,,
+BUCIM,2025-10-01,True,2025-08-20,42.0,income 6.3% > 5.5%
+CANTE,2023-10-02,True,2023-08-04,59.0,income 8.4% > 5.5%
+CANTE,2026-10-01,True,2026-08-21,41.0,income 10.5% > 5.5%
+CATES,2024-12-02,True,2024-08-27,97.0,income 8.4% > 5.5%
+CCOLA,2024-12-02,False,,,
+CEMAS,2025-05-02,True,2025-03-12,51.0,income 5.5% > 5.5%
+CEMZY,2026-10-01,True,2026-08-12,50.0,income 13.7% > 5.5%
+CIMSA,2023-10-02,True,2023-08-08,55.0,income 6.1% > 5.5%
+CIMSA,2024-12-02,False,,,
+CLEBI,2024-12-02,False,,,
+CONSE,2023-10-02,True,2023-05-02,153.0,debt 33.9% in tolerance band + conventional bond issued
+DAPGM,2024-12-02,True,2024-08-29,95.0,income 11.0% > 5.5%
+DOAS,2025-05-02,False,,,
+DYOBY,2023-10-02,True,2023-08-15,48.0,debt 39.0% > 36.3%
+EFORC,2024-12-02,False,,,
+EGEEN,2023-10-02,False,,,
+EKOS,2024-12-02,True,2024-10-02,61.0,income 23.7% > 5.5%
+ENERY,2025-10-01,True,2025-08-19,43.0,income 7.3% > 5.5%
+ERCB,2025-05-02,False,,,
+ESEN,2025-05-02,True,2025-03-13,50.0,income 7.1% > 5.5%
+EUPWR,2023-10-02,True,2023-08-21,42.0,income 19.7% > 5.5%
+GENIL,2023-10-02,True,2023-08-17,46.0,income 10.8% > 5.5%
+GENTS,2026-10-01,True,2026-08-14,48.0,income 16.3% > 5.5%
+GESAN,2024-12-02,True,2024-09-18,75.0,income 8.6% > 5.5%
+GMTAS,2024-12-02,False,,,
+GOODY,2024-07-01,True,2024-04-01,91.0,debt 38.8% > 36.3%
+GRTHO,2026-10-01,True,2026-08-18,44.0,income 9.8% > 5.5%
+GUNDG,2026-10-01,True,2026-08-12,50.0,income 18.9% > 5.5%
+GWIND,2023-10-02,True,2023-05-04,151.0,income 8.1% > 5.5%
+GWIND,2025-10-01,True,2025-08-11,51.0,income 13.3% > 5.5%
+HLGYO,2023-10-02,True,2023-04-03,182.0,income 97.8% > 5.5%
+HUNER,2025-05-02,True,2025-03-12,51.0,income 42.6% > 5.5%
+ICUGS,2024-12-02,False,,,
+ICUGS,2025-10-01,True,2025-08-12,50.0,income 7.0% > 5.5%
+IEYHO,2024-12-02,False,,,
+IHLGM,2024-07-01,True,2024-05-22,40.0,income 7.2% > 5.5%
+IHLGM,2025-05-02,True,2025-03-12,51.0,income 5.9% > 5.5%
+IMASM,2023-10-02,True,2023-04-03,182.0,income 19.8% > 5.5%
+INVES,2024-07-01,True,2024-05-09,53.0,income 64.6% > 5.5%
+ISSEN,2023-10-02,True,2023-08-16,47.0,income 12.4% > 5.5%
+KARSN,2024-12-02,True,2024-10-03,60.0,debt 40.0% > 36.3%
+KAYSE,2025-05-02,False,,,
+KBORU,2024-12-02,True,2024-09-12,81.0,income 5.8% > 5.5%
+KERVT,2023-10-02,True,2023-04-03,182.0,income 6.5% > 5.5%
+KLSER,2024-07-01,True,2024-05-07,55.0,income 10.6% > 5.5%
+KMPUR,2023-10-02,True,2023-08-08,55.0,income 6.5% > 5.5%
+KOCMT,2024-12-02,True,2024-09-20,73.0,income 9.5% > 5.5%
+KONTR,2024-12-02,False,,,
+KONTR,2026-05-04,True,2025-11-04,181.0,debt 35.0% in tolerance band + conventional bond issued; income 5.3% in tolerance band + conventional bond issued
+KOPOL,2026-10-01,False,,,
+KORDS,2023-10-02,True,2023-08-08,55.0,debt 36.3% > 36.3%
+KUYAS,2023-10-02,False,,,
+KUYAS,2026-05-04,False,,,
+LILAK,2025-05-02,True,2025-02-14,77.0,income 7.1% > 5.5%
+LINK,2024-12-02,True,2024-09-06,87.0,income 40.8% > 5.5%
+LYDHO,2025-05-02,True,2024-11-04,179.0,income 19.7% > 5.5%
+MAGEN,2025-05-02,True,2025-03-13,50.0,income 7.1% > 5.5%
+MEGMT,2024-12-02,True,2024-08-20,104.0,debt 36.6% > 36.3%
+MIATK,2025-05-02,True,2025-03-04,59.0,income 36.4% > 5.5%
+NATEN,2025-05-02,False,,,
+NUGYO,2023-10-02,True,2023-08-10,53.0,income 8.1% > 5.5%
+ODAS,2024-12-02,False,,,
+OTKAR,2023-10-02,True,2023-04-03,182.0,income 5.4% in tolerance band + conventional bond issued
+OTKAR,2024-12-02,True,2024-09-11,82.0,debt 36.6% > 36.3%
+OYAKC,2025-05-02,True,2025-03-04,59.0,income 5.6% > 5.5%
+OZATD,2025-05-02,True,2025-04-16,16.0,income 12.0% > 5.5%
+OZATD,2026-10-01,True,2026-04-01,183.0,income 10.2% > 5.5%
+PATEK,2024-12-02,True,2024-09-09,84.0,income 8.2% > 5.5%
+PEHOL,2025-10-01,False,,,
+PEKGY,2025-05-02,False,,,
+PGSUS,2024-12-02,False,,,
+PNLSN,2024-07-01,True,2024-04-03,89.0,income 17.1% > 5.5%
+PSGYO,2024-07-01,False,,,
+RALYH,2025-10-01,False,,,
+RALYH,2026-10-01,True,2026-04-01,183.0,income 20.7% > 5.5%
+RGYAS,2026-10-01,False,,,
+RYGYO,2024-12-02,True,2024-09-25,68.0,income 14.3% > 5.5%
+SASA,2024-12-02,True,2024-08-27,97.0,debt 39.9% > 36.3%
+SAYAS,2023-10-02,False,,,
+SMRTG,2026-05-04,True,2026-03-10,55.0,income 5.7% > 5.5%
+SNICA,2023-10-02,True,2023-08-21,42.0,income 6.2% > 5.5%
+SUNTK,2026-10-01,True,2026-08-18,44.0,income 6.5% > 5.5%
+SURGY,2025-05-02,False,,,
+TABGD,2024-12-02,False,,,
+THYAO,2024-12-02,False,,,
+TKFEN,2025-10-01,False,,,
+TKNSA,2023-10-02,False,,,
+TMSN,2024-12-02,True,2024-09-23,70.0,income 9.1% > 5.5%
+TMSN,2026-05-04,True,2026-03-13,52.0,income 8.8% > 5.5%
+TRCAS,2023-10-02,True,2023-08-11,52.0,income 10.5% > 5.5%
+TTRAK,2023-10-02,False,,,
+TUKAS,2026-10-01,True,2026-05-14,140.0,debt 34.2% in tolerance band + conventional bond issued
+ULUUN,2024-07-01,False,,,
+USAK,2026-10-01,False,,,
+VBTYZ,2025-05-02,True,2025-03-19,44.0,debt 38.5% > 36.3%
+VESBE,2026-05-04,True,2026-03-02,63.0,income 6.4% > 5.5%
+VESTL,2025-10-01,True,2025-08-20,42.0,debt 38.7% > 36.3%; income 6.5% > 5.5%
+VRGYO,2026-05-04,True,2026-02-13,80.0,income 11.6% > 5.5%
+VSNMD,2025-10-01,True,2025-08-13,49.0,income 12.3% > 5.5%
+YYLGD,2024-07-01,True,2024-01-02,181.0,debt 59.2% > 36.3%; assets 39.6% > 36.3%; income 7.2% > 5.5%
+ZERGY,2026-10-01,True,2026-08-12,50.0,income 35.4% > 5.5%
