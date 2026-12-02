@@ -41,11 +41,17 @@ k = k.sort_values("available_at").drop_duplicates(["symbol", "period_end"], keep
 for amt, pct in [("noncompliant_debts", "noncompliant_debts_pct_of_ta"), ("noncompliant_assets", "noncompliant_assets_pct_of_ta")]:
     fill = k[amt].isna() & k[pct].notna() & k.total_assets.notna()
     k.loc[fill, amt] = k.loc[fill, pct] / 100 * k.loc[fill, "total_assets"]
+# every form declares its reporting unit ("TL", "1.000 TL", "1.000.000 TL"): amounts are scaled to TL
+UNIT = {"TL": 1.0, "1.000 TL": 1e3, "1.000.000 TL": 1e6}
+k["unit_factor"] = k.currency.map(UNIT).fillna(1.0)
+for c in ["total_assets", "noncompliant_debts", "noncompliant_assets", "gross_borrowings_h_total",
+          "participation_bank_loans", "lease_liabilities", "sukuk_issued"]:
+    k[c] = k[c] * k.unit_factor
 k["form_version"] = k.noncompliant_debts_pct_of_ta.notna().map({True: "2024_ratios", False: "2022_amounts"})
 cols = ["symbol", "available_at", "period_end", "total_assets", "noncompliant_debts", "noncompliant_assets",
         "noncompliant_income_pct", "source_url", "consolidation", "currency", "noncompliant_activity_in_articles",
         "noncompliant_privilege", "gross_borrowings_h_total", "participation_bank_loans", "lease_liabilities",
-        "sukuk_issued", "supports_section_1_5_actions", "direct_noncompliant_activity", "form_version", "disclosure_index"]
+        "sukuk_issued", "supports_section_1_5_actions", "direct_noncompliant_activity", "form_version", "disclosure_index", "unit_factor"]
 k[cols].sort_values(["symbol", "period_end"]).to_csv(OUT, index=False, date_format="%Y-%m-%d")
 print(len(k), "forms for", k.symbol.nunique(), "securities; parse errors", errors)
 print("field coverage:", k[["total_assets", "noncompliant_debts", "noncompliant_assets", "noncompliant_income_pct"]].notna().mean().round(3).to_dict())

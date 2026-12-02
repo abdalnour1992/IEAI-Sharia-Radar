@@ -1,9 +1,9 @@
 {
  "member_days_from_2023_09_25": 129397,
  "kafif_known_share": 0.9178,
- "agreement": 0.8737,
- "recall_of_official_compliant": 0.9061,
- "precision_kafif_compliant": 0.9029,
+ "agreement": 0.8899,
+ "recall_of_official_compliant": 0.9046,
+ "precision_kafif_compliant": 0.9268,
  "official_in_kafif_out_top": {
   "KATMR": 354,
   "YEOTK": 309,
@@ -18,17 +18,17 @@
  },
  "official_out_kafif_in_top": {
   "BRYAT": 720,
-  "BTCIM": 665,
-  "ULKER": 655,
-  "OTKAR": 580,
-  "SASA": 501,
+  "BTCIM": 633,
   "DOAS": 397,
   "BRSAN": 357,
   "IZENR": 333,
   "HEKTS": 324,
-  "BERA": 293
+  "BERA": 293,
+  "OTKAR": 266,
+  "TTRAK": 247,
+  "BALSU": 168
  },
- "monitor_breach_share_on_official_compliant_days": 0.072,
+ "monitor_breach_share_on_official_compliant_days": 0.075,
  "monitor_basis_share_on_official_compliant_days": {
   "kafif": 0.5182,
   "kafif_share_x_latest_quarter": 0.4615,
