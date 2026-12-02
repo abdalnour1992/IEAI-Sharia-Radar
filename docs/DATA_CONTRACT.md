@@ -18,8 +18,11 @@
 | kafif.csv | symbol, available_at, period_end, total_assets, noncompliant_debts, noncompliant_assets, noncompliant_income_pct, source_url؛ نماذج KAFİF من KAP لراصد المديونية |
 | statements_q.csv | symbol, available_at, period_end, total_assets, gross_borrowings, cash_and_investments, source_url؛ قوائم فصلية تحدّث مستوى الدين بين نموذجين |
 | debt_events.csv | symbol, available_at, instrument, source_url؛ instrument من conventional_bond / sukuk / other |
+| memberships.csv | symbol, index, effective_from, effective_to, source_url؛ فترات عضوية XK100 وXU100 (شاملة للطرفين) لاختبار H0 |
 
 ## دلالات مهمة
+
+- يوم إيقاف السهم والسوق مفتوح يُسجَّل صفاً صريحاً: `is_tradable=false`، و`close` و`total_return_close` آخر قيمة رسمية، والحجم والقيمة صفر. ولا صف لأيام إغلاق السوق كله. والسهم الموقوف في المحفظة يبقى دون تغيير حتى يعود تداوله.
 
 - close وأسهم الشركة وحجم التداول يجب أن تكون وحداتها متوافقة بعد التجزئات وزيادات رأس المال. لا يثبت اسم الحقل صحتها.
 - total_return_close سلسلة موجبة للعائد الكلي تراعي التوزيعات والإجراءات الرأسمالية، وليست مجرد سعر اسمّي. يتطلب استخدامها مراجعة المزود.

@@ -41,6 +41,8 @@ SCHEMAS = {
     "statements_q.csv": ["symbol", "available_at", "period_end", "total_assets", "gross_borrowings",
                          "cash_and_investments", "source_url"],
     "debt_events.csv": ["symbol", "available_at", "instrument", "source_url"],
+    # H0 inputs (ieai/h0.py): historical index constituents, effective dates inclusive.
+    "memberships.csv": ["symbol", "index", "effective_from", "effective_to", "source_url"],
 }
 # last_close_to_cash: valued at the last official close and held as cash until the next rebalance
 # (what the index does on removal); zero: written off (bankruptcy, delisting without consideration).
@@ -49,7 +51,7 @@ REQUIRED = {"prices.csv", "eligibility.csv", "shares.csv", "manifest.json"}
 DATE_FIELDS = {"date", "available_at", "effective_from", "effective_to", "period_end", "last_trade_date"}
 BOOL_FIELDS = {"eligible", "is_tradable", "activity_pass", "other_criteria_pass",
                "gross_settlement", "single_price", "watchlist"}
-STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason", "analysis_sector", "instrument"}
+STRING_FIELDS = {"symbol", "rule_set", "source_url", "benchmark", "kind", "currency", "treatment", "reason", "analysis_sector", "instrument", "index"}
 
 
 def _bool(series, field):
@@ -92,6 +94,7 @@ def validate_frame(name, frame):
         "market_measures.csv": ["date", "symbol"], "disclosures.csv": ["symbol", "period_end"], "sectors.csv": ["symbol"],
         "kafif.csv": ["symbol", "period_end", "available_at"], "statements_q.csv": ["symbol", "period_end"],
         "debt_events.csv": ["symbol", "available_at", "instrument", "source_url"],
+        "memberships.csv": ["symbol", "index", "effective_from"],
     }[name]
     if frame.duplicated(keys).any():
         raise DataError(f"{name}: ambiguous duplicate {keys}")
@@ -127,6 +130,15 @@ def validate_frame(name, frame):
         raise DataError("debt_events.csv: instrument must be conventional_bond, sukuk or other")
     if name in {"kafif.csv", "statements_q.csv"} and (frame.available_at < frame.period_end).any():
         raise DataError(f"{name}: a report cannot be available before its period end")
+    if name == "memberships.csv":
+        if not frame["index"].isin(["XK100", "XU100"]).all():
+            raise DataError("memberships.csv: index must be XK100 or XU100")
+        if (frame.effective_to < frame.effective_from).any():
+            raise DataError("memberships.csv: invalid membership interval")
+        ordered = frame.sort_values(["symbol", "index", "effective_from"])
+        overlap = ordered.groupby(["symbol", "index"]).effective_to.shift() >= ordered.effective_from
+        if overlap.any():
+            raise DataError("memberships.csv: overlapping segments for the same symbol and index")
     if name == "delistings.csv" and not frame.treatment.isin(list(DELISTING_TREATMENTS)).all():
         raise DataError(f"delistings.csv: treatment must be one of {sorted(DELISTING_TREATMENTS)}")
     if name == "cpi.csv" and (frame.cpi <= 0).any():

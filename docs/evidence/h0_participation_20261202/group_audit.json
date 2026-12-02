@@ -1,0 +1,93 @@
+{
+ "pre_holdout": {
+  "sessions": 786,
+  "first_session": "2021-11-12T00:00:00",
+  "last_session": "2024-12-31T00:00:00",
+  "stocks_per_session": {
+   "participation": {
+    "min": 100,
+    "median": 100.0,
+    "max": 101
+   },
+   "conventional": {
+    "min": 49,
+    "median": 57.0,
+    "max": 68
+   },
+   "overlap": {
+    "min": 32,
+    "median": 43.0,
+    "max": 51
+   },
+   "participation_only": {
+    "min": 49,
+    "median": 57.0,
+    "max": 68
+   }
+  },
+  "distinct_stocks": {
+   "participation": 222,
+   "conventional": 129,
+   "overlap": 93,
+   "participation_only": 183
+  },
+  "xu100_only_days_reclassified_participation": 100,
+  "xu100_only_days": 45821,
+  "reclassified_symbols": [
+   "ALTNY",
+   "TABGD"
+  ],
+  "member_days_without_market_cap": {
+   "participation": 267,
+   "conventional": 43
+  },
+  "symbols_without_market_cap": [
+   "ERBOS",
+   "ITTFH",
+   "OZBAL"
+  ]
+ },
+ "holdout_period_groups_only": {
+  "sessions": 479,
+  "first_session": "2025-01-02T00:00:00",
+  "last_session": "2026-11-30T00:00:00",
+  "stocks_per_session": {
+   "participation": {
+    "min": 100,
+    "median": 100.0,
+    "max": 101
+   },
+   "conventional": {
+    "min": 59,
+    "median": 64.0,
+    "max": 67
+   },
+   "overlap": {
+    "min": 33,
+    "median": 36.0,
+    "max": 41
+   },
+   "participation_only": {
+    "min": 59,
+    "median": 64.0,
+    "max": 67
+   }
+  },
+  "distinct_stocks": {
+   "participation": 176,
+   "conventional": 103,
+   "overlap": 65,
+   "participation_only": 143
+  },
+  "xu100_only_days_reclassified_participation": 21,
+  "xu100_only_days": 30520,
+  "reclassified_symbols": [
+   "SARKY"
+  ],
+  "member_days_without_market_cap": {
+   "participation": 0,
+   "conventional": 0
+  },
+  "symbols_without_market_cap": []
+ }
+}

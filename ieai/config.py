@@ -32,6 +32,15 @@ class Protocol:
     initial_capital: float = 100000.0
     annual_sessions: int = 252
     cash_return_daily: float = 0.0
+    # H0 (participation advantage). PROPOSED values: frozen only by the researcher/supervisor
+    # before any H0 result is computed on real data.
+    h0_weighting: str = "market_cap"
+    h0_primary_risk: str = "downside_volatility"
+    h0_margin_sharpe: float = 0.15
+    h0_alpha: float = 0.05
+    h0_bootstrap_block: int = 20
+    h0_bootstrap_reps: int = 5000
+    h0_min_group_size: int = 10
 
     def __post_init__(self):
         dates = [pd.Timestamp(x) for x in (
@@ -59,6 +68,14 @@ class Protocol:
             raise ValueError("Costs must be between 0 and 100 bps per traded notional")
         if self.initial_capital <= 0 or self.cash_return_daily <= -1:
             raise ValueError("Invalid capital or cash return")
+        if self.h0_weighting not in {"market_cap", "equal"}:
+            raise ValueError("h0_weighting must be market_cap or equal")
+        if self.h0_primary_risk not in {"downside_volatility", "annual_volatility", "max_drawdown", "cvar_95"}:
+            raise ValueError("Unknown h0_primary_risk")
+        if not 0 <= self.h0_margin_sharpe < 1 or not 0 < self.h0_alpha < .5:
+            raise ValueError("Invalid H0 margin or alpha")
+        if self.h0_bootstrap_block < 1 or self.h0_bootstrap_reps < 200 or self.h0_min_group_size < 2:
+            raise ValueError("Invalid H0 bootstrap or group-size settings")
 
     @classmethod
     def from_json(cls, text):

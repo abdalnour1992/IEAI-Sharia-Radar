@@ -23,6 +23,17 @@ def capped_weights(raw, exposure, cap):
 
 
 def target_weights(rows, strategy, protocol):
+    if strategy in {"h0_equal", "h0_market_cap"}:
+        # H0 group portfolios: membership of the group is the only selection rule, fully invested.
+        rows = rows[rows.eligible & rows.is_tradable.fillna(False)].set_index("symbol")
+        if strategy == "h0_market_cap":
+            rows = rows[rows.market_cap.notna() & (rows.market_cap > 0)]
+        if rows.empty:
+            return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "empty_group"}
+        raw = pd.Series(1.0, index=rows.index) if strategy == "h0_equal" else rows.market_cap
+        result = capped_weights(raw, 1.0, protocol.max_stock_weight)
+        return result, {"requested_exposure": 1.0, "actual_exposure": float(result.sum()),
+                        "eligible_candidates": len(rows), "reason": "allocated"}
     rows = rows[rows.eligible & rows.is_tradable.fillna(False)
                 & np.isfinite(rows[FEATURES]).all(axis=1)].set_index("symbol")
     if rows.empty:
