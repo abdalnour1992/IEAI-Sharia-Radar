@@ -1,0 +1,52 @@
+{
+ "status": "RESEARCH_INPUTS_INCOMPLETE",
+ "issues": [
+  {
+   "component": "membership",
+   "reason": "Missing declared review of initial snapshot, exceptional events and code continuity"
+  },
+  {
+   "component": "disclosures_complete_through",
+   "reason": "Complete point-in-time source coverage has not been attested"
+  },
+  {
+   "component": "capital_events_complete_through",
+   "reason": "Complete point-in-time source coverage has not been attested"
+  },
+  {
+   "component": "units",
+   "reason": "Price, share counts, volumes and corporate-action units require a matching source review"
+  },
+  {
+   "component": "financial_definitions",
+   "reason": "Debt/account classifications and activity findings have not been attested"
+  },
+  {
+   "component": "factors",
+   "reason": "Country, currency, frequency, separate FF3/FF5 SMB and methodology require review"
+  },
+  {
+   "component": "calendar",
+   "reason": "Declared study-end coverage is missing; do not silently shorten the study"
+  },
+  {
+   "component": "factors_ff3.csv",
+   "reason": "Missing model-specific daily Turkish factors"
+  },
+  {
+   "component": "factors.csv",
+   "reason": "Missing model-specific daily Turkish factors"
+  },
+  {
+   "component": "member_session_coverage",
+   "reason": "Member prices, effective issued shares or published financials are incomplete"
+  }
+ ],
+ "member_session_coverage": {
+  "required_cells": 126621,
+  "missing_quotes": 0,
+  "missing_shares": 267,
+  "missing_or_stale_financials": 126621
+ },
+ "note": "run with screening_profile attested_membership; financials.csv is not an input of that profile, so 'missing_or_stale_financials' does not apply"
+}

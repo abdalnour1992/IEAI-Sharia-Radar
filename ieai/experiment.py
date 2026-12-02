@@ -32,6 +32,23 @@ def clean_json(value):
     return value
 
 
+def real_return(daily, cpi, protocol):
+    """Total and annualised real (CPI-deflated) return of a NAV series; None without full CPI coverage."""
+    d = daily.sort_values("date")
+    if len(d) < 2:
+        return None
+    inflation = pd.merge_asof(d, cpi.sort_values("date"), on="date", direction="backward")
+    if inflation.cpi.isna().any():
+        return None
+    nominal = float(d.nav.iloc[-1] / d.nav.iloc[0])
+    price_level = float(inflation.cpi.iloc[-1] / inflation.cpi.iloc[0])
+    years = (len(d) - 1) / protocol.annual_sessions
+    real = nominal / price_level
+    return {"nominal_total_return": nominal - 1, "cpi_change": price_level - 1, "real_total_return": real - 1,
+            "real_cagr": real ** (1 / years) - 1 if years > 0 else None,
+            "purchasing_power_preserved": bool(real >= 1)}
+
+
 def ieacs_layer(dataset, features):
     """IEACS dimension scores ranked within the eligible, tradable set of each session."""
     bench = dataset.get("benchmarks.csv")
@@ -172,14 +189,18 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     real_metrics = None
     cpi = dataset.get("cpi.csv")
     if not cpi.empty:
-        d = tests["adaptive_ml"].daily[["date", "nav"]].sort_values("date")
-        inflation = pd.merge_asof(d, cpi.sort_values("date"), on="date", direction="backward")
-        if inflation.cpi.notna().all():
-            real_nav = inflation.nav / (inflation.cpi / inflation.cpi.iloc[0])
-            real_metrics = {"total_real_return": float(real_nav.iloc[-1] / protocol.initial_capital - 1),
-                            "convention": "Latest period CPI at each valuation date; ex-post evaluation only"}
-        else:
-            warnings.append("Incomplete CPI coverage; real-return result omitted")
+        # Hifz al-mal in absolute terms is judged on purchasing power (researcher decision 02.12.2026)
+        real_metrics = {"convention": "Latest period-end CPI at or before each valuation date; ex-post evaluation only",
+                        "series": {}}
+        frames = {name: test.daily for name, test in tests.items()}
+        frames.update(benchmarks)
+        for name, daily in frames.items():
+            for period, rows in (("full_test", daily), ("frozen_holdout", daily[daily.holdout])):
+                real = real_return(rows[["date", "nav"]], cpi, protocol)
+                if real is None:
+                    warnings.append(f"Incomplete CPI coverage for {name}; real-return result omitted")
+                    continue
+                real_metrics["series"].setdefault(name, {})[period] = real
     versions = {}
     for package in ("numpy", "pandas", "scikit-learn", "scipy", "streamlit", "yfinance"):
         try:

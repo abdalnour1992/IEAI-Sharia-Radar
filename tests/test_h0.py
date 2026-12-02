@@ -129,6 +129,20 @@ class SuspendedHolding(unittest.TestCase):
         self.assertTrue(np.isfinite(bt.daily.nav).all())
 
 
+class RealReturn(unittest.TestCase):
+    def test_real_return_deflates_by_cpi_and_flags_lost_purchasing_power(self):
+        from ieai.experiment import real_return
+        dates = pd.bdate_range("2022-01-03", periods=253)
+        daily = pd.DataFrame({"date": dates, "nav": np.linspace(100, 150, 253)})      # +50% nominal
+        cpi = pd.DataFrame({"date": [pd.Timestamp("2021-12-31"), pd.Timestamp("2022-06-30")], "cpi": [100.0, 200.0]})
+        r = real_return(daily, cpi, h0_protocol())
+        self.assertAlmostEqual(r["nominal_total_return"], .5)
+        self.assertAlmostEqual(r["cpi_change"], 1.0)
+        self.assertAlmostEqual(r["real_total_return"], -.25)
+        self.assertFalse(r["purchasing_power_preserved"])
+        self.assertIsNone(real_return(daily, cpi.assign(date=cpi.date + pd.Timedelta(days=400)), h0_protocol()))
+
+
 class Driver(unittest.TestCase):
     def test_run_h0_pre_holdout_only_by_default(self):
         d = Dataset.from_bytes(h0_files())
