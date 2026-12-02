@@ -29,6 +29,13 @@ def main(argv=None):
     intake = commands.add_parser("compile-intake", help="Compile reviewed source ledgers without inventing missing fields")
     intake.add_argument("--source", required=True)
     intake.add_argument("--output", required=True)
+    h0 = commands.add_parser("h0", help="H0 participation advantage (pre-holdout unless --open-holdout)")
+    h0.add_argument("--dataset", required=True)
+    h0.add_argument("--protocol", default="config/protocol.json")
+    h0.add_argument("--output", required=True)
+    h0.add_argument("--open-holdout", action="store_true",
+                    help="Include the frozen final-test period; only after supervisor approval and frozen H0 settings")
+    h0.add_argument("--allow-synthetic", action="store_true", help="Software tests only, never empirical evidence")
     audit = commands.add_parser("audit-coverage", help="Audit actual input coverage and declared source-review evidence")
     audit.add_argument("--dataset", required=True)
     audit.add_argument("--protocol", default="config/protocol.json")
@@ -58,6 +65,15 @@ def main(argv=None):
             report = audit_coverage(args.dataset, protocol)
             print(json.dumps(report, ensure_ascii=False, indent=2))
             return 0 if report["coverage_complete_for_declared_scope"] else 2
+        if args.command == "h0":
+            from .h0 import run_h0, write_h0
+            data = Dataset.from_directory(args.dataset)
+            if data.manifest["dataset_kind"] == "synthetic" and not args.allow_synthetic:
+                raise DataError("Synthetic datasets are disabled for research; explicitly opt in for software tests only")
+            result = run_h0(data, protocol, open_holdout=args.open_holdout, progress=lambda s: print(s, flush=True))
+            write_h0(result, args.output)
+            print(result["report"]["research_claim_status"])
+            return 0
         data = Dataset.from_directory(args.dataset)
         data.require_research_inputs(protocol.screening_profile)
         if args.command == "validate":

@@ -80,17 +80,22 @@ def simulate(scores, protocol, strategy, delistings=None):
             if rebalance:
                 target, details = target_weights(signal, strategy, protocol)
                 requested_exposure = details["requested_exposure"]
-                # Do not assume an untradable held stock can be sold at its valuation.
-                frozen = [s for s in holdings.index if not bool(tradability.loc[date, s])]
-                candidate = target.reindex(holdings.index.union(target.index), fill_value=0.0)
-                if frozen:
-                    changes = candidate.loc[frozen] * nav - holdings.loc[frozen]
-                    if changes.abs().max() > 1e-6:
-                        raise DataError(f"Untradable holding {frozen} on {date.date()}; execution cannot be invented")
                 # New orders that cannot execute are retained as cash, not silently filled.
                 executable = tradability.loc[date].fillna(False).astype(bool)
                 target = target.loc[target.index.intersection(executable[executable].index)]
-                after, new_holdings, cost, changes = execute_rebalance(nav, holdings, target, cost_rate)
+                # A suspended holding cannot be sold or bought: it is kept unchanged at its valuation and
+                # only the tradable sleeve is rebalanced (other targets keep their weight of total NAV).
+                frozen = [s for s in holdings.index if not bool(executable.get(s, False))]
+                if frozen:
+                    kept = holdings.loc[frozen]
+                    sleeve = nav - float(kept.sum())
+                    invest = min(nav * float(target.sum()), sleeve)
+                    sleeve_target = (target * invest / (sleeve * float(target.sum()))
+                                     if sleeve > 0 and target.sum() > 0 else pd.Series(dtype=float))
+                    after, traded, cost, changes = execute_rebalance(sleeve, holdings.drop(frozen), sleeve_target, cost_rate)
+                    new_holdings, after = pd.concat([traded, kept]), after + float(kept.sum())
+                else:
+                    after, new_holdings, cost, changes = execute_rebalance(nav, holdings, target, cost_rate)
                 gross_notional = float(changes.abs().sum())
                 for symbol, notional in changes.items():
                     if abs(notional) > 1e-7:

@@ -137,3 +137,68 @@ def panel_model(scores):
                               "p_value": float(p)} for name, b, se, p in
                              zip(columns, beta, stderr, 2*student_t.sf(abs(statistic), df=df))],
             "interpretation": "Current score predicts a subsequently observed event; observational association, not causal proof"}
+
+
+def _demean(values, groups):
+    """Alternating projections: removes every listed fixed effect (one array of labels each)."""
+    result = pd.DataFrame(values)
+    for _ in range(1000):
+        previous = result.to_numpy().copy()
+        for labels in groups:
+            result -= result.groupby(labels).transform("mean")
+        if np.max(np.abs(result.to_numpy() - previous)) < 1e-10:
+            return result.to_numpy()
+    raise ValueError("Fixed-effect demeaning did not converge")
+
+
+def fe_ols(frame, outcome, regressors, absorb, clusters):
+    """Linear model with absorbed fixed effects and one- or two-way clustered standard errors.
+    frame: one row per observation; absorb: columns whose levels are fixed effects;
+    clusters: one or two columns (two-way uses the Cameron-Gelbach-Miller combination)."""
+    rows = frame.dropna(subset=[outcome, *regressors, *absorb, *clusters]).reset_index(drop=True)
+    g = [rows[c].nunique() for c in clusters]
+    if rows.empty or min(g) < 10:
+        return {"status": "insufficient_panel", "observations": len(rows), "clusters": dict(zip(clusters, g)),
+                "reason": "At least 10 clusters per clustering dimension required"}
+    z = rows[[outcome, *regressors]].to_numpy(dtype=float)
+    transformed = _demean(z, [rows[c].to_numpy() for c in absorb]) if absorb else z - z.mean(axis=0)
+    y, x = transformed[:, 0], transformed[:, 1:]
+    scale = np.sqrt((x * x).mean(axis=0))
+    if (scale <= 1e-15).any():
+        return {"status": "constant_regressor_after_fixed_effects",
+                "regressors": [r for r, s in zip(regressors, scale) if s <= 1e-15]}
+    xs = x / scale
+    n, k = xs.shape
+    if np.linalg.matrix_rank(xs) != k:
+        return {"status": "rank_deficient_panel"}
+    inverse = np.linalg.inv(xs.T @ xs)
+    beta_s = inverse @ xs.T @ y
+    xu = xs * (y - xs @ beta_s)[:, None]
+    absorbed = sum(rows[c].nunique() for c in absorb) - max(len(absorb) - 1, 0)
+    full_k = k + absorbed
+    if n <= full_k:
+        return {"status": "insufficient_residual_degrees_of_freedom"}
+
+    def corrected(labels):
+        meat, groups = _cluster_meat(xu, labels)
+        return groups / (groups - 1) * (n - 1) / (n - full_k) * meat
+    if len(clusters) == 1:
+        meat = corrected(rows[clusters[0]])
+    else:
+        joint = pd.Series(list(zip(rows[clusters[0]], rows[clusters[1]])))
+        meat = corrected(rows[clusters[0]]) + corrected(rows[clusters[1]]) - corrected(joint)
+    covariance = inverse @ meat @ inverse / np.outer(scale, scale)
+    variance = np.diag(covariance)
+    if (variance < 0).any():
+        return {"status": "nonpositive_cluster_covariance", "observations": n}
+    beta, stderr = beta_s / scale, np.sqrt(variance)
+    df = min(g) - 1
+    statistic = np.divide(beta, stderr, out=np.full(k, np.nan), where=stderr > 0)
+    crit = student_t.ppf(.975, df)
+    return {"status": "computed", "observations": n, "absorbed_effects": absorb,
+            "clusters": dict(zip(clusters, g)), "inference_df": df,
+            "coefficients": [{"term": t, "estimate": float(b), "standard_error": float(se),
+                              "p_value": float(2 * student_t.sf(abs(s), df=df)),
+                              "ci_low": float(b - crit * se), "ci_high": float(b + crit * se)}
+                             for t, b, se, s in zip(regressors, beta, stderr, statistic)],
+            "interpretation": "Observational association conditional on the absorbed effects; not causal proof"}
