@@ -1,0 +1,14 @@
+{
+ "december_rows": 2161,
+ "replaced": 1531,
+ "dropped_no_kap_report": 175,
+ "median_ratio_isy_to_published_total_assets": {
+  "2020": 1.0,
+  "2021": 1.0,
+  "2022": 1.817,
+  "2023": 1.4438,
+  "2024": 1.3089,
+  "2025": 1.2432
+ },
+ "kept_isy_pre_tms29": 455
+}
