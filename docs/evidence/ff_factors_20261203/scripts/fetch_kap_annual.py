@@ -27,6 +27,7 @@ def one(r):
     if data:
         with tempfile.NamedTemporaryFile(suffix=".html", delete=False) as t: t.write(data); p = t.name
         try: rec["items"] = parse(p)
+        except Exception as e: rec["items"] = {"error": f"parse:{type(e).__name__}"}
         finally: os.unlink(p)
     with lock: f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
     time.sleep(1)

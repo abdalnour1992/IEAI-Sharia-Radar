@@ -6,7 +6,7 @@ XBRL element, never by searching across rows, and scaled by the page's "Sunum Pa
 (TL, 1.000 TL or 1.000.000 TL) to full TL."""
 import re, sys, json
 
-NUM = re.compile(r"^\(?-?[\d\.]+(,\d+)?\)?$")
+NUM = re.compile(r"^\(?-?\d[\d\.]*(,\d+)?\)?$")
 ELEMENTS = {
     "total_assets": "ifrs-full_Assets",
     "equity_parent": "ifrs-full_EquityAttributableToOwnersOfParent",
@@ -16,6 +16,13 @@ ELEMENTS = {
     "marketing": "kap-fr_MarketingExpense",
     "research": "ifrs-full_ResearchAndDevelopmentExpense",
     "finance_costs": "ifrs-full_FinanceCosts",
+    # debt-monitor items (statements_q): gross borrowings and cash + financial investments
+    "current_borrowings": "kap-fr_CurrentBorowings",            # element name is misspelled in the KAP taxonomy
+    "current_portion_noncurrent_borrowings": "kap-fr_CurrentPortionOfNoncurrentBorrowings",
+    "noncurrent_borrowings": "ifrs-full_LongtermBorrowings",
+    "cash": "ifrs-full_CashAndCashEquivalents",
+    "current_financial_investments": "kap-fr_CurrentFinancialInvestments",
+    "noncurrent_financial_investments": "kap-fr_NoncurrentFinancialInvestments",
 }
 UNITS = {"TL": 1.0, "1.000 TL": 1e3, "1.000.000 TL": 1e6}
 

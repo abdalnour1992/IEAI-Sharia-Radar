@@ -11,8 +11,8 @@
   "PEKGY": 233,
   "TEZOL": 216,
   "KCAER": 202,
-  "YYLGD": 191,
   "DARDL": 191,
+  "YYLGD": 191,
   "AKCNS": 154,
   "ADESE": 149
  },
@@ -28,25 +28,25 @@
   "TTRAK": 247,
   "BALSU": 168
  },
- "monitor_breach_share_on_official_compliant_days": 0.075,
+ "monitor_breach_share_on_official_compliant_days": 0.0786,
  "monitor_basis_share_on_official_compliant_days": {
-  "kafif": 0.5182,
-  "kafif_share_x_latest_quarter": 0.4615,
+  "kafif": 0.5227,
+  "kafif_share_x_latest_quarter": 0.4569,
   "none": 0.0194,
   "statements_upper_bound": 0.0009
  },
  "monitor_breach_symbols_top": {
-  "YEOTK": 219,
+  "VESTL": 257,
+  "YEOTK": 220,
   "TEZOL": 216,
   "KCAER": 202,
   "YYLGD": 191,
-  "VESTL": 190,
   "AKCNS": 154,
   "KATMR": 150,
+  "AKSEN": 142,
   "GOKNR": 142,
+  "DARDL": 140,
   "THYAO": 137,
-  "HATSN": 130,
-  "YATAS": 129,
-  "KRVGD": 127
+  "KRVGD": 133
  }
 }
