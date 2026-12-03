@@ -7,10 +7,10 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import numpy as np
 import pandas as pd
 from . import __version__
-from .backtest import IEACS_STRATEGIES, MONITOR_STRATEGIES, STRATEGIES, performance, simulate
+from .backtest import IEACS_STRATEGIES, MONITOR_STRATEGIES, ROBUSTNESS_STRATEGIES, STRATEGIES, performance, simulate
 from .debt_monitor import monitor as debt_monitor
 from .sharia_filter import activity_screen, sharia_status
-from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, stock_indicators
+from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
 from .features import feature_panel
@@ -135,6 +135,14 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         scores = scores.merge(monitor_frame[["date", "symbol", "debt_breach"]], on=["date", "symbol"], how="left")
         if ieacs_frame is not None:
             strategies += MONITOR_STRATEGIES
+            # H4 robustness (researcher decision 03.12.2026): IEACS with a fifth dimension, D5 leverage
+            variant = leverage_variant(ieacs_frame, monitor_frame)
+            scores = scores.merge(variant, on=["date", "symbol"], how="left")
+            strategies += ROBUSTNESS_STRATEGIES
+            ieacs_info["h4_leverage_variant"] = {
+                "status": "computed", "role": "H4 robustness only; the main IEACS has three scored dimensions",
+                "coverage_of_ranked_rows": round(float(variant.IEACS_D5.notna().mean()), 4) if len(variant) else 0.0,
+                "first_scored_date": variant.loc[variant.IEACS_D5.notna(), "date"].min()}
     sharia = sharia_status(features[["date", "symbol", "eligible"]], activity, monitor_frame)
     stage("next_session_execution_and_costs")
     delistings = dataset.get("delistings.csv")

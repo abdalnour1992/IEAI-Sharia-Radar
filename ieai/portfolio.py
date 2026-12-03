@@ -53,12 +53,14 @@ def target_weights(rows, strategy, protocol):
         score = rows.score
         exposure = float(score.mean() / 100) if protocol.exposure_policy == "mean_score" else 1.0
         raw = base * score if strategy == "adaptive_ml" else base
-    elif strategy in {"ieacs_static", "ieacs_adaptive", "ieacs_monitored"}:
+    elif strategy in {"ieacs_static", "ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}:
         # IEACS orders the eligible set; AEWS (the calibrated loss-risk score) sets equity exposure.
-        if "IEACS" not in rows:
+        # ieacs_leverage_h4 (H4 robustness) orders by IEACS_D5, otherwise identical to ieacs_adaptive.
+        col = "IEACS_D5" if strategy == "ieacs_leverage_h4" else "IEACS"
+        if col not in rows:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_unavailable"}
-        rows = rows[rows.IEACS.notna()]
-        if strategy in {"ieacs_adaptive", "ieacs_monitored"}:
+        rows = rows[rows[col].notna()]
+        if strategy in {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}:
             rows = rows[rows.score.notna()]
         if strategy == "ieacs_monitored" and "debt_breach" in rows:
             # AEWS early warning: a debt-monitor breach removes the stock before the next official review
@@ -66,9 +68,9 @@ def target_weights(rows, strategy, protocol):
         base = base.loc[rows.index]
         if rows.empty:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_or_model_unavailable"}
-        exposure = (float(rows.score.mean() / 100) if strategy in {"ieacs_adaptive", "ieacs_monitored"}
+        exposure = (float(rows.score.mean() / 100) if strategy in {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
                     and protocol.exposure_policy == "mean_score" else 1.0)
-        raw = base * rows.IEACS / 100
+        raw = base * rows[col] / 100
     elif strategy == "static_eligible":
         raw, exposure = base, 1.0
     else:

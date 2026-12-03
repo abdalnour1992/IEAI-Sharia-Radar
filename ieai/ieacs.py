@@ -6,6 +6,8 @@ Scored dimensions per stock and session:
   D2 speculation control S1 official exchange measures, S2 abnormal turnover, S3 price-limit hits
   D3 market stability   M1 downside beta, M2 Amihud illiquidity, M3 free-float ratio
 D4 algorithmic fairness is an audit of the model/portfolio, not a stock score (see fairness_audit).
+H4 robustness only (researcher decision 03.12.2026): IEACS_D5 adds a fifth dimension, D5 leverage,
+from the debt monitor's interest-bearing debt ratio (see leverage_variant). The main IEACS never uses it.
 
 Every indicator at session t uses data up to and including t only. Rolling windows require a
 complete window of valid observations; nothing is forward filled or imputed.
@@ -136,6 +138,23 @@ def ieacs_scores(indicators, universe=None):
     p["IEACS"] = np.exp(np.log(dims).mean(axis=1)).where(dims.notna().all(axis=1))
     p["IEACS_arithmetic"] = dims.mean(axis=1).where(dims.notna().all(axis=1))
     return p
+
+
+LEVERAGE_INDICATOR = "L1_interest_debt_ratio"   # debt monitor: interest-bearing debt / max(total assets, market value)
+
+
+def leverage_variant(ranked, monitor_frame):
+    """H4 robustness variant: IEACS_D5 = geometric mean of D1, D2, D3 and D5 leverage.
+
+    D5 is the percentile rank (lower debt = higher score) of the point-in-time interest-bearing debt
+    ratio of the debt monitor, ranked within the same eligible, tradable set as the main IEACS.
+    A stock without a debt ratio that day gets no IEACS_D5 (nothing imputed)."""
+    m = monitor_frame[["date", "symbol", "debt_ratio"]].rename(columns={"debt_ratio": LEVERAGE_INDICATOR})
+    p = ranked[["date", "symbol"] + DIMENSIONS].merge(m, on=["date", "symbol"], how="left")
+    p["D5_leverage"] = (-p[LEVERAGE_INDICATOR]).groupby(p.date).rank(method="average", pct=True) * 100
+    dims = p[DIMENSIONS + ["D5_leverage"]]
+    p["IEACS_D5"] = np.exp(np.log(dims).mean(axis=1)).where(dims.notna().all(axis=1))
+    return p[["date", "symbol", LEVERAGE_INDICATOR, "D5_leverage", "IEACS_D5"]]
 
 
 FAIRNESS_THRESHOLDS = {"auc_gap": 0.05, "size_tilt_sd": 0.5, "sector_tilt_pp": 15.0}
