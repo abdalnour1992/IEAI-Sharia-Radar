@@ -34,6 +34,8 @@
   "h0_bootstrap_reps": 5000,
   "h0_min_group_size": 10,
   "event_definition": "market_relative",
-  "feature_standardization": "sector_rank",
-  "cash_return_source": "participation_rate"
+  "feature_standardization": "none",
+  "cash_return_source": "participation_rate",
+  "calibration": "pooled",
+  "model_target": "downside_vol"
 }

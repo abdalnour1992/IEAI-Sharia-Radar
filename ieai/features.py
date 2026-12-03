@@ -6,8 +6,14 @@ FEATURES = ["max_drawdown", "downside_volatility", "amihud", "abnormal_turnover"
 SECTOR_RANK_MIN_GROUP = 5   # a sector with fewer eligible stocks that day is ranked market-wide
 
 
+MARKET_FEATURE = "market_downside_volatility"
+
+
 def model_features(protocol):
-    """Columns the risk model uses: raw inputs, or their within-sector ranks (declared D4 remedy)."""
+    """Columns the risk model uses. downside_vol (ML_RISK_SPEC.md): the four raw inputs plus the
+    market's downside volatility. loss_event: raw inputs, or their within-sector ranks."""
+    if protocol.model_target == "downside_vol":
+        return FEATURES + [MARKET_FEATURE]
     return [f"{c}_sector_rank" for c in FEATURES] if protocol.feature_standardization == "sector_rank" else FEATURES
 
 
@@ -49,6 +55,11 @@ def feature_panel(dataset, eligibility, protocol):
     # market_relative: the loss is measured on the stock's wealth relative to XU100 total return, so a
     # market-wide fall is not a stock-specific loss event (researcher decision 03.12.2026, v1.1).
     market = _market_level(dataset, sessions) if protocol.event_definition == "market_relative" else None
+    market_dsv = None
+    if protocol.model_target == "downside_vol":
+        m = pd.Series(_market_level(dataset, sessions), index=sessions).pct_change(fill_method=None)
+        market_dsv = np.sqrt((np.minimum(m - protocol.downside_target_daily, 0) ** 2)
+                             .rolling(protocol.lookback, min_periods=protocol.lookback).mean())
     output = []
     for symbol, frame in prices.groupby("symbol", sort=True):
         frame = frame.set_index("date").reindex(sessions)
@@ -62,12 +73,22 @@ def feature_panel(dataset, eligibility, protocol):
         frame["amihud"] = (returns.abs() / valid_value).rolling(protocol.lookback, min_periods=protocol.lookback).mean()
         turnover = frame.volume / facts.shares_outstanding
         frame["abnormal_turnover"] = turnover - turnover.shift(1).rolling(protocol.lookback, min_periods=protocol.lookback).mean()
+        if market_dsv is not None:
+            frame[MARKET_FEATURE] = market_dsv.to_numpy()
         frame["eligible"] = facts.eligible.fillna(False).astype(bool)
         frame["market_cap"] = facts.market_cap
         frame["eligibility_reason"] = facts.reason
         frame["target_event"] = np.nan
         frame["forward_loss"] = np.nan
         frame["label_end"] = pd.NaT
+        frame["forward_downside_vol"] = np.nan
+        if market_dsv is not None:
+            # target (ML_RISK_SPEC.md): realised downside semi-deviation of the next `horizon` daily returns
+            sq = (np.minimum(returns - protocol.downside_target_daily, 0) ** 2).to_numpy()
+            ok = np.isfinite(sq)
+            fwd = pd.Series(np.where(ok, sq, 0.0)).rolling(protocol.horizon).sum().shift(-protocol.horizon).to_numpy()
+            cnt = pd.Series(ok.astype(float)).rolling(protocol.horizon).sum().shift(-protocol.horizon).to_numpy()
+            frame["forward_downside_vol"] = np.where(cnt == protocol.horizon, np.sqrt(fwd / protocol.horizon), np.nan)
         wealth = frame.total_return_close.to_numpy()
         if market is not None:
             wealth = wealth / market

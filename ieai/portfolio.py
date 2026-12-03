@@ -22,6 +22,27 @@ def capped_weights(raw, exposure, cap):
     return weights
 
 
+def aews_exposure(rows, raw, protocol):
+    """Equity exposure set by AEWS.
+    loss_event (v1.0): mean calibrated score / 100.
+    downside_vol (v1.1, docs/ML_RISK_SPEC.md): min(1, risk target / forecast portfolio risk), where the
+    forecast portfolio risk is the weight-averaged forecast downside volatility of the candidates (a
+    conservative upper bound: diversification is ignored). Never above 1: no leverage."""
+    if protocol.exposure_policy != "mean_score":
+        return 1.0
+    if protocol.model_target == "downside_vol":
+        w = capped_weights(raw, 1.0, protocol.max_stock_weight)
+        w = w[w > 0]
+        if w.empty:
+            return 0.0
+        forecast = float((w * rows.loc[w.index, "predicted_downside_vol"]).sum() / w.sum())
+        target = float(rows.loc[w.index, "risk_target"].iloc[0])
+        if not (np.isfinite(forecast) and np.isfinite(target)) or forecast <= 0:
+            return 0.0
+        return float(min(1.0, target / forecast))
+    return float(rows.score.mean() / 100)
+
+
 AEWS_STRATEGIES = {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
 IEACS_ALL = AEWS_STRATEGIES | {"ieacs_static", "ieacs_static_monitored", "ieacs_static_leverage_h4"}
 
@@ -55,8 +76,8 @@ def target_weights(rows, strategy, protocol):
         if rows.empty:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "model_unavailable"}
         score = rows.score
-        exposure = float(score.mean() / 100) if protocol.exposure_policy == "mean_score" else 1.0
         raw = base * score if strategy == "adaptive_ml" else base
+        exposure = aews_exposure(rows, raw, protocol)
     elif strategy in IEACS_ALL:
         # IEACS orders the eligible set; AEWS (the calibrated loss-risk score) sets equity exposure.
         # *_leverage_h4 (H4 robustness) order by IEACS_D5; *_monitored drop stocks in a debt breach.
@@ -73,9 +94,8 @@ def target_weights(rows, strategy, protocol):
         base = base.loc[rows.index]
         if rows.empty:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_or_model_unavailable"}
-        exposure = (float(rows.score.mean() / 100) if strategy in AEWS_STRATEGIES
-                    and protocol.exposure_policy == "mean_score" else 1.0)
         raw = base * rows[col] / 100
+        exposure = aews_exposure(rows, raw, protocol) if strategy in AEWS_STRATEGIES else 1.0
     elif strategy == "static_eligible":
         raw, exposure = base, 1.0
     else:

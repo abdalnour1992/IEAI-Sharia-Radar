@@ -10,11 +10,12 @@ from . import __version__
 from .backtest import IEACS_STRATEGIES, MONITOR_STRATEGIES, ROBUSTNESS_STRATEGIES, STRATEGIES, performance, simulate
 from .debt_monitor import monitor as debt_monitor
 from .sharia_filter import activity_screen, sharia_status
-from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
+from .ieacs import DIMENSIONS, DIRECTION, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
 from .features import feature_panel, sector_ranks
-from .learning import forecast_metrics, walk_forward
+from .explain import explain_ieacs
+from .learning import forecast_metrics, risk_forecast_metrics, walk_forward
 from .screening import screening_panel
 
 
@@ -68,7 +69,7 @@ def ieacs_layer(dataset, features):
     info = {"status": "computed", "ranked_rows": int(len(ranked)),
             "coverage": {c: round(float(ranked[c].notna().mean()), 4) for c in DIMENSIONS + ["IEACS"]} if len(ranked) else {},
             "inputs_present": {n: not dataset.get(n).empty for n in ("free_float.csv", "market_measures.csv", "disclosures.csv")}}
-    return info, ranked[cols]
+    return info, ranked[cols + list(DIRECTION)]
 
 
 def fairness_layer(dataset, scores, features, tests, protocol):
@@ -79,9 +80,17 @@ def fairness_layer(dataset, scores, features, tests, protocol):
     holdout = pd.Timestamp(protocol.holdout_start)
     sector = sectors.set_index("symbol").analysis_sector
     # F1 on the stocks the model is used for: eligible ones only (v1.1, researcher decision 03.12.2026)
-    pre = scores[(scores.date < holdout) & scores.eligible & scores.event_probability.notna() & scores.target_event.notna()].copy()
+    if protocol.model_target == "downside_vol":
+        pre = scores[(scores.date < holdout) & scores.eligible & scores.predicted_downside_vol.notna()
+                     & np.isfinite(scores.forward_downside_vol) & (scores.downside_volatility > 0)].copy()
+        pre["actual"] = np.log(pre.forward_downside_vol + 1e-6)
+        pre["predicted"] = np.log(pre.predicted_downside_vol + 1e-6)
+        pre["naive"] = np.log(pre.downside_volatility + 1e-6)
+        pre = pre.drop(columns=["target_event"])
+    else:
+        pre = scores[(scores.date < holdout) & scores.eligible & scores.event_probability.notna() & scores.target_event.notna()].copy()
+        pre["probability"] = pre.event_probability
     pre["sector"] = pre.symbol.map(sector)
-    pre["probability"] = pre.event_probability
     pre["size_group"] = pre.groupby("date").market_cap.transform(
         lambda s: pd.qcut(s.rank(method="first"), 3, labels=["small", "mid", "large"]) if s.notna().sum() >= 3 else "all")
     positions = tests["ieacs_adaptive"].positions
@@ -120,7 +129,7 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         features["sector"] = features.symbol.map(sectors.set_index("symbol").analysis_sector) if not sectors.empty else np.nan
     # Labels maturing after the declared study end are not evaluated or used in training.
     outside = features.label_end > pd.Timestamp(protocol.study_end)
-    features.loc[outside, ["target_event", "forward_loss"]] = np.nan
+    features.loc[outside, ["target_event", "forward_loss", "forward_downside_vol"]] = np.nan
     stage("purged_walk_forward_and_frozen_holdout")
     scores, audits = walk_forward(features, protocol)
     start = scores.loc[scores.score.notna(), "date"].min()
@@ -129,7 +138,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     ieacs_info, ieacs_frame = ieacs_layer(dataset, features)
     strategies = list(STRATEGIES)
     if ieacs_frame is not None:
-        scores = scores.merge(ieacs_frame, on=["date", "symbol"], how="left")
+        scores = scores.merge(ieacs_frame[["date", "symbol", "IEACS", "IEACS_arithmetic"] + DIMENSIONS],
+                              on=["date", "symbol"], how="left")
         strategies += IEACS_STRATEGIES
     stage("debt_monitor")
     monitor_frame = None
@@ -161,6 +171,9 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     tests = {name: simulate(scores, protocol, name, delistings, cash_returns) for name in strategies}
     stage("mandatory_fairness_audit")
     fairness = fairness_layer(dataset, scores, features, tests, protocol)
+    stage("ieacs_explanation")
+    explanation = (explain_ieacs(ieacs_frame, features, protocol) if ieacs_frame is not None
+                   else {"status": "not_run", "reason": "IEACS unavailable"})
     factors = dataset.get("factors.csv")
     ff3_factors = dataset.get("factors_ff3.csv")
     market_factors = dataset.get("market_factors.csv")
@@ -235,7 +248,9 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         "input_sha256": dataset.hashes, "dependency_versions": versions,
         "protocol": protocol.to_dict(), "actual_test_start": start,
         "actual_test_end": scores.date.max(), "metrics": metrics,
-        "forecast_validation": forecast_metrics(scores), "real_return": real_metrics,
+        "forecast_validation": forecast_metrics(scores),
+        "risk_forecast_validation": risk_forecast_metrics(scores) if protocol.model_target == "downside_vol" else None,
+        "ieacs_explanation": explanation, "real_return": real_metrics,
         "factor_models": factor_models(tests["adaptive_ml"].daily, factors, market_factors, ff3_factors),
         "panel_model": panel_model(scores), "ieacs": ieacs_info, "fairness_audit": fairness,
         "sharia_filter": {"rows_removed_by_activity": removed_by_activity, "prohibited_symbols": sorted(prohibited),
