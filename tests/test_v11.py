@@ -75,6 +75,38 @@ class V11(unittest.TestCase):
         self.assertAlmostEqual(out["F2_size_tilt_sd"]["value"], 0.0, places=9)   # cap-weighted portfolio = no tilt
         self.assertTrue(out["F2_size_tilt_sd"]["pass"])
 
+    def test_f1_fails_only_when_accuracy_really_differs(self):
+        from ieai.ieacs import f1_heterogeneity
+        rng = np.random.default_rng(7)
+        dates = np.repeat(pd.bdate_range("2023-01-02", periods=200), 20)
+        n = len(dates)
+        y = rng.integers(0, 2, n)
+        sector = np.where(np.arange(n) % 2, "A", "B")
+        noise = rng.random(n)
+        same = pd.DataFrame({"date": dates, "target_event": y, "probability": .3 * y + .7 * noise,
+                             "sector": sector, "size_group": "all"})
+        self.assertTrue(f1_heterogeneity(same)["pass"])
+        diff = same.assign(probability=np.where(sector == "A", .6 * y + .4 * noise, noise))   # B is pure noise
+        out = f1_heterogeneity(diff)
+        self.assertFalse(out["pass"])
+        self.assertLess(out["tests"]["sector"]["auc"]["p_value"], .05)
+
+    def test_sector_calibration_restores_sector_loss_rates(self):
+        from sklearn.linear_model import LogisticRegression
+        from ieai.learning import calibration_design
+        rng = np.random.default_rng(3)
+        n = 6000
+        sector = np.where(np.arange(n) % 2, "LOW", "HIGH")
+        y = (rng.random(n) < np.where(sector == "HIGH", .4, .15)).astype(int)
+        raw = np.full(n, .3) + rng.normal(0, .01, n)                 # the forest says the same for everyone
+        levels = sorted(set(sector))
+        cal = LogisticRegression(C=1.0).fit(calibration_design(raw, sector, levels), y)
+        p = cal.predict_proba(calibration_design(raw, sector, levels))[:, 1]
+        self.assertAlmostEqual(p[sector == "HIGH"].mean(), .4, delta=.03)
+        self.assertAlmostEqual(p[sector == "LOW"].mean(), .15, delta=.03)
+        with self.assertRaises(ValueError):
+            proto(calibration="x")
+
 
 if __name__ == "__main__":
     unittest.main()

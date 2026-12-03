@@ -116,6 +116,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     if protocol.feature_standardization == "sector_rank":
         # Declared D4 remedy (IEACS_SPEC.md): model inputs ranked within sector, not market-wide
         features = sector_ranks(features, sectors)
+    if protocol.calibration == "sector":
+        features["sector"] = features.symbol.map(sectors.set_index("symbol").analysis_sector) if not sectors.empty else np.nan
     # Labels maturing after the declared study end are not evaluated or used in training.
     outside = features.label_end > pd.Timestamp(protocol.study_end)
     features.loc[outside, ["target_event", "forward_loss"]] = np.nan

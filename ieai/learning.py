@@ -19,16 +19,28 @@ def logit(values):
     return np.log(p / (1 - p)).reshape(-1, 1)
 
 
+def calibration_design(raw, sectors=None, levels=None):
+    """Calibrator inputs: the forest's logit, plus one indicator per sector when calibrating by sector
+    (a sector unseen in the calibration window gets no indicator: the pooled intercept)."""
+    x = logit(raw)
+    if levels is None:
+        return x
+    dummies = np.column_stack([(np.asarray(sectors) == level).astype(float) for level in levels]) if levels else np.empty((len(x), 0))
+    return np.hstack([x, dummies])
+
+
 @dataclass
 class RiskModel:
     forest: object
     calibrator: object
     audit: dict
     columns: list
+    sector_levels: list = None      # None: pooled calibration; a list: calibration by sector (v1.1)
 
     def predict(self, features):
         raw = self.forest.predict_proba(features[self.columns])[:, 1]
-        return self.calibrator.predict_proba(logit(raw))[:, 1]
+        sectors = features["sector"].to_numpy() if self.sector_levels is not None else None
+        return self.calibrator.predict_proba(calibration_design(raw, sectors, self.sector_levels))[:, 1]
 
 
 def fit_at(panel, decision_date, protocol):
@@ -58,7 +70,12 @@ def fit_at(panel, decision_date, protocol):
     forest.fit(training[FEATURES], training.target_event.astype(int))
     raw = forest.predict_proba(calibration[FEATURES])[:, 1]
     calibrator = LogisticRegression(random_state=protocol.random_state, C=1.0)
-    calibrator.fit(logit(raw), calibration.target_event.astype(int))
+    # By sector (v1.1, researcher decision 03.12.2026): within-sector ranking of the inputs removes the
+    # sectors' different loss rates from the forest, so the calibrator restores them, learnt from the
+    # calibration window only (D4 remedy for the Brier part of F1).
+    levels = sorted(calibration.sector.dropna().unique()) if protocol.calibration == "sector" else None
+    sectors = calibration.sector.to_numpy() if levels is not None else None
+    calibrator.fit(calibration_design(raw, sectors, levels), calibration.target_event.astype(int))
     fingerprint = sha256((training[["date", "symbol", *FEATURES, "target_event"]].to_csv(index=False)
                           + calibration[["date", "symbol", *FEATURES, "target_event"]].to_csv(index=False)
                           + json.dumps(protocol.to_dict(), sort_keys=True)).encode()).hexdigest()
@@ -71,7 +88,7 @@ def fit_at(panel, decision_date, protocol):
         "calibration_label_end": calibration.label_end.max().isoformat(),
         "status": "trained_and_calibrated",
     }
-    return RiskModel(forest, calibrator, audit, FEATURES)
+    return RiskModel(forest, calibrator, audit, FEATURES, levels)
 
 
 def walk_forward(panel, protocol):

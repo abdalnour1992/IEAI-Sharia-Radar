@@ -38,6 +38,7 @@ class Protocol:
     event_definition: str = "absolute"
     feature_standardization: str = "none"
     cash_return_source: str = "constant"
+    calibration: str = "pooled"
     # H0 (participation advantage). PROPOSED values: frozen only by the researcher/supervisor
     # before any H0 result is computed on real data.
     h0_weighting: str = "market_cap"
@@ -78,6 +79,8 @@ class Protocol:
             raise ValueError("event_definition must be absolute or market_relative")
         if self.feature_standardization not in {"none", "sector_rank"}:
             raise ValueError("feature_standardization must be none or sector_rank")
+        if self.calibration not in {"pooled", "sector"}:
+            raise ValueError("calibration must be pooled or sector")
         if self.cash_return_source not in {"constant", "participation_rate"}:
             raise ValueError("cash_return_source must be constant or participation_rate")
         if self.h0_weighting not in {"market_cap", "equal"}:
