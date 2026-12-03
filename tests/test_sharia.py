@@ -85,6 +85,20 @@ class DebtMonitor(unittest.TestCase):
         self.assertAlmostEqual(m.loc[self.dates[50], "debt_ratio"], .20)       # 800 x (100/400) / 1000
 
 
+class LeverageVariant(unittest.TestCase):
+    def test_lower_debt_ranks_higher_and_missing_ratio_is_not_scored(self):
+        from ieai.ieacs import leverage_variant
+        d = pd.Timestamp("2024-01-02")
+        ranked = pd.DataFrame({"date": d, "symbol": ["A", "B", "C"], "D1_gharar": 50.0, "D2_speculation": 50.0,
+                               "D3_stability": 50.0})
+        mon = pd.DataFrame({"date": d, "symbol": ["A", "B"], "debt_ratio": [.05, .30]})
+        v = leverage_variant(ranked, mon).set_index("symbol")
+        self.assertGreater(v.at["A", "D5_leverage"], v.at["B", "D5_leverage"])
+        self.assertGreater(v.at["A", "IEACS_D5"], v.at["B", "IEACS_D5"])
+        self.assertTrue(np.isnan(v.at["C", "IEACS_D5"]))                       # nothing imputed
+        self.assertAlmostEqual(v.at["A", "IEACS_D5"], (50 ** 3 * 100) ** .25)
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -113,6 +127,8 @@ class SharíaInEngine(unittest.TestCase):
             files[name] = frame.to_csv(index=False).encode()
         result = run_experiment(Dataset.from_bytes(files), fixture_protocol(), allow_synthetic=True)
         self.assertIn("ieacs_monitored", result["backtests"])
+        self.assertIn("ieacs_leverage_h4", result["backtests"])                 # H4 robustness variant
+        self.assertEqual(result["report"]["ieacs"]["h4_leverage_variant"]["status"], "computed")
         sf = result["report"]["sharia_filter"]
         self.assertEqual(sf["prohibited_symbols"], [syms[0]])                 # the 'bank' is never eligible
         self.assertFalse(result["features"][result["features"].symbol == syms[0]].eligible.any())
