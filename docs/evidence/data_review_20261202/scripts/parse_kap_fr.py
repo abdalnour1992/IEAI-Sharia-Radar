@@ -1,6 +1,6 @@
 """Build disclosures.csv (first publication of each periodic financial report) for the study universe.
 Input: KAP FR metadata JSON files (fetch_kap_fr.py). Keeps subject 'Finansal Rapor'; a report later amended keeps its FIRST publication date (03.12.2026: original filings that were amended were dropped before)
-(modifyStatus null), the earliest per (security, year, period). period_end = calendar quarter end.
+the earliest publication per (security, year, period). period_end = calendar quarter end.
 published_at keeps the time of day: a report filed after the close is usable from the next session.
 Usage: python parse_kap_fr.py FRDIR UNIVERSE.csv OUT.csv"""
 import sys, json, glob, pathlib
