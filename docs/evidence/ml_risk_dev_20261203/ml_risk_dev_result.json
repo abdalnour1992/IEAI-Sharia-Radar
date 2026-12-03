@@ -1,0 +1,161 @@
+{
+ "engine_commit": "2645b43b5a4639538ff165a559fa66b98aea3f56",
+ "dataset": "dataset_dev_20241231 (cut at 31.12.2024; reviewed package, hashes in dataset_readiness_20261202)",
+ "protocol_sha256": "ef5aa077cbffd1f264406e0e82752945eca09bcd4ea2a9086c51ce68d8ab06a9",
+ "success_criterion": {
+  "sample": "walk_forward",
+  "observations": 47502,
+  "r2_oos_vs_naive": -0.10610248214220763,
+  "rmse_log_model": 0.45009251906491105,
+  "rmse_log_naive": 0.42796091874445624,
+  "dm_mean_loss_differential": 0.01927729775288483,
+  "dm_t": 0.7792028627042854,
+  "dm_sessions": 478,
+  "dm_p_one_sided": 0.7818766865415863,
+  "success": false
+ },
+ "D4": {
+  "F1_skill_bias": {
+   "pass": true,
+   "tests": {
+    "sector": {
+     "skill": {
+      "Q": 10.646,
+      "df": 16,
+      "p_value": 0.8308
+     },
+     "bias": {
+      "Q": 13.876,
+      "df": 16,
+      "p_value": 0.608
+     }
+    },
+    "size_group": {
+     "skill": {
+      "Q": 0.159,
+      "df": 2,
+      "p_value": 0.9235
+     },
+     "bias": {
+      "Q": 0.409,
+      "df": 2,
+      "p_value": 0.8152
+     }
+    }
+   },
+   "groups": {
+    "sector=DİĞER": {
+     "skill": -0.0448,
+     "bias": -0.0844,
+     "rows": 2262
+    },
+    "sector=ELEKTRİK GAZ VE SU": {
+     "skill": -0.0905,
+     "bias": -0.0433,
+     "rows": 4748
+    },
+    "sector=EĞİTİM SAĞLIK SPOR VE EĞLENCE HİZMETLERİ": {
+     "skill": -0.5443,
+     "bias": 0.0036,
+     "rows": 374
+    },
+    "sector=MALİ KURULUŞLAR: BANKALAR": {
+     "skill": 0.1073,
+     "bias": 0.1249,
+     "rows": 478
+    },
+    "sector=MALİ KURULUŞLAR: GAYRİMENKUL YATIRIM ORTAKLIKLARI": {
+     "skill": -0.0814,
+     "bias": -0.0411,
+     "rows": 3197
+    },
+    "sector=MALİ KURULUŞLAR: HOLDİNGLER VE YATIRIM ŞİRKETLERİ": {
+     "skill": -0.0732,
+     "bias": -0.0166,
+     "rows": 2108
+    },
+    "sector=TEKNOLOJİ": {
+     "skill": -0.2774,
+     "bias": -0.0827,
+     "rows": 3385
+    },
+    "sector=TOPTAN VE PERAKENDE TİCARET": {
+     "skill": -0.1894,
+     "bias": 0.0171,
+     "rows": 3051
+    },
+    "sector=ULAŞTIRMA VE DEPOLAMA": {
+     "skill": -0.1226,
+     "bias": 0.0592,
+     "rows": 1836
+    },
+    "sector=İMALAT: ANA METAL SANAYİ": {
+     "skill": -0.0564,
+     "bias": 0.0014,
+     "rows": 3495
+    },
+    "sector=İMALAT: GIDA, İÇECEK VE TÜTÜN": {
+     "skill": -0.1224,
+     "bias": -0.0615,
+     "rows": 3930
+    },
+    "sector=İMALAT: KAĞIT VE KAĞIT ÜRÜNLERİ BASIM": {
+     "skill": -0.0639,
+     "bias": -0.0657,
+     "rows": 1320
+    },
+    "sector=İMALAT: KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER": {
+     "skill": -0.0878,
+     "bias": -0.0313,
+     "rows": 3998
+    },
+    "sector=İMALAT: METAL EŞYA MAKİNE ELEKTRİKLİ CİHAZLAR VE ULAŞIM ARAÇLARI": {
+     "skill": -0.0762,
+     "bias": -0.057,
+     "rows": 5301
+    },
+    "sector=İMALAT: TAŞ VE TOPRAĞA DAYALI": {
+     "skill": -0.0743,
+     "bias": -0.0316,
+     "rows": 4873
+    },
+    "sector=İMALAT: TEKSTİL, GİYİM EŞYASI VE DERİ": {
+     "skill": -0.2967,
+     "bias": -0.117,
+     "rows": 1503
+    },
+    "sector=İNŞAAT VE BAYINDIRLIK": {
+     "skill": -0.0212,
+     "bias": -0.073,
+     "rows": 1643
+    },
+    "size_group=small": {
+     "skill": -0.0681,
+     "bias": -0.0482,
+     "rows": 16074
+    },
+    "size_group=mid": {
+     "skill": -0.1082,
+     "bias": -0.056,
+     "rows": 15687
+    },
+    "size_group=large": {
+     "skill": -0.146,
+     "bias": -0.0107,
+     "rows": 15741
+    }
+   },
+   "groups_too_small": []
+  },
+  "F2_size_tilt_sd": {
+   "value": 0.08994833401977395,
+   "pass": true
+  },
+  "F3_sector_tilt_pp": {
+   "value": 10.539893411373567,
+   "pass": true
+  },
+  "passed": true
+ },
+ "verdict": "FAILED: out-of-sample R2 vs naive <= 0 and DM p >= 0.05. Pre-registered rule applied: risk_model=excluded; no third attempt."
+}

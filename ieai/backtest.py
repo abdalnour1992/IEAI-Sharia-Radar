@@ -7,8 +7,10 @@ from .portfolio import target_weights
 
 STRATEGIES = ["adaptive_ml", "static_eligible", "rules_risk", "exposure_control"]
 IEACS_STRATEGIES = ["ieacs_static", "ieacs_adaptive"]
-MONITOR_STRATEGIES = ["ieacs_monitored"]
-ROBUSTNESS_STRATEGIES = ["ieacs_leverage_h4"]   # H4 only: IEACS with a fifth leverage dimension
+MONITOR_STRATEGIES = ["ieacs_monitored", "ieacs_static_monitored"]
+ROBUSTNESS_STRATEGIES = ["ieacs_leverage_h4", "ieacs_static_leverage_h4"]   # H4 only: IEACS with a fifth leverage dimension
+# Portfolios that need the risk model; not run when protocol.risk_model == "excluded" (ML_RISK_SPEC.md)
+MODEL_STRATEGIES = {"adaptive_ml", "exposure_control", "ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
 
 
 @dataclass
@@ -41,7 +43,7 @@ def execute_rebalance(nav, holdings, target, cost_rate):
     return after, new[new.abs() > 1e-9], cost, delta
 
 
-def simulate(scores, protocol, strategy, delistings=None):
+def simulate(scores, protocol, strategy, delistings=None, cash_returns=None):
     quotes = scores.pivot(index="date", columns="symbol", values="total_return_close").sort_index()
     tradability = scores.pivot(index="date", columns="symbol", values="is_tradable").reindex(quotes.index)
     sessions = quotes.index
@@ -54,7 +56,13 @@ def simulate(scores, protocol, strategy, delistings=None):
     exits = {} if delistings is None or len(delistings) == 0 else delistings.set_index("symbol").to_dict("index")
     for i, date in enumerate(sessions):
         if i > 0:
-            cash *= 1 + protocol.cash_return_daily
+            if cash_returns is None:
+                cash *= 1 + protocol.cash_return_daily
+            else:
+                rate = cash_returns.get(date, np.nan)
+                if not np.isfinite(rate):
+                    raise DataError(f"Missing cash return on {date.date()}; cash_returns.csv must cover every session")
+                cash *= 1 + rate
             returns = quotes.loc[date] / quotes.iloc[i - 1] - 1
             missing = [s for s in holdings.index if not np.isfinite(returns.get(s, np.nan))]
             for symbol in missing:

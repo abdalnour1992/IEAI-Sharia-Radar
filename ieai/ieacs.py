@@ -158,9 +158,149 @@ def leverage_variant(ranked, monitor_frame):
 
 
 FAIRNESS_THRESHOLDS = {"auc_gap": 0.05, "size_tilt_sd": 0.5, "sector_tilt_pp": 15.0}
+# F1 (v1.1, researcher decision 03.12.2026): the model passes when accuracy does not differ between
+# groups beyond sampling noise: Cochran's Q on group AUC and on group Brier score, with standard errors
+# from a block bootstrap over sessions, each at 5%. The max-min AUC gap is still reported, against the
+# 0.05 reference, but no longer decides alone: in the development run its sampling noise alone was 0.14.
+F1_ALPHA = 0.05
+F1_BOOT_REPS = 200
+F1_BLOCK = 20
+F1_SEED = 20261203
 # An AUC on a handful of events is sampling noise, not (un)fairness: F1 compares only groups with at
 # least this many events AND non-events; the groups left out are reported by name.
 F1_MIN_CLASS_ROWS = 100
+
+
+def _auc(y, p):
+    from sklearn.metrics import roc_auc_score
+    return roc_auc_score(y, p) if 0 < y.sum() < len(y) else np.nan
+
+
+def f1_heterogeneity(model_rows, min_class_rows=F1_MIN_CLASS_ROWS, reps=F1_BOOT_REPS, block=F1_BLOCK, seed=F1_SEED):
+    """F1: does the model's accuracy differ between sectors, or between size groups, beyond noise?
+
+    model_rows: target_event, probability, sector, size_group, and date (blocks of `block` sessions are
+    resampled; without a date column rows are resampled one by one). Groups need at least
+    `min_class_rows` events and non-events; the others are reported by name."""
+    from scipy.stats import chi2
+    rows = model_rows.reset_index(drop=True)
+    rng = np.random.default_rng(seed)
+    if "date" in rows:
+        dates = np.sort(rows.date.unique())
+        idx_of = rows.groupby("date").indices
+        nblocks = max(1, len(dates) // block)
+        def draw():
+            starts = rng.integers(0, max(1, len(dates) - block + 1), size=nblocks)
+            return np.concatenate([idx_of[d] for s0 in starts for d in dates[s0:s0 + block]])
+    else:
+        def draw():
+            return rng.integers(0, len(rows), size=len(rows))
+    samples = [draw() for _ in range(reps)]
+    groups, skipped, tests = {}, [], {}
+    for col in ("sector", "size_group"):
+        kept = []
+        for group, g in rows.groupby(col):
+            counts = g.target_event.value_counts()
+            if counts.get(1, 0) >= min_class_rows and counts.get(0, 0) >= min_class_rows:
+                kept.append(group)
+            else:
+                skipped.append(f"{col}={group}")
+        if len(kept) < 2:
+            continue
+        y, p, g = rows.target_event.to_numpy(), rows.probability.to_numpy(), rows[col].to_numpy()
+        est = {k: (_auc(y[g == k], p[g == k]), float(np.mean((p[g == k] - y[g == k]) ** 2))) for k in kept}
+        boot = {k: [] for k in kept}
+        for ix in samples:
+            yy, pp, gg = y[ix], p[ix], g[ix]
+            for k in kept:
+                m = gg == k
+                boot[k].append((_auc(yy[m], pp[m]), float(np.mean((pp[m] - yy[m]) ** 2)) if m.any() else np.nan))
+        result = {}
+        for j, metric in enumerate(("auc", "brier")):
+            x = np.array([est[k][j] for k in kept])
+            se = np.array([np.nanstd([b[j] for b in boot[k]], ddof=1) for k in kept])
+            w = 1 / se ** 2
+            q = float(np.sum(w * (x - np.sum(w * x) / np.sum(w)) ** 2))
+            result[metric] = {"Q": round(q, 3), "df": len(kept) - 1, "p_value": round(float(chi2.sf(q, len(kept) - 1)), 4)}
+        tests[col] = result
+        for k in kept:
+            groups[f"{col}={k}"] = round(est[k][0], 4)
+    aucs = list(groups.values())
+    gap = max(aucs) - min(aucs) if len(aucs) >= 2 else np.nan
+    ps = [t[m]["p_value"] for t in tests.values() for m in ("auc", "brier")]
+    return {"value": gap, "reference_gap": FAIRNESS_THRESHOLDS["auc_gap"],
+            "pass": bool(min(ps) >= F1_ALPHA) if ps else None,
+            "criterion": "Cochran Q on group AUC and Brier (block-bootstrap SE) not significant at 5%",
+            "tests": tests, "groups": groups, "groups_too_small": skipped}
+
+
+F1_MIN_GROUP_ROWS = 200     # regression F1: a group needs at least this many forecasts (cf. 100 + 100 above)
+
+
+def _block_sampler(rows, reps, block, seed):
+    rng = np.random.default_rng(seed)
+    if "date" in rows:
+        dates = np.sort(rows.date.unique())
+        idx_of = rows.groupby("date").indices
+        nblocks = max(1, len(dates) // block)
+        def draw():
+            starts = rng.integers(0, max(1, len(dates) - block + 1), size=nblocks)
+            return np.concatenate([idx_of[d] for s0 in starts for d in dates[s0:s0 + block]])
+    else:
+        def draw():
+            return rng.integers(0, len(rows), size=len(rows))
+    return [draw() for _ in range(reps)]
+
+
+def f1_regression_heterogeneity(model_rows, min_rows=F1_MIN_GROUP_ROWS, reps=F1_BOOT_REPS, block=F1_BLOCK, seed=F1_SEED):
+    """F1 for the downside-volatility forecaster (docs/ML_RISK_SPEC.md): does the model's skill or its
+    bias differ between sectors, or between size groups, beyond noise?
+
+    model_rows: date, actual, predicted, naive (all on the log scale), sector, size_group.
+    skill = 1 - SSE(model) / SSE(naive) within the group; bias = mean(predicted - actual).
+    Cochran Q with block-bootstrap standard errors (blocks of `block` sessions), 5% level."""
+    from scipy.stats import chi2
+    rows = model_rows.reset_index(drop=True)
+    samples = _block_sampler(rows, reps, block, seed)
+    a, f, n = rows.actual.to_numpy(), rows.predicted.to_numpy(), rows.naive.to_numpy()
+
+    def stats(ix):
+        em, en = f[ix] - a[ix], n[ix] - a[ix]
+        if len(ix) == 0 or not np.sum(en ** 2) > 0:
+            return np.nan, np.nan
+        return 1 - np.sum(em ** 2) / np.sum(en ** 2), float(np.mean(em))
+
+    groups, skipped, tests = {}, [], {}
+    for col in ("sector", "size_group"):
+        g = rows[col].to_numpy()
+        kept = []
+        for k, size in rows.groupby(col).size().items():
+            (kept if size >= min_rows else skipped).append(k if size >= min_rows else f"{col}={k}")
+        if len(kept) < 2:
+            continue
+        est = {k: stats(np.flatnonzero(g == k)) for k in kept}
+        boot = {k: [] for k in kept}
+        for ix in samples:
+            gg = g[ix]
+            for k in kept:
+                boot[k].append(stats(ix[gg == k]))
+        result = {}
+        for j, metric in enumerate(("skill", "bias")):
+            x = np.array([est[k][j] for k in kept])
+            se = np.array([np.nanstd([b[j] for b in boot[k]], ddof=1) for k in kept])
+            w = 1 / se ** 2
+            q = float(np.sum(w * (x - np.sum(w * x) / np.sum(w)) ** 2))
+            result[metric] = {"Q": round(q, 3), "df": len(kept) - 1, "p_value": round(float(chi2.sf(q, len(kept) - 1)), 4)}
+        tests[col] = result
+        for k in kept:
+            groups[f"{col}={k}"] = {"skill": round(float(est[k][0]), 4), "bias": round(float(est[k][1]), 4),
+                                    "rows": int((g == k).sum())}
+    ps = [t[m]["p_value"] for t in tests.values() for m in ("skill", "bias")]
+    skills = [v["skill"] for v in groups.values()]
+    return {"value": max(skills) - min(skills) if len(skills) >= 2 else np.nan,
+            "pass": bool(min(ps) >= F1_ALPHA) if ps else None,
+            "criterion": "Cochran Q on group skill (R2 vs naive) and bias (mean log error), block-bootstrap SE, not significant at 5%",
+            "tests": tests, "groups": groups, "groups_too_small": skipped}
 
 
 def fairness_audit(model_rows, portfolio_weights, universe, min_class_rows=F1_MIN_CLASS_ROWS):
@@ -171,20 +311,10 @@ def fairness_audit(model_rows, portfolio_weights, universe, min_class_rows=F1_MI
     universe          date, symbol, sector, market_cap  (eligible set the portfolio chooses from)
     Returns a dict with each test's statistic and pass/fail.
     """
-    from sklearn.metrics import roc_auc_score
-    out = {}
-    aucs, skipped = {}, []
-    for col in ("sector", "size_group"):
-        for group, g in model_rows.groupby(col):
-            counts = g.target_event.value_counts()
-            if counts.get(1, 0) >= min_class_rows and counts.get(0, 0) >= min_class_rows:
-                aucs[(col, group)] = roc_auc_score(g.target_event, g.probability)
-            else:
-                skipped.append(f"{col}={group}")
-    gap = max(aucs.values()) - min(aucs.values()) if len(aucs) >= 2 else np.nan
-    out["F1_auc_gap"] = {"value": gap, "pass": bool(gap <= FAIRNESS_THRESHOLDS["auc_gap"]) if np.isfinite(gap) else None,
-                         "groups": {f"{k[0]}={k[1]}": round(v, 4) for k, v in aucs.items()},
-                         "groups_too_small": skipped}
+    if "target_event" in model_rows:
+        out = {"F1_auc_gap": f1_heterogeneity(model_rows, min_class_rows)}
+    else:
+        out = {"F1_skill_bias": f1_regression_heterogeneity(model_rows)}
     pw_ = portfolio_weights[portfolio_weights.weight > 0].copy()
     # audit the composition of the equity sleeve: cash held by AEWS is not a sector or size bet
     pw_["weight"] = pw_.weight / pw_.groupby("date").weight.transform("sum")
@@ -192,7 +322,11 @@ def fairness_audit(model_rows, portfolio_weights, universe, min_class_rows=F1_MI
     u = universe.assign(log_cap=np.log(universe.market_cap))
     port_cap = merged.assign(log_cap=np.log(merged.market_cap)).groupby("date").apply(
         lambda g: np.average(g.log_cap, weights=g.weight), include_groups=False)
-    uni = u.groupby("date").log_cap.agg(["mean", "std"])
+    # The reference is the market-cap-weighted universe, as in F3: a portfolio built on market-cap
+    # weights is compared with the same weighting of the eligible set, so F2 measures the tilt that
+    # IEACS adds, not the weighting itself (v1.1, researcher decision 03.12.2026).
+    uni = u.groupby("date").apply(lambda g: pd.Series({"mean": np.average(g.log_cap, weights=g.market_cap),
+                                                         "std": g.log_cap.std()}), include_groups=False)
     tilt = ((port_cap - uni["mean"]) / uni["std"]).abs().mean()
     out["F2_size_tilt_sd"] = {"value": float(tilt), "pass": bool(tilt <= FAIRNESS_THRESHOLDS["size_tilt_sd"])}
     pw = merged.groupby(["date", "sector"]).weight.sum() * 100

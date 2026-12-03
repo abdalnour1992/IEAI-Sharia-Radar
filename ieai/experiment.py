@@ -7,14 +7,15 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import numpy as np
 import pandas as pd
 from . import __version__
-from .backtest import IEACS_STRATEGIES, MONITOR_STRATEGIES, ROBUSTNESS_STRATEGIES, STRATEGIES, performance, simulate
+from .backtest import IEACS_STRATEGIES, MODEL_STRATEGIES, MONITOR_STRATEGIES, ROBUSTNESS_STRATEGIES, STRATEGIES, performance, simulate
 from .debt_monitor import monitor as debt_monitor
 from .sharia_filter import activity_screen, sharia_status
-from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
+from .ieacs import DIMENSIONS, DIRECTION, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
-from .features import feature_panel
-from .learning import forecast_metrics, walk_forward
+from .features import feature_panel, sector_ranks
+from .explain import explain_ieacs
+from .learning import forecast_metrics, risk_forecast_metrics, walk_forward
 from .screening import screening_panel
 
 
@@ -68,29 +69,45 @@ def ieacs_layer(dataset, features):
     info = {"status": "computed", "ranked_rows": int(len(ranked)),
             "coverage": {c: round(float(ranked[c].notna().mean()), 4) for c in DIMENSIONS + ["IEACS"]} if len(ranked) else {},
             "inputs_present": {n: not dataset.get(n).empty for n in ("free_float.csv", "market_measures.csv", "disclosures.csv")}}
-    return info, ranked[cols]
+    return info, ranked[cols + list(DIRECTION)]
 
 
 def fairness_layer(dataset, scores, features, tests, protocol):
     """D4 audit on everything before the frozen holdout (model predictions and the IEACS portfolio)."""
     sectors = dataset.get("sectors.csv")
-    if sectors.empty or "ieacs_adaptive" not in tests:
+    audited = "ieacs_static" if protocol.risk_model == "excluded" else "ieacs_adaptive"
+    if sectors.empty or audited not in tests:
         return {"status": "not_run", "reason": "sectors.csv or IEACS portfolio unavailable"}
     holdout = pd.Timestamp(protocol.holdout_start)
     sector = sectors.set_index("symbol").analysis_sector
-    pre = scores[(scores.date < holdout) & scores.event_probability.notna() & scores.target_event.notna()].copy()
+    # F1 on the stocks the model is used for: eligible ones only (v1.1, researcher decision 03.12.2026)
+    if protocol.model_target == "downside_vol":
+        pre = scores[(scores.date < holdout) & scores.eligible & scores.predicted_downside_vol.notna()
+                     & np.isfinite(scores.forward_downside_vol) & (scores.downside_volatility > 0)].copy()
+        pre["actual"] = np.log(pre.forward_downside_vol + 1e-6)
+        pre["predicted"] = np.log(pre.predicted_downside_vol + 1e-6)
+        pre["naive"] = np.log(pre.downside_volatility + 1e-6)
+        pre = pre.drop(columns=["target_event"])
+    else:
+        pre = scores[(scores.date < holdout) & scores.eligible & scores.event_probability.notna() & scores.target_event.notna()].copy()
+        pre["probability"] = pre.event_probability
     pre["sector"] = pre.symbol.map(sector)
-    pre["probability"] = pre.event_probability
     pre["size_group"] = pre.groupby("date").market_cap.transform(
         lambda s: pd.qcut(s.rank(method="first"), 3, labels=["small", "mid", "large"]) if s.notna().sum() >= 3 else "all")
-    positions = tests["ieacs_adaptive"].positions
+    positions = tests[audited].positions
     positions = positions[positions.date < holdout] if len(positions) else pd.DataFrame(columns=["date", "symbol", "weight"])
     universe = features[features.eligible & (features.date < holdout) & features.market_cap.notna()][["date", "symbol", "market_cap"]]
     universe = universe.assign(sector=universe.symbol.map(sector)).dropna(subset=["sector"])
     if pre.empty or positions.empty or universe.empty:
         return {"status": "not_run", "reason": "no pre-holdout predictions or IEACS positions"}
     result = fairness_audit(pre.dropna(subset=["sector"]), positions[["date", "symbol", "weight"]], universe)
-    return {"status": "run", "period_end_exclusive": holdout, "result": result}
+    if protocol.risk_model == "excluded":
+        # F1 audits a model that is no longer used; F2 and F3 audit the model-free IEACS portfolio
+        f1 = next(k for k in result if k.startswith("F1_"))
+        result[f1] = {"status": "not_applicable", "reason": "risk model excluded (ML_RISK_SPEC.md)",
+                      "pre_holdout_result": result[f1], "pass": None}
+        result["passed"] = all(v["pass"] for v in result.values() if isinstance(v, dict) and v.get("pass") is not None)
+    return {"status": "run", "period_end_exclusive": holdout, "audited_portfolio": audited, "result": result}
 
 
 def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
@@ -112,9 +129,14 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     removed_by_activity = int((features.eligible & features.symbol.isin(prohibited)).sum())
     # TKBB §1.1: a prohibited activity is never eligible, whatever any other source says
     features["eligible"] = features.eligible & ~features.symbol.isin(prohibited)
+    if protocol.feature_standardization == "sector_rank":
+        # Declared D4 remedy (IEACS_SPEC.md): model inputs ranked within sector, not market-wide
+        features = sector_ranks(features, sectors)
+    if protocol.calibration == "sector":
+        features["sector"] = features.symbol.map(sectors.set_index("symbol").analysis_sector) if not sectors.empty else np.nan
     # Labels maturing after the declared study end are not evaluated or used in training.
     outside = features.label_end > pd.Timestamp(protocol.study_end)
-    features.loc[outside, ["target_event", "forward_loss"]] = np.nan
+    features.loc[outside, ["target_event", "forward_loss", "forward_downside_vol"]] = np.nan
     stage("purged_walk_forward_and_frozen_holdout")
     scores, audits = walk_forward(features, protocol)
     start = scores.loc[scores.score.notna(), "date"].min()
@@ -123,7 +145,8 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     ieacs_info, ieacs_frame = ieacs_layer(dataset, features)
     strategies = list(STRATEGIES)
     if ieacs_frame is not None:
-        scores = scores.merge(ieacs_frame, on=["date", "symbol"], how="left")
+        scores = scores.merge(ieacs_frame[["date", "symbol", "IEACS", "IEACS_arithmetic"] + DIMENSIONS],
+                              on=["date", "symbol"], how="left")
         strategies += IEACS_STRATEGIES
     stage("debt_monitor")
     monitor_frame = None
@@ -146,9 +169,21 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     sharia = sharia_status(features[["date", "symbol", "eligible"]], activity, monitor_frame)
     stage("next_session_execution_and_costs")
     delistings = dataset.get("delistings.csv")
-    tests = {name: simulate(scores, protocol, name, delistings) for name in strategies}
+    cash_returns = None
+    if protocol.cash_return_source == "participation_rate":
+        cash = dataset.get("cash_returns.csv")
+        if cash.empty:
+            raise DataError("cash_return_source=participation_rate requires cash_returns.csv")
+        cash_returns = cash.set_index("date").cash_return
+    if protocol.risk_model == "excluded":
+        strategies = [name for name in strategies if name not in MODEL_STRATEGIES]
+    tests = {name: simulate(scores, protocol, name, delistings, cash_returns) for name in strategies}
+    grid = "static_eligible"          # every strategy shares the same session grid
     stage("mandatory_fairness_audit")
     fairness = fairness_layer(dataset, scores, features, tests, protocol)
+    stage("ieacs_explanation")
+    explanation = (explain_ieacs(ieacs_frame, features, protocol) if ieacs_frame is not None
+                   else {"status": "not_run", "reason": "IEACS unavailable"})
     factors = dataset.get("factors.csv")
     ff3_factors = dataset.get("factors_ff3.csv")
     market_factors = dataset.get("market_factors.csv")
@@ -167,13 +202,13 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         if series.empty:
             warnings.append(f"Missing external benchmark: {name}")
             continue
-        dates = tests["adaptive_ml"].daily.date
+        dates = tests[grid].daily.date
         levels = series.set_index("date").level.reindex(dates)
         if levels.isna().any():
             warnings.append(f"Incomplete external benchmark: {name}; no filling or fabricated comparison")
             continue
         benchmark_returns = levels.pct_change(fill_method=None).fillna(0)
-        b = tests["adaptive_ml"].daily[["date", "holdout", "elapsed_session"]].copy()
+        b = tests[grid].daily[["date", "holdout", "elapsed_session"]].copy()
         b["net_return"] = benchmark_returns.to_numpy()
         b["nav"] = protocol.initial_capital * (1 + b.net_return).cumprod()
         b["index_level"] = b.nav / protocol.initial_capital * 100
@@ -223,8 +258,11 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
         "input_sha256": dataset.hashes, "dependency_versions": versions,
         "protocol": protocol.to_dict(), "actual_test_start": start,
         "actual_test_end": scores.date.max(), "metrics": metrics,
-        "forecast_validation": forecast_metrics(scores), "real_return": real_metrics,
-        "factor_models": factor_models(tests["adaptive_ml"].daily, factors, market_factors, ff3_factors),
+        "forecast_validation": forecast_metrics(scores),
+        "risk_forecast_validation": risk_forecast_metrics(scores) if protocol.model_target == "downside_vol" else None,
+        "ieacs_explanation": explanation, "real_return": real_metrics,
+        "factor_models": factor_models(tests["adaptive_ml" if "adaptive_ml" in tests else "ieacs_static"].daily,
+                                       factors, market_factors, ff3_factors),
         "panel_model": panel_model(scores), "ieacs": ieacs_info, "fairness_audit": fairness,
         "sharia_filter": {"rows_removed_by_activity": removed_by_activity, "prohibited_symbols": sorted(prohibited),
                           "status_share": sharia.sharia_status.value_counts(normalize=True).round(4).to_dict(),

@@ -27,6 +27,9 @@ SCHEMAS = {
     "market_factors.csv": ["date", "market_excess", "rf"],
     "factors_ff3.csv": ["date", "market_excess", "smb", "hml", "rf"],
     "cpi.csv": ["date", "cpi"],
+    # Return of cash held by the portfolio per session (participation-account profit share, accrued
+    # between consecutive sessions); used when protocol.cash_return_source == "participation_rate".
+    "cash_returns.csv": ["date", "cash_return", "source_url"],
     # Securities that stopped trading (merger, delisting, bankruptcy). Declared explicitly so a
     # missing quote is never silently filled; anything not listed here still stops the simulation.
     "delistings.csv": ["symbol", "last_trade_date", "treatment", "reason", "source_url"],
@@ -90,7 +93,7 @@ def validate_frame(name, frame):
         "prices.csv": ["date", "symbol"], "eligibility.csv": ["symbol", "available_at", "effective_from"],
         "shares.csv": ["symbol", "available_at", "effective_from"], "financials.csv": ["symbol", "available_at"],
         "benchmarks.csv": ["date", "benchmark"], "factors.csv": ["date"], "factors_ff3.csv": ["date"], "market_factors.csv": ["date"], "cpi.csv": ["date"],
-        "delistings.csv": ["symbol"], "free_float.csv": ["date", "symbol"],
+        "cash_returns.csv": ["date"], "delistings.csv": ["symbol"], "free_float.csv": ["date", "symbol"],
         "market_measures.csv": ["date", "symbol"], "disclosures.csv": ["symbol", "period_end"], "sectors.csv": ["symbol"],
         "kafif.csv": ["symbol", "period_end", "available_at"], "statements_q.csv": ["symbol", "period_end"],
         "debt_events.csv": ["symbol", "available_at", "instrument", "source_url"],
@@ -141,6 +144,8 @@ def validate_frame(name, frame):
             raise DataError("memberships.csv: overlapping segments for the same symbol and index")
     if name == "delistings.csv" and not frame.treatment.isin(list(DELISTING_TREATMENTS)).all():
         raise DataError(f"delistings.csv: treatment must be one of {sorted(DELISTING_TREATMENTS)}")
+    if name == "cash_returns.csv" and ((frame.cash_return <= -1) | (frame.cash_return > .05)).any():
+        raise DataError("cash_returns.csv: cash_return must lie in (-100%, 5%] per session")
     if name == "cpi.csv" and (frame.cpi <= 0).any():
         raise DataError("CPI must be positive")
     if name in {"factors.csv", "factors_ff3.csv", "market_factors.csv"} and (frame.rf <= -1).any():

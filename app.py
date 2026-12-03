@@ -151,10 +151,11 @@ if "result" in st.session_state:
         st.write(t[24])
         st.dataframe(pd.DataFrame({t[25]: st.session_state.get("events", [])}))
         st.dataframe(result["model_audit"])
+        shown = "adaptive_ml" if "adaptive_ml" in result["backtests"] else "ieacs_static"
         st.write(t[30])
-        st.dataframe(result["backtests"]["adaptive_ml"].trades)
+        st.dataframe(result["backtests"][shown].trades)
         st.write(t[29])
-        st.dataframe(result["backtests"]["adaptive_ml"].positions)
+        st.dataframe(result["backtests"][shown].positions)
     with tabs[4]:
         st.json(report)
         st.download_button(t[22], result_zip(result), "ieai-experiment.zip", "application/zip")
