@@ -128,6 +128,9 @@ class SharíaInEngine(unittest.TestCase):
         result = run_experiment(Dataset.from_bytes(files), fixture_protocol(), allow_synthetic=True)
         self.assertIn("ieacs_monitored", result["backtests"])
         self.assertIn("ieacs_leverage_h4", result["backtests"])                 # H4 robustness variant
+        self.assertIn("ieacs_static_monitored", result["backtests"])            # model-free variants (v1.1)
+        self.assertIn("ieacs_static_leverage_h4", result["backtests"])
+        self.assertAlmostEqual(result["backtests"]["ieacs_static_monitored"].daily.exposure.iloc[-1], 1.0, places=6)
         self.assertEqual(result["report"]["ieacs"]["h4_leverage_variant"]["status"], "computed")
         sf = result["report"]["sharia_filter"]
         self.assertEqual(sf["prohibited_symbols"], [syms[0]])                 # the 'bank' is never eligible

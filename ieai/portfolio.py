@@ -22,6 +22,10 @@ def capped_weights(raw, exposure, cap):
     return weights
 
 
+AEWS_STRATEGIES = {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
+IEACS_ALL = AEWS_STRATEGIES | {"ieacs_static", "ieacs_static_monitored", "ieacs_static_leverage_h4"}
+
+
 def target_weights(rows, strategy, protocol):
     if strategy in {"h0_equal", "h0_market_cap"}:
         # H0 group portfolios: membership of the group is the only selection rule, fully invested.
@@ -53,22 +57,23 @@ def target_weights(rows, strategy, protocol):
         score = rows.score
         exposure = float(score.mean() / 100) if protocol.exposure_policy == "mean_score" else 1.0
         raw = base * score if strategy == "adaptive_ml" else base
-    elif strategy in {"ieacs_static", "ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}:
+    elif strategy in IEACS_ALL:
         # IEACS orders the eligible set; AEWS (the calibrated loss-risk score) sets equity exposure.
-        # ieacs_leverage_h4 (H4 robustness) orders by IEACS_D5, otherwise identical to ieacs_adaptive.
-        col = "IEACS_D5" if strategy == "ieacs_leverage_h4" else "IEACS"
+        # *_leverage_h4 (H4 robustness) order by IEACS_D5; *_monitored drop stocks in a debt breach.
+        # ieacs_static_monitored and ieacs_static_leverage_h4 use no model: fully invested (v1.1, 03.12.2026).
+        col = "IEACS_D5" if strategy in {"ieacs_leverage_h4", "ieacs_static_leverage_h4"} else "IEACS"
         if col not in rows:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_unavailable"}
         rows = rows[rows[col].notna()]
-        if strategy in {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}:
+        if strategy in AEWS_STRATEGIES:
             rows = rows[rows.score.notna()]
-        if strategy == "ieacs_monitored" and "debt_breach" in rows:
-            # AEWS early warning: a debt-monitor breach removes the stock before the next official review
+        if strategy in {"ieacs_monitored", "ieacs_static_monitored"} and "debt_breach" in rows:
+            # early warning: a debt-monitor breach removes the stock before the next official review
             rows = rows[~rows.debt_breach.fillna(False).astype(bool)]
         base = base.loc[rows.index]
         if rows.empty:
             return pd.Series(dtype=float), {"requested_exposure": 0.0, "reason": "ieacs_or_model_unavailable"}
-        exposure = (float(rows.score.mean() / 100) if strategy in {"ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
+        exposure = (float(rows.score.mean() / 100) if strategy in AEWS_STRATEGIES
                     and protocol.exposure_policy == "mean_score" else 1.0)
         raw = base * rows[col] / 100
     elif strategy == "static_eligible":
