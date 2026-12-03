@@ -1,0 +1,68 @@
+{
+ "published_kap_values_used": {
+  "2020": 246,
+  "2021": 293,
+  "2022": 328,
+  "2023": 357,
+  "2024": 396,
+  "2025": 405
+ },
+ "kap_reports_after_formation": {
+  "2020": 7,
+  "2021": 6,
+  "2022": 6,
+  "2023": 4,
+  "2024": 6,
+  "2025": 7
+ },
+ "sessions": 1294,
+ "sessions_missing_factor": 0,
+ "first": "2021-10-01",
+ "last": "2026-11-30",
+ "formations": [
+  "2021-06-30",
+  "2022-06-30",
+  "2023-06-27",
+  "2024-06-28",
+  "2025-06-30",
+  "2026-06-30"
+ ],
+ "min_stocks_in_a_portfolio": 29,
+ "factor_correlations": {
+  "market_excess": {
+   "market_excess": 1.0,
+   "smb": -0.382,
+   "hml": 0.153,
+   "rmw": 0.045,
+   "cma": -0.108
+  },
+  "smb": {
+   "market_excess": -0.382,
+   "smb": 1.0,
+   "hml": -0.157,
+   "rmw": -0.039,
+   "cma": 0.114
+  },
+  "hml": {
+   "market_excess": 0.153,
+   "smb": -0.157,
+   "hml": 1.0,
+   "rmw": -0.144,
+   "cma": 0.113
+  },
+  "rmw": {
+   "market_excess": 0.045,
+   "smb": -0.039,
+   "hml": -0.144,
+   "rmw": 1.0,
+   "cma": -0.186
+  },
+  "cma": {
+   "market_excess": -0.108,
+   "smb": 0.114,
+   "hml": 0.113,
+   "rmw": -0.186,
+   "cma": 1.0
+  }
+ }
+}
