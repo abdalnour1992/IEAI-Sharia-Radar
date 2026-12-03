@@ -95,6 +95,18 @@
    "provider": "TCMB consumer prices (TÜİK CPI monthly % changes) chained to 30.09.2021=100; dated at period end; ex-post real-return evaluation only",
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari",
    "retrieved_at": "2026-12-02"
+  },
+  {
+   "file": "factors.csv",
+   "provider": "Derived in project from BIST bulletins, İş Yatırım prices and statements (non-financial market), market factor and rf from market_factors.csv",
+   "url": "https://github.com/abdalnour1992/IEAI-Sharia-Radar/tree/main/docs/evidence/ff_factors_20261203",
+   "retrieved_at": "2026-12-03"
+  },
+  {
+   "file": "factors_ff3.csv",
+   "provider": "Derived in project from BIST bulletins, İş Yatırım prices and statements (non-financial market), market factor and rf from market_factors.csv",
+   "url": "https://github.com/abdalnour1992/IEAI-Sharia-Radar/tree/main/docs/evidence/ff_factors_20261203",
+   "retrieved_at": "2026-12-03"
   }
  ],
  "sha256": {
