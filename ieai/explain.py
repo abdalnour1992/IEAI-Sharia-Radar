@@ -109,6 +109,9 @@ def explain_ieacs(ieacs_frame, features, protocol):
         return {"status": "not_run", "reason": "model_target is not downside_vol"}
     holdout = pd.Timestamp(protocol.holdout_start)
     end = pd.Timestamp(protocol.study_end)
+    if holdout >= end:
+        # ML_RISK_SPEC.md: option B is run once, in the final run (a development protocol has no test period)
+        return {"status": "not_run", "reason": "final run only: the protocol has no test period"}
     rows = ieacs_frame.merge(features[["date", "symbol", "forward_downside_vol", "label_end"]], on=["date", "symbol"], how="left")
     rows = rows[(rows.date >= pd.Timestamp(protocol.study_start)) & (rows.date <= end)]
     test = rows[rows.date >= holdout]

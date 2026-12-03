@@ -89,29 +89,46 @@ class OptionA(unittest.TestCase):
         self.assertLess(unfair["tests"]["sector"]["bias"]["p_value"], .05)
 
 
+def engine_files():
+    from tests.fixtures import fixture_files
+    files = fixture_files()
+    prices = pd.read_csv(pd.io.common.BytesIO(files["prices.csv"]), parse_dates=["date"])
+    dates = sorted(prices.date.unique())
+    rng = np.random.default_rng(5)
+    level = 100 * np.cumprod(1 + rng.normal(0, .01, len(dates)))
+    extra = {
+        "benchmarks.csv": pd.DataFrame({"date": dates, "benchmark": "BIST_100", "level": level,
+                                        "kind": "total_return", "currency": "TRY"}),
+        "free_float.csv": prices[["date", "symbol"]].assign(free_float_ratio=.3),
+        "market_measures.csv": prices[["date", "symbol"]].assign(gross_settlement=False, single_price=False, watchlist=False),
+        "sectors.csv": pd.DataFrame({"symbol": sorted(prices.symbol.unique())}).assign(
+            analysis_sector=lambda d: np.where(d.index % 2, "A", "B"), source_url="https://example.org/SYNTHETIC"),
+    }
+    for name, frame in extra.items():
+        files[name] = frame.to_csv(index=False).encode()
+    return files
+
+
+def run_engine(**changes):
+    from ieai.data import Dataset
+    from ieai.experiment import run_experiment
+    from tests.fixtures import fixture_protocol
+    return run_experiment(Dataset.from_bytes(engine_files()), fixture_protocol(model_target="downside_vol", **changes),
+                          allow_synthetic=True)
+
+
+class OptionBTiming(unittest.TestCase):
+    def test_option_b_runs_only_with_a_test_period(self):
+        from ieai.explain import explain_ieacs
+        out = explain_ieacs(pd.DataFrame(), pd.DataFrame(),
+                            proto(model_target="downside_vol", holdout_start="2023-10-31", study_end="2023-10-31"))
+        self.assertEqual(out["status"], "not_run")
+
+
 class OptionAInEngine(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        from ieai.data import Dataset
-        from ieai.experiment import run_experiment
-        from tests.fixtures import fixture_files, fixture_protocol
-        files = fixture_files()
-        prices = pd.read_csv(pd.io.common.BytesIO(files["prices.csv"]), parse_dates=["date"])
-        dates = sorted(prices.date.unique())
-        rng = np.random.default_rng(5)
-        level = 100 * np.cumprod(1 + rng.normal(0, .01, len(dates)))
-        extra = {
-            "benchmarks.csv": pd.DataFrame({"date": dates, "benchmark": "BIST_100", "level": level,
-                                            "kind": "total_return", "currency": "TRY"}),
-            "free_float.csv": prices[["date", "symbol"]].assign(free_float_ratio=.3),
-            "market_measures.csv": prices[["date", "symbol"]].assign(gross_settlement=False, single_price=False, watchlist=False),
-            "sectors.csv": pd.DataFrame({"symbol": sorted(prices.symbol.unique())}).assign(
-                analysis_sector=lambda d: np.where(d.index % 2, "A", "B"), source_url="https://example.org/SYNTHETIC"),
-        }
-        for name, frame in extra.items():
-            files[name] = frame.to_csv(index=False).encode()
-        cls.result = run_experiment(Dataset.from_bytes(files), fixture_protocol(model_target="downside_vol"),
-                                    allow_synthetic=True)
+        cls.result = run_engine()
 
     def test_risk_model_scores_sets_exposure_and_is_audited(self):
         scores = self.result["scores"]
@@ -129,6 +146,21 @@ class OptionAInEngine(unittest.TestCase):
         requested = daily.requested_exposure.dropna()
         self.assertFalse(requested.empty)
         self.assertTrue((requested <= 1 + 1e-12).all() and (requested >= 0).all())
+
+
+class ExcludedModelInEngine(unittest.TestCase):
+    """Pre-registered failure rule: no holdout predictions, no AEWS portfolios, IEACS tested model-free."""
+
+    def test_excluded_model_runs_only_model_free_portfolios(self):
+        result = run_engine(risk_model="excluded")
+        self.assertNotIn("ieacs_adaptive", result["backtests"])
+        self.assertNotIn("adaptive_ml", result["backtests"])
+        self.assertIn("ieacs_static", result["backtests"])
+        holdout = result["scores"][result["scores"].holdout]
+        self.assertTrue(holdout.predicted_downside_vol.isna().all())
+        audit = result["report"]["fairness_audit"]
+        self.assertEqual(audit["audited_portfolio"], "ieacs_static")
+        self.assertEqual(audit["result"]["F1_skill_bias"]["status"], "not_applicable")
 
 
 if __name__ == "__main__":

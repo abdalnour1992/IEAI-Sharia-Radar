@@ -42,6 +42,9 @@ class Protocol:
     # v1.1 (docs/ML_RISK_SPEC.md): the model forecasts next-horizon downside volatility (regression)
     # instead of classifying a loss event; AEWS then targets risk (exposure = min(1, target / forecast)).
     model_target: str = "loss_event"
+    # ML_RISK_SPEC.md: "excluded" applies the pre-registered failure rule -- the risk model makes no
+    # holdout predictions and no model-dependent (AEWS) portfolio is run; IEACS is tested model-free.
+    risk_model: str = "use"
     # H0 (participation advantage). PROPOSED values: frozen only by the researcher/supervisor
     # before any H0 result is computed on real data.
     h0_weighting: str = "market_cap"
@@ -84,6 +87,8 @@ class Protocol:
             raise ValueError("feature_standardization must be none or sector_rank")
         if self.model_target not in {"loss_event", "downside_vol"}:
             raise ValueError("model_target must be loss_event or downside_vol")
+        if self.risk_model not in {"use", "excluded"}:
+            raise ValueError("risk_model must be use or excluded")
         if self.calibration not in {"pooled", "sector"}:
             raise ValueError("calibration must be pooled or sector")
         if self.cash_return_source not in {"constant", "participation_rate"}:

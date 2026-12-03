@@ -9,6 +9,8 @@ STRATEGIES = ["adaptive_ml", "static_eligible", "rules_risk", "exposure_control"
 IEACS_STRATEGIES = ["ieacs_static", "ieacs_adaptive"]
 MONITOR_STRATEGIES = ["ieacs_monitored", "ieacs_static_monitored"]
 ROBUSTNESS_STRATEGIES = ["ieacs_leverage_h4", "ieacs_static_leverage_h4"]   # H4 only: IEACS with a fifth leverage dimension
+# Portfolios that need the risk model; not run when protocol.risk_model == "excluded" (ML_RISK_SPEC.md)
+MODEL_STRATEGIES = {"adaptive_ml", "exposure_control", "ieacs_adaptive", "ieacs_monitored", "ieacs_leverage_h4"}
 
 
 @dataclass

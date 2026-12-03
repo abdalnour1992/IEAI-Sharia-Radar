@@ -162,7 +162,7 @@ def walk_forward_risk(panel, protocol):
         rows["score"] = np.nan
         rows["model_id"] = ""
         rows["holdout"] = date >= holdout
-        if model is not None:
+        if model is not None and not (protocol.risk_model == "excluded" and date >= holdout):
             valid = rows.eligible & np.isfinite(rows[model.columns]).all(axis=1)
             if valid.any():
                 f = model.forecast(rows.loc[valid])

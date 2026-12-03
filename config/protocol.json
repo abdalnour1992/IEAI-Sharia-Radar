@@ -37,5 +37,6 @@
   "feature_standardization": "none",
   "cash_return_source": "participation_rate",
   "calibration": "pooled",
-  "model_target": "downside_vol"
+  "model_target": "downside_vol",
+  "risk_model": "excluded"
 }
