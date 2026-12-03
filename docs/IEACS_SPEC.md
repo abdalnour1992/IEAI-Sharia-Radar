@@ -2,15 +2,16 @@
 
 **الحالة:** اعتمده الباحث في 01.12.2026، ويُعرض على المشرف. يُجمَّد قبل فتح فترة الاختبار النهائي، ولا يُعدَّل بعد ذلك.
 
-**الاسم (قرار الباحث، 03.12.2026):**
+**الاسم (قرار الباحث، 03.12.2026):** IEACS هو «مؤشر حفظ المال الديناميكي» الذي يحمله عنوان الرسالة المعتمد، والاختصار اسمه في الرسالة.
 
-| اللغة | الاسم الكامل |
+| | |
 |---|---|
-| الإنجليزية (مصدر الاختصار) | **Islamic Ethical Alignment Composite Score (IEACS)** |
-| التركية (عنوان الرسالة) | Makâsıd Temelli Etik Uyum Endeksi |
-| العربية | مؤشر التوافق الأخلاقي الإسلامي المركّب القائم على المقاصد |
+| عنوان الرسالة (العربية) | تطوير مؤشر ديناميكي لحفظ المال باستخدام التعلم الآلي: اختبار رجعي على الأسهم المتوافقة مع مبادئ التمويل بالمشاركة في بورصة إسطنبول |
+| عنوان الرسالة (التركية) | Yapay Zeka Kullanılarak Dinamik Bir Malın Korunması Endeksinin Geliştirilmesi: Borsa İstanbul Katılım Esaslı Hisse Senetleri Üzerine Geriye Dönük Bir Test |
+| عنوان الرسالة (الإنجليزية) | Developing a Dynamic Wealth Preservation Index Using Machine Learning: A Backtesting Study on Participation-Based Stocks in Borsa Istanbul |
+| تفسير الاختصار | **Islamic Ethical Alignment Composite Score (IEACS)** |
 
-يُكتب الاسم الكامل عند أول ذكر، ثم الاختصار وحده. أما IEAi وSharia Radar فاسمان تجاريان للمنصة والأداة خارج الرسالة، ولا يُستعملان فيها.
+**أول ذكر في الرسالة:** «مؤشر حفظ المال الديناميكي (IEACS: Islamic Ethical Alignment Composite Score)»، ثم الاختصار وحده. أما IEAi وSharia Radar فاسمان تجاريان للمنصة والأداة خارج الرسالة، ولا يُستعملان فيها. والكود البحثي يبقى مفتوح المصدر كما وعد المقترح.
 
 ## 1. البنية
 
