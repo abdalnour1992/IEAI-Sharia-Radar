@@ -13,7 +13,7 @@ from .sharia_filter import activity_screen, sharia_status
 from .ieacs import DIMENSIONS, fairness_audit, ieacs_scores, leverage_variant, stock_indicators
 from .data import DataError
 from .econometrics import factor_models, panel_model
-from .features import feature_panel
+from .features import feature_panel, sector_ranks
 from .learning import forecast_metrics, walk_forward
 from .screening import screening_panel
 
@@ -78,7 +78,8 @@ def fairness_layer(dataset, scores, features, tests, protocol):
         return {"status": "not_run", "reason": "sectors.csv or IEACS portfolio unavailable"}
     holdout = pd.Timestamp(protocol.holdout_start)
     sector = sectors.set_index("symbol").analysis_sector
-    pre = scores[(scores.date < holdout) & scores.event_probability.notna() & scores.target_event.notna()].copy()
+    # F1 on the stocks the model is used for: eligible ones only (v1.1, researcher decision 03.12.2026)
+    pre = scores[(scores.date < holdout) & scores.eligible & scores.event_probability.notna() & scores.target_event.notna()].copy()
     pre["sector"] = pre.symbol.map(sector)
     pre["probability"] = pre.event_probability
     pre["size_group"] = pre.groupby("date").market_cap.transform(
@@ -112,6 +113,9 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     removed_by_activity = int((features.eligible & features.symbol.isin(prohibited)).sum())
     # TKBB §1.1: a prohibited activity is never eligible, whatever any other source says
     features["eligible"] = features.eligible & ~features.symbol.isin(prohibited)
+    if protocol.feature_standardization == "sector_rank":
+        # Declared D4 remedy (IEACS_SPEC.md): model inputs ranked within sector, not market-wide
+        features = sector_ranks(features, sectors)
     # Labels maturing after the declared study end are not evaluated or used in training.
     outside = features.label_end > pd.Timestamp(protocol.study_end)
     features.loc[outside, ["target_event", "forward_loss"]] = np.nan
@@ -146,7 +150,13 @@ def run_experiment(dataset, protocol, allow_synthetic=False, progress=None):
     sharia = sharia_status(features[["date", "symbol", "eligible"]], activity, monitor_frame)
     stage("next_session_execution_and_costs")
     delistings = dataset.get("delistings.csv")
-    tests = {name: simulate(scores, protocol, name, delistings) for name in strategies}
+    cash_returns = None
+    if protocol.cash_return_source == "participation_rate":
+        cash = dataset.get("cash_returns.csv")
+        if cash.empty:
+            raise DataError("cash_return_source=participation_rate requires cash_returns.csv")
+        cash_returns = cash.set_index("date").cash_return
+    tests = {name: simulate(scores, protocol, name, delistings, cash_returns) for name in strategies}
     stage("mandatory_fairness_audit")
     fairness = fairness_layer(dataset, scores, features, tests, protocol)
     factors = dataset.get("factors.csv")

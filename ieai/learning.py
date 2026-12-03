@@ -7,7 +7,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import brier_score_loss, log_loss, roc_auc_score
-from .features import FEATURES
+from .features import model_features
 
 
 class TrainingUnavailable(ValueError):
@@ -24,14 +24,16 @@ class RiskModel:
     forest: object
     calibrator: object
     audit: dict
+    columns: list
 
     def predict(self, features):
-        raw = self.forest.predict_proba(features[FEATURES])[:, 1]
+        raw = self.forest.predict_proba(features[self.columns])[:, 1]
         return self.calibrator.predict_proba(logit(raw))[:, 1]
 
 
 def fit_at(panel, decision_date, protocol):
     date = pd.Timestamp(decision_date)
+    FEATURES = model_features(protocol)
     finite = np.isfinite(panel[FEATURES]).all(axis=1)
     history = panel[finite & panel.eligible & panel.target_event.notna()
                     & (panel.date >= pd.Timestamp(protocol.study_start))
@@ -69,7 +71,7 @@ def fit_at(panel, decision_date, protocol):
         "calibration_label_end": calibration.label_end.max().isoformat(),
         "status": "trained_and_calibrated",
     }
-    return RiskModel(forest, calibrator, audit)
+    return RiskModel(forest, calibrator, audit, FEATURES)
 
 
 def walk_forward(panel, protocol):
@@ -93,7 +95,7 @@ def walk_forward(panel, protocol):
         rows["model_id"] = ""
         rows["holdout"] = date >= holdout
         if model is not None:
-            valid = rows.eligible & np.isfinite(rows[FEATURES]).all(axis=1)
+            valid = rows.eligible & np.isfinite(rows[model.columns]).all(axis=1)
             if valid.any():
                 probability = model.predict(rows.loc[valid])
                 rows.loc[valid, "event_probability"] = probability

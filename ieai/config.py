@@ -32,6 +32,12 @@ class Protocol:
     initial_capital: float = 100000.0
     annual_sessions: int = 252
     cash_return_daily: float = 0.0
+    # v1.1 (researcher decisions 03.12.2026, after the development run; the holdout stayed sealed):
+    # loss event relative to the market, model features ranked within sector (the declared D4
+    # remedy), and cash earning the participation-account profit-share rate (cash_returns.csv).
+    event_definition: str = "absolute"
+    feature_standardization: str = "none"
+    cash_return_source: str = "constant"
     # H0 (participation advantage). PROPOSED values: frozen only by the researcher/supervisor
     # before any H0 result is computed on real data.
     h0_weighting: str = "market_cap"
@@ -68,6 +74,12 @@ class Protocol:
             raise ValueError("Costs must be between 0 and 100 bps per traded notional")
         if self.initial_capital <= 0 or self.cash_return_daily <= -1:
             raise ValueError("Invalid capital or cash return")
+        if self.event_definition not in {"absolute", "market_relative"}:
+            raise ValueError("event_definition must be absolute or market_relative")
+        if self.feature_standardization not in {"none", "sector_rank"}:
+            raise ValueError("feature_standardization must be none or sector_rank")
+        if self.cash_return_source not in {"constant", "participation_rate"}:
+            raise ValueError("cash_return_source must be constant or participation_rate")
         if self.h0_weighting not in {"market_cap", "equal"}:
             raise ValueError("h0_weighting must be market_cap or equal")
         if self.h0_primary_risk not in {"downside_volatility", "annual_volatility", "max_drawdown", "cvar_95"}:

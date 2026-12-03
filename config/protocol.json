@@ -32,5 +32,8 @@
   "h0_alpha": 0.05,
   "h0_bootstrap_block": 20,
   "h0_bootstrap_reps": 5000,
-  "h0_min_group_size": 10
+  "h0_min_group_size": 10,
+  "event_definition": "market_relative",
+  "feature_standardization": "sector_rank",
+  "cash_return_source": "participation_rate"
 }

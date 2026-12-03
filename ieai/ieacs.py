@@ -192,7 +192,11 @@ def fairness_audit(model_rows, portfolio_weights, universe, min_class_rows=F1_MI
     u = universe.assign(log_cap=np.log(universe.market_cap))
     port_cap = merged.assign(log_cap=np.log(merged.market_cap)).groupby("date").apply(
         lambda g: np.average(g.log_cap, weights=g.weight), include_groups=False)
-    uni = u.groupby("date").log_cap.agg(["mean", "std"])
+    # The reference is the market-cap-weighted universe, as in F3: a portfolio built on market-cap
+    # weights is compared with the same weighting of the eligible set, so F2 measures the tilt that
+    # IEACS adds, not the weighting itself (v1.1, researcher decision 03.12.2026).
+    uni = u.groupby("date").apply(lambda g: pd.Series({"mean": np.average(g.log_cap, weights=g.market_cap),
+                                                         "std": g.log_cap.std()}), include_groups=False)
     tilt = ((port_cap - uni["mean"]) / uni["std"]).abs().mean()
     out["F2_size_tilt_sd"] = {"value": float(tilt), "pass": bool(tilt <= FAIRNESS_THRESHOLDS["size_tilt_sd"])}
     pw = merged.groupby(["date", "sector"]).weight.sum() * 100

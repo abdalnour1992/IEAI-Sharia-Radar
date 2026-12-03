@@ -3,6 +3,30 @@ import numpy as np
 import pandas as pd
 
 FEATURES = ["max_drawdown", "downside_volatility", "amihud", "abnormal_turnover"]
+SECTOR_RANK_MIN_GROUP = 5   # a sector with fewer eligible stocks that day is ranked market-wide
+
+
+def model_features(protocol):
+    """Columns the risk model uses: raw inputs, or their within-sector ranks (declared D4 remedy)."""
+    return [f"{c}_sector_rank" for c in FEATURES] if protocol.feature_standardization == "sector_rank" else FEATURES
+
+
+def sector_ranks(panel, sectors):
+    """Percentile rank (0-1] of each model input within its KAP analysis sector on each session,
+    among eligible stocks with a finite value. Raw columns are kept for the panel model and the
+    rules-based comparison. A sector with fewer than SECTOR_RANK_MIN_GROUP such stocks that day is
+    ranked against all eligible stocks instead; ineligible rows get no rank."""
+    out = panel.copy()
+    sector = out.symbol.map(sectors.set_index("symbol").analysis_sector) if len(sectors) else pd.Series(index=out.index, dtype=object)
+    out["_sector"] = sector.fillna("UNCLASSIFIED")
+    for col in FEATURES:
+        ok = out.eligible & np.isfinite(out[col])
+        v = out[col].where(ok)
+        size = ok.groupby([out.date, out._sector]).transform("sum")
+        within = v.groupby([out.date, out._sector]).rank(method="average", pct=True)
+        market = v.groupby(out.date).rank(method="average", pct=True)
+        out[f"{col}_sector_rank"] = within.where(size >= SECTOR_RANK_MIN_GROUP, market).where(ok)
+    return out.drop(columns="_sector")
 
 
 def _drawdown(values):
@@ -10,9 +34,21 @@ def _drawdown(values):
     return float(np.max(1 - values / peaks))
 
 
+def _market_level(dataset, sessions):
+    bench = dataset.get("benchmarks.csv")
+    market = bench[(bench.benchmark == "BIST_100") & (bench.kind == "total_return")] if not bench.empty else bench
+    if market.empty:
+        from .data import DataError
+        raise DataError("event_definition=market_relative requires the BIST_100 total-return benchmark")
+    return market.set_index("date").level.reindex(sessions).to_numpy()
+
+
 def feature_panel(dataset, eligibility, protocol):
     prices = dataset.get("prices.csv")
     sessions = pd.DatetimeIndex(sorted(prices.date.unique()))
+    # market_relative: the loss is measured on the stock's wealth relative to XU100 total return, so a
+    # market-wide fall is not a stock-specific loss event (researcher decision 03.12.2026, v1.1).
+    market = _market_level(dataset, sessions) if protocol.event_definition == "market_relative" else None
     output = []
     for symbol, frame in prices.groupby("symbol", sort=True):
         frame = frame.set_index("date").reindex(sessions)
@@ -33,6 +69,8 @@ def feature_panel(dataset, eligibility, protocol):
         frame["forward_loss"] = np.nan
         frame["label_end"] = pd.NaT
         wealth = frame.total_return_close.to_numpy()
+        if market is not None:
+            wealth = wealth / market
         for i in range(len(frame) - protocol.horizon):
             future = wealth[i + 1:i + 1 + protocol.horizon]
             if np.isfinite(wealth[i]) and np.isfinite(future).all():
