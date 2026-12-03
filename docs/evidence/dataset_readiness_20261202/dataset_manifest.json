@@ -1,7 +1,7 @@
 {
  "dataset_id": "IEAI-BIST-XK100-XU100-20261202",
  "dataset_kind": "real",
- "audit_status": "unreviewed",
+ "audit_status": "reviewed",
  "currency": "TRY",
  "universe": "Historical point-in-time members of XK100 and XU100, 01.10.2021-30.11.2026 (342 securities)",
  "price_convention": "Official BIST closes; total return with cash dividends net of withholding tax; corporate actions from İş Yatırım ratios checked against official flags; suspension days explicit (is_tradable=false, last official close)",
@@ -116,14 +116,23 @@
   "delistings.csv": "3f8cd4c8f8cb7e452e3101915d266cadfa6a22e458ec83c565585935b2c3fb5e",
   "free_float.csv": "8fcd6a11b5d168918492f6bac2dc994938ca03adbb86e17943587cc9c385630d",
   "market_measures.csv": "b4086166ec8de399fd2d497bfeb849ea65c2f3f4ca12f788f201e733cc4bdf4e",
-  "disclosures.csv": "e2fda6f76cf1410801bb8f5f67696d640a1c40ddc5f45f758cad8737a79e49cd",
+  "disclosures.csv": "351deea7dfadd397fa16008440beafb9e082704913e09500a4acca45d95c2fe7",
   "sectors.csv": "0c5debc64d1eac5b66a446a3bb5a48b1e4e01a85e21648eecbd55ea25a17228b",
   "kafif.csv": "63fdde54acafca8d54427419344b8007f5d9128a596fb40b1b8d1ee7e7f0b685",
-  "statements_q.csv": "2a3a95dec4bced60f83120d7508877a0baf8344cc15c923cfea00ba2adf87272",
+  "statements_q.csv": "6771eb1955f7f79f0a357d9add8c5f5e2cd8770d72360046c35b57cd0d49e6dd",
   "debt_events.csv": "2369e69336bfa88dce2369efeda8b28b02595966d089ede000662a524b31dea9",
   "memberships.csv": "f5ac5fc4e95e315c30da71120d132f4ef91b6039ec0364df0d3f56e091b4a598",
   "benchmarks.csv": "217527319a463fb1b02023612c33bc11b7deb035e8e2454fff43c551a4891822",
   "market_factors.csv": "538e2f79ad1864fe32bce1183a3f3d7fa72147ebca704017532cb7eb60fa6b34",
-  "cpi.csv": "75682986332abe60b621eefcbc0fee26176d0d17c43eecaba6c841b2fe4aa8aa"
+  "cpi.csv": "75682986332abe60b621eefcbc0fee26176d0d17c43eecaba6c841b2fe4aa8aa",
+  "factors.csv": "a5466c1ef93e4cad9ffa9f0c277e60d1e456bec75decc28682734939001804fe",
+  "factors_ff3.csv": "d5cd4bdce4249b696032957c4f175a7ca67735482eb02badb797b0e4409fbbd3"
+ },
+ "review": {
+  "reviewer": "Abdalnour Alafranji (researcher)",
+  "date": "2026-12-03",
+  "scope": "membership register, data units, debt definitions, disclosure completeness, corporate-action completeness",
+  "record": "Sheets review pack, attestation sheet (all five items: reviewed)",
+  "supervisor_scope_approval": "2026-12-03"
  }
 }
